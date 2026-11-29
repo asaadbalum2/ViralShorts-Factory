@@ -1,87 +1,87 @@
 {
   "title_patterns": [
-    "{number} {topic} Secrets They DON'T Want You To Know",
-    "You're Using {item} WRONG! Here's Why.",
-    "The {adjective} Truth About {topic}",
-    "I Tried {challenge} For {number} Days, And THIS Happened",
-    "{number} {skill/tip} That Will Change Your {life_aspect} Forever",
-    "STOP {negative_action}! Do THIS Instead.",
-    "Why {common_belief} Is Actually A LIE",
-    "Unlocking The {adjective} Power of {concept}",
-    "Can You Believe {shocking_fact} About {topic}?",
-    "The EASIEST Way To {desired_outcome}"
+    "{Number} {Topic} SECRETS No One Tells You",
+    "The SHOCKING Truth About {Topic}",
+    "Why You're Still {Struggling/Misconception} (and how to fix it)",
+    "I Tried {Trend/Product} For {Time} \u2014 Here's What Happened",
+    "STOP Doing {Ineffective Action} \u2013 Do This Instead!",
+    "This {Specific Niche} Hack Will Change Your Life",
+    "You're Using {Common Item/Concept} WRONG: Do This!",
+    "The {Controversial Statement} That Started A Debate",
+    "Watch Me {Achieve Goal/Complete Task} In {Timeframe}",
+    "DON'T Buy {Product/Service} Until You See This!"
   ],
   "hook_patterns": [
-    "Wait, did you know {shocking_fact}?",
-    "STOP scrolling for one second. This will change everything.",
-    "I bet you can't guess {mystery_element}.",
-    "If you're still {common_mistake}, you're losing out.",
-    "Watch what happens next... you won't believe it.",
-    "This isn't what you think it is.",
-    "Seriously, just listen to this.",
-    "The truth about {controversial_topic} is far wilder.",
-    "Before you scroll, let me show you something mind-blowing.",
-    "Ever wonder why {phenomenon}?"
+    "STOP SCROLLING if you {relatable pain point}!",
+    "Did you know {shocking, little-known fact}?",
+    "This one trick will {desired, specific outcome}...",
+    "I bet you can't {challenging, quick action}...",
+    "Here's why you're WRONG about {common belief}...",
+    "WAIT! Before you {common action}, watch this.",
+    "The secret to {desired result} is NOT what you think.",
+    "You won't BELIEVE what happened when {situation}...",
+    "My life changed when I learned {simple concept}.",
+    "This is the ONLY {solution type} you need for {problem}."
   ],
   "engagement_baits": [
-    "What's YOUR biggest {topic} mistake?",
-    "Agree or disagree? Let me know below!",
-    "If you found this helpful, hit that save button!",
-    "Tag a friend who needs to see this!",
-    "Is this something you've struggled with too? Share your story!",
-    "Which {option1} or {option2} would you choose? Comment now!",
-    "What other {topic} myths should I debunk next?",
-    "Can you believe this? Your thoughts?"
+    "What's YOUR biggest {challenge/opinion} on this?",
+    "Do you agree or disagree? Let me know in the comments!",
+    "Save this for when you need {specific tip/inspiration}!",
+    "Tag a friend who needs to see this {advice/product}!",
+    "Which part resonated with you the most?",
+    "If you could only pick one {option}, which would it be?",
+    "Hit 'share' if this changed your perspective!",
+    "Tell me a story about YOUR {related experience}!"
   ],
   "psychological_triggers": [
     "Curiosity",
     "FOMO",
-    "Authority",
     "Scarcity",
-    "Reciprocity",
-    "Social_Proof",
     "Urgency",
-    "Desire"
+    "Authority",
+    "Social Proof",
+    "Reciprocity",
+    "Aspiration"
   ],
   "scroll_stop_openers": [
-    "If you're still doing {outdated_method}, you're wasting time.",
-    "This one trick will instantly {desired_outcome}.",
+    "What if I told you {shocking truth}?",
+    "Your biggest {problem} is actually {simple solution}.",
+    "I cracked the code to {desired outcome}...",
+    "Don't make this {common mistake}!",
     "Prepare to have your mind blown about {topic}.",
-    "You're about to discover a secret {adjective} method.",
-    "I'm going to show you something nobody else talks about.",
-    "Forget everything you thought you knew about {concept}.",
-    "This is the ONLY way to truly {achieve_goal}.",
-    "What if I told you {shocking_revelation}?"
+    "This is the fastest way to {achieve goal}.",
+    "You've been lied to about {popular belief}...",
+    "Only {small percentage} know this secret to {success area}."
   ],
   "proven_categories": [
-    "Psychology",
     "Money",
-    "Fitness",
-    "Cooking",
+    "Psychology",
+    "Self-Improvement",
+    "Health",
     "Tech",
-    "Travel",
-    "Productivity",
-    "Education"
+    "DIY",
+    "Food",
+    "Travel"
   ],
   "retention_tricks": [
-    "Rapid Cuts: Quick scene changes to maintain visual dynamism.",
-    "Text Overlays: Reinforce key points visually, especially useful for sound-off viewing.",
-    "Sound Design: Use upbeat music, sound effects, and voice-overs to keep energy high.",
-    "Cliffhangers/Open Loops: Introduce a question or mystery early and resolve it near the end.",
-    "Visual Pacing: Vary camera angles, zoom levels, and subject movement to prevent monotony.",
-    "Direct Addressing: Speak directly to the viewer, asking rhetorical questions or making eye contact (if applicable)."
+    "Rapid Cuts: Quick transitions every 1-3 seconds to maintain pace.",
+    "On-Screen Text: Highlight key points or add context for visual learners.",
+    "Open Loops: Hint at future information or a reveal to keep viewers waiting.",
+    "Sound Design: Use trending audio, sound effects, and clear voiceover.",
+    "Pattern Interrupts: Unexpected visual or auditory changes to re-grab attention.",
+    "Direct Address: Speak directly to the viewer, creating a personal connection."
   ],
   "cta_formulas": [
-    "Like this video and follow for more {topic} insights!",
-    "Subscribe to my channel for weekly {value_proposition}!",
-    "What's your take? Drop a comment below!",
-    "Share this with someone who needs to hear this!",
-    "Want to learn more? Check the link in my bio!",
-    "Hit save so you don't forget this {tip/hack}!"
+    "Follow for more {value-driven content}!",
+    "Link in bio for the full {resource/product}!",
+    "Double tap if you {relatable sentiment}!",
+    "Subscribe to never miss {type of content}!",
+    "Comment 'YES' if you're ready for {positive change}!",
+    "Visit my website for exclusive {offers/insights}!"
   ],
   "ai_generated": true,
   "patterns_source": "AI_GENERATED",
-  "last_ai_update": "2026-11-22T13:52:14.246363",
+  "last_ai_update": "2026-11-29T14:51:02.469001",
   "generation_model": "gemini/groq",
-  "last_saved": "2026-11-22T13:52:14.246372"
+  "last_saved": "2026-11-29T14:51:02.469014"
 }
