@@ -1,230 +1,34 @@
 {
-  "generated_at": "2026-11-30T17:18:41.291444",
-  "valid_until": "2026-11-30T23:59:41.291456",
+  "generated_at": "2026-12-02T00:10:51.183977",
+  "valid_until": "2026-12-02T23:59:51.183986",
   "categories": [
-    "Local News & Community Alerts",
-    "Global Football Highlights & Analysis",
-    "Music Year-in-Review & Trends",
-    "Health Awareness & Medical Research",
-    "Tech Gadgets & Digital Life",
-    "Travel Destinations & Guides",
-    "Emergency Preparedness & Life Hacks",
-    "Fan Reactions & Sports Commentary",
-    "Trending Personalities & Viral Stars",
-    "Seasonal & Holiday Content",
-    "Science Breakthroughs & Explanations",
-    "World Events & Geopolitics",
-    "DIY & Home Improvement",
-    "Relatable Humor & Skits",
-    "Educational Deep Dives"
+    "Real-Time Sports Breakdowns",
+    "Gaming Drops & Dev News",
+    "Celebrity & Trending News Alerts",
+    "Holiday Hacks & DIY Gifts",
+    "Year-End Recaps & 2027 Previews",
+    "Quick & Easy Meal Ideas",
+    "Productivity & Life Upgrade Tips",
+    "Viral Comedy Skits & Meme Explanations",
+    "Bite-Sized Learning & Fun Facts",
+    "AI & Emerging Tech Demos",
+    "Fashion & Beauty Micro-Trends",
+    "Personal Storytime & Mini-Vlogs",
+    "Fitness & Wellness Journeys",
+    "Pet Moments & Animal Care",
+    "Travel Escapes & Adventure Guides"
   ],
-  "concepts": [
-    {
-      "category": "Local News & Community Alerts",
-      "topic": "The Secret Community Garden Reviving Our Downtown",
-      "hook": "You won't BELIEVE what's blossoming behind the old library!",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Local News & Community Alerts",
-      "topic": "Decoding the New Curbside Recycling Rules",
-      "hook": "Is your blue bin getting REJECTED? Here's why.",
-      "voice_style": "authoritative",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "Global Football Highlights & Analysis",
-      "topic": "The Unseen Genius of Messi's Latest Assist",
-      "hook": "Did you blink? You might have missed the play of the season.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 50
-    },
-    {
-      "category": "Global Football Highlights & Analysis",
-      "topic": "Underdog FC's Shocking Rise to the Top of the League",
-      "hook": "No one saw this coming: Is this the greatest Cinderella story in football?",
-      "voice_style": "dramatic",
-      "music_mood": "inspirational",
-      "target_duration": 45
-    },
-    {
-      "category": "Music Year-in-Review & Trends",
-      "topic": "Why Afrobeats Dominated TikTok This Year",
-      "hook": "From local jams to global anthems: How Afrobeats conquered your FYP.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Music Year-in-Review & Trends",
-      "topic": "The Resurgence of 90s Grunge in Gen Z Playlists",
-      "hook": "Your parents' favorite band is back... and Gen Z is OBSESSED.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Health Awareness & Medical Research",
-      "topic": "The Truth About 'Superfoods': What REALLY Works?",
-      "hook": "Are you wasting money on health fads? Let's talk science.",
-      "voice_style": "authoritative",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "Health Awareness & Medical Research",
-      "topic": "Breakthrough Gene Therapy for a Rare Disease",
-      "hook": "Imagine a world where 'incurable' becomes 'treatable'... It's happening NOW.",
-      "voice_style": "inspirational",
-      "music_mood": "mysterious",
-      "target_duration": 50
-    },
-    {
-      "category": "Tech Gadgets & Digital Life",
-      "topic": "Smartwatch Showdown: Budget vs. Premium, Who Wins?",
-      "hook": "Don't buy a new smartwatch until you see this head-to-head battle.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Tech Gadgets & Digital Life",
-      "topic": "The Hidden Privacy Settings You NEED to Change Today",
-      "hook": "Your phone is spying on you... and you didn't even know it.",
-      "voice_style": "authoritative",
-      "music_mood": "mysterious",
-      "target_duration": 40
-    },
-    {
-      "category": "Travel Destinations & Guides",
-      "topic": "Discovering Europe's Most Underrated Coastal Town",
-      "hook": "Tired of crowded beaches? This hidden gem is calling your name.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Travel Destinations & Guides",
-      "topic": "How to Travel Solo Through Southeast Asia on a Shoestring Budget",
-      "hook": "Dreaming of adventure but tight on cash? I did it for less than $50/day!",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 50
-    },
-    {
-      "category": "Emergency Preparedness & Life Hacks",
-      "topic": "What to Do When Your Car Breaks Down in the Middle of Nowhere",
-      "hook": "Picture this: It's dark, your car stops... Now what?",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 40
-    },
-    {
-      "category": "Emergency Preparedness & Life Hacks",
-      "topic": "The Genius Kitchen Hack That Will Save You Hours",
-      "hook": "You've been chopping onions wrong your entire life. Prepare to be amazed.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Fan Reactions & Sports Commentary",
-      "topic": "The Most Unforgettable Fan Celebration of the NBA Season",
-      "hook": "From disbelief to pure euphoria: This fan reaction went instantly VIRAL.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Fan Reactions & Sports Commentary",
-      "topic": "Was That Red Card Fair? Unpacking the Weekend's Biggest Controversy",
-      "hook": "The referee made a call that changed the game... But was it right?",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 50
-    },
-    {
-      "category": "Trending Personalities & Viral Stars",
-      "topic": "The Unexpected Journey of the 'Dancing Grandma' TikTok Star",
-      "hook": "She started dancing for fun, now she's a global sensation. Her story will inspire you.",
-      "voice_style": "inspirational",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Trending Personalities & Viral Stars",
-      "topic": "How One Influencer Sparked a Global Environmental Movement",
-      "hook": "From a single post to millions of trees: This is the power of one voice.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Seasonal & Holiday Content",
-      "topic": "5 DIY Spooky Decor Ideas for a Haunted Halloween Party",
-      "hook": "Forget store-bought! These DIY Halloween decorations will freak out your guests.",
-      "voice_style": "energetic",
-      "music_mood": "mysterious",
-      "target_duration": 40
-    },
-    {
-      "category": "Seasonal & Holiday Content",
-      "topic": "The Best Spots for Cherry Blossom Viewing Across the Globe",
-      "hook": "Don't miss nature's most spectacular show! Where to catch the cherry blossoms.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    }
-  ],
+  "concepts": [],
   "voice_music_pairs": [
     {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
       "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
+      "rate": "+0%",
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-ChristopherNeural",
       "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-GuyNeural",
@@ -232,29 +36,64 @@
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-EricNeural",
       "rate": "-3%",
       "music_mood": "intense"
     },
     {
+      "voice": "en-US-MichelleNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
       "voice": "en-US-ChristopherNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "+5%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
-      "music_mood": "intense"
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
     }
   ],
   "concepts_used": 0,
