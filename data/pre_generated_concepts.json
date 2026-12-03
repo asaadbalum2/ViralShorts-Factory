@@ -1,99 +1,260 @@
 {
-  "generated_at": "2026-12-02T00:10:51.183977",
-  "valid_until": "2026-12-02T23:59:51.183986",
+  "generated_at": "2026-12-03T05:29:24.189575",
+  "valid_until": "2026-12-03T23:59:24.189586",
   "categories": [
-    "Real-Time Sports Breakdowns",
-    "Gaming Drops & Dev News",
-    "Celebrity & Trending News Alerts",
-    "Holiday Hacks & DIY Gifts",
-    "Year-End Recaps & 2027 Previews",
-    "Quick & Easy Meal Ideas",
-    "Productivity & Life Upgrade Tips",
-    "Viral Comedy Skits & Meme Explanations",
-    "Bite-Sized Learning & Fun Facts",
-    "AI & Emerging Tech Demos",
-    "Fashion & Beauty Micro-Trends",
-    "Personal Storytime & Mini-Vlogs",
-    "Fitness & Wellness Journeys",
-    "Pet Moments & Animal Care",
-    "Travel Escapes & Adventure Guides"
+    "Retro Gaming & Collector Culture",
+    "Celebrity News & Red Carpet Fashion",
+    "Sports Highlights & Athlete Deep Dives",
+    "Parenting & Early Childhood Development Debates",
+    "Holiday Gift Guides & Winter Aesthetic",
+    "Nostalgic Pop Culture Commentary",
+    "Financial Hype & Collectible Auctions",
+    "Year-in-Review Recaps",
+    "Cinematic Fan Edits",
+    "Fitness & Boxing Training Routines",
+    "ASMR Unboxing & Hype Drops",
+    "Relatable Parenting POV",
+    "Sports Legend Tributes",
+    "Get Ready With Me (Holiday Edition)",
+    "Breaking News & Trending Social Issues"
   ],
-  "concepts": [],
+  "concepts": [
+    {
+      "category": "Retro Gaming & Collector Culture",
+      "topic": "The $50,000 Super Mario Bros Prototype",
+      "hook": "This single game cartridge is worth more than your entire house.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 45
+    },
+    {
+      "category": "Celebrity News & Red Carpet Fashion",
+      "topic": "The Resurgence of the 'Mob Wife' Aesthetic",
+      "hook": "She didn't just wear a dress; she started a global movement.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "Sports Highlights & Athlete Deep Dives",
+      "topic": "The Physics of Steph Curry's Release",
+      "hook": "Most people see a basket; I see pure, calculated physics.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 48
+    },
+    {
+      "category": "Parenting & Early Childhood Development Debates",
+      "topic": "The Dark Side of 'Gentle Parenting'",
+      "hook": "Are we accidentally teaching our toddlers to be entitled?",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 50
+    },
+    {
+      "category": "Holiday Gift Guides & Winter Aesthetic",
+      "topic": "Creating the Perfect Hygge Living Room",
+      "hook": "Stop buying generic gifts and start building a vibe instead.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 40
+    },
+    {
+      "category": "Nostalgic Pop Culture Commentary",
+      "topic": "Hidden Messages in 90s Sitcom Themes",
+      "hook": "Remember this song? It actually had a dark secret hidden in the lyrics.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 45
+    },
+    {
+      "category": "Financial Hype & Collectible Auctions",
+      "topic": "The High-Stakes Pok\u00e9mon Card Auction War",
+      "hook": "The auction room just went silent, and here is why.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "Year-in-Review Recaps",
+      "topic": "2023's Most Unbelievable Cultural Shifts",
+      "hook": "2023 was a total fever dream, and these five moments prove it.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Cinematic Fan Edits",
+      "topic": "Noir Reimagining of Disney Princesses",
+      "hook": "What if Cinderella lived in a dark, 1940s crime thriller?",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 40
+    },
+    {
+      "category": "Fitness & Boxing Training Routines",
+      "topic": "Eliminating Beginner Mistakes in Heavy Bag Work",
+      "hook": "Stop punching like a beginner; do this to actually gain power.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "Retro Gaming & Collector Culture",
+      "topic": "The Lost Nintendo-PlayStation Collaboration",
+      "hook": "The console that never was, but changed gaming history forever.",
+      "voice_style": "mysterious",
+      "music_mood": "chill",
+      "target_duration": 43
+    },
+    {
+      "category": "Celebrity News & Red Carpet Fashion",
+      "topic": "Why Minimalist Fashion is Dying on the Red Carpet",
+      "hook": "The fashion world is officially over the 'Quiet Luxury' trend.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 41
+    },
+    {
+      "category": "Sports Highlights & Athlete Deep Dives",
+      "topic": "Formula 1 Driver Neck Strength Training",
+      "hook": "Even the pros are terrified of the G-force this training prevents.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 46
+    },
+    {
+      "category": "Parenting & Early Childhood Development Debates",
+      "topic": "The Digital Screen Time Controversy",
+      "hook": "Is your child's tablet actually rewriting their brain?",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 49
+    },
+    {
+      "category": "Holiday Gift Guides & Winter Aesthetic",
+      "topic": "Luxury DIY Candle Making for Gifting",
+      "hook": "Turn your kitchen into a luxury candle studio this winter.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 42
+    },
+    {
+      "category": "Nostalgic Pop Culture Commentary",
+      "topic": "Why the 2000s Aesthetic is Dominating TikTok",
+      "hook": "The Y2K era didn't die; it just waited for us to come back.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 44
+    },
+    {
+      "category": "Financial Hype & Collectible Auctions",
+      "topic": "Is the Sneaker Resale Market Dead?",
+      "hook": "Your sneaker collection might be a money pit, not a gold mine.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Year-in-Review Recaps",
+      "topic": "The Internet's Most Viral Memes of the Year",
+      "hook": "Forget the news; these are the memes that actually defined us.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Cinematic Fan Edits",
+      "topic": "Cyberpunk Pride & Prejudice Edit",
+      "hook": "A cinematic universe you were never supposed to see.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 43
+    },
+    {
+      "category": "Fitness & Boxing Training Routines",
+      "topic": "The 3-Minute Elite Shadowboxing Drill",
+      "hook": "The secret to an elite reaction time is in this one drill.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 40
+    }
+  ],
   "voice_music_pairs": [
     {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
+      "voice": "en-US-JennyNeural",
       "rate": "-3%",
       "music_mood": "mysterious"
     },
     {
       "voice": "en-US-AriaNeural",
-      "rate": "+0%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-DavisNeural",
       "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-ChristopherNeural",
-      "rate": "-3%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
       "rate": "+5%",
-      "music_mood": "mysterious"
+      "music_mood": "intense"
     },
     {
       "voice": "en-US-GuyNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
+      "rate": "+8%",
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-US-MichelleNeural",
       "rate": "+5%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
+      "voice": "en-US-DavisNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
       "voice": "en-US-JennyNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-AriaNeural",
       "rate": "+8%",
       "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
     }
   ],
   "concepts_used": 0,
