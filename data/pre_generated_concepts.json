@@ -1,260 +1,261 @@
 {
-  "generated_at": "2026-12-03T05:29:24.189575",
-  "valid_until": "2026-12-03T23:59:24.189586",
+  "generated_at": "2026-12-04T06:15:04.140345",
+  "valid_until": "2026-12-04T23:59:04.140355",
   "categories": [
-    "Retro Gaming & Collector Culture",
-    "Celebrity News & Red Carpet Fashion",
-    "Sports Highlights & Athlete Deep Dives",
-    "Parenting & Early Childhood Development Debates",
-    "Holiday Gift Guides & Winter Aesthetic",
-    "Nostalgic Pop Culture Commentary",
-    "Financial Hype & Collectible Auctions",
-    "Year-in-Review Recaps",
-    "Cinematic Fan Edits",
-    "Fitness & Boxing Training Routines",
-    "ASMR Unboxing & Hype Drops",
-    "Relatable Parenting POV",
-    "Sports Legend Tributes",
-    "Get Ready With Me (Holiday Edition)",
-    "Breaking News & Trending Social Issues"
+    "dispatch season 2",
+    "cryptography",
+    "paris hilton",
+    "jesper wallstedt",
+    "don toliver concert",
+    "vgk",
+    "don toliver tame impala",
+    "prince harry meghan markle",
+    "holiday prep",
+    "winter aesthetics",
+    "gaming highlights",
+    "tech and AI",
+    "pop culture gossip",
+    "live music vibes",
+    "hockey highlights"
   ],
   "concepts": [
     {
-      "category": "Retro Gaming & Collector Culture",
-      "topic": "The $50,000 Super Mario Bros Prototype",
-      "hook": "This single game cartridge is worth more than your entire house.",
+      "category": "dispatch season 2",
+      "topic": "Hidden audio clues in the Dispatch Season 2 teaser trailer that reveal the main villain's identity",
+      "hook": "If you slow down the new Dispatch Season 2 teaser by 50%, you'll hear a voice whispering a name we haven't heard since episode one.",
       "voice_style": "mysterious",
       "music_mood": "mysterious",
       "target_duration": 45
     },
     {
-      "category": "Celebrity News & Red Carpet Fashion",
-      "topic": "The Resurgence of the 'Mob Wife' Aesthetic",
-      "hook": "She didn't just wear a dress; she started a global movement.",
+      "category": "dispatch season 2",
+      "topic": "Why the budget increase for Dispatch Season 2 changes everything about the action choreography",
+      "hook": "Dispatch Season 2 just got a Hollywood-level budget upgrade, and the leaked stunt coordination footage is absolutely insane.",
       "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "music_mood": "intense",
       "target_duration": 42
     },
     {
-      "category": "Sports Highlights & Athlete Deep Dives",
-      "topic": "The Physics of Steph Curry's Release",
-      "hook": "Most people see a basket; I see pure, calculated physics.",
+      "category": "cryptography",
+      "topic": "Cracking the Beale Ciphers: The 200-year-old unsolved treasure hunt hidden in plain sight",
+      "hook": "Buried somewhere in Virginia is 60 million dollars in gold, and the location is hidden inside a simple declaration of independence.",
       "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "cryptography",
+      "topic": "How the Enigma machine was actually beaten not by math, but by a fatal German operator habit",
+      "hook": "The allies didn't just outsmart the Enigma machine; German soldiers made one lazy mistake every single morning that doomed them.",
+      "voice_style": "dramatic",
       "music_mood": "intense",
       "target_duration": 48
     },
     {
-      "category": "Parenting & Early Childhood Development Debates",
-      "topic": "The Dark Side of 'Gentle Parenting'",
-      "hook": "Are we accidentally teaching our toddlers to be entitled?",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Gift Guides & Winter Aesthetic",
-      "topic": "Creating the Perfect Hygge Living Room",
-      "hook": "Stop buying generic gifts and start building a vibe instead.",
-      "voice_style": "friendly",
-      "music_mood": "inspirational",
+      "category": "paris hilton",
+      "topic": "The genius business strategy behind Paris Hilton inventing the modern influencer industry",
+      "hook": "Paris Hilton didn't accidentally become famous\u2014she literally invented the blueprint that every single influencer is copying today.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Nostalgic Pop Culture Commentary",
-      "topic": "Hidden Messages in 90s Sitcom Themes",
-      "hook": "Remember this song? It actually had a dark secret hidden in the lyrics.",
+      "category": "paris hilton",
+      "topic": "Inside Paris Hilton's Y2K digital archive and her secret tech investments",
+      "hook": "Everyone laughed at Paris Hilton's dumb blonde persona in 2005, while she was quietly investing in early social media tech.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 46
+    },
+    {
+      "category": "jesper wallstedt",
+      "topic": "Why Jesper Wallstedt is the future franchise goaltender the Minnesota Wild have been waiting for",
+      "hook": "Minnesota Wild fans, stop scrolling\u2014Jesper Wallstedt's AHL dominance proves he's ready to take over the NHL crease right now.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "jesper wallstedt",
+      "topic": "Breaking down Jesper Wallstedt's unique butterfly slide technique and butterfly positioning",
+      "hook": "Goalies, look at this clip of Jesper Wallstedt; his depth perception on lateral cross-crease moves is completely elite.",
+      "voice_style": "authoritative",
+      "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "don toliver concert",
+      "topic": "Rating the absolute wildest stage production elements from Don Toliver's latest tour setup",
+      "hook": "I went to the front row of the Don Toliver concert, and the pyrotechnics during 'No Idea' literally melted my eyebrows.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "don toliver concert",
+      "topic": "Surviving the mosh pit at a Don Toliver concert: A first-person survival guide",
+      "hook": "If you are planning to attend the next Don Toliver concert, you need to know these three unwritten mosh pit rules to survive.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "vgk",
+      "topic": "How the Vegas Golden Knights master the NHL trade deadline every single year",
+      "hook": "The Vegas Golden Knights front office operates like cold-blooded chess players, and their latest cap-space magic defies logic.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 49
+    },
+    {
+      "category": "vgk",
+      "topic": "Inside the electrifying pre-game show production at a VGK home game in T-Mobile Arena",
+      "hook": "Nobody puts on a pre-game show quite like VGK; stepping into T-Mobile Arena feels like entering a futuristic gladiator movie.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 43
+    },
+    {
+      "category": "don toliver tame impala",
+      "topic": "Deconstructing the psychedelic genre-bending fusion of the Don Toliver and Tame Impala collaboration",
+      "hook": "When Don Toliver and Tame Impala got into the studio together, they created a sonic masterpiece that changed trap music forever.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 46
+    },
+    {
+      "category": "don toliver tame impala",
+      "topic": "The hidden vocal layering tricks used on the Don Toliver and Tame Impala crossover track",
+      "producer": "Audio breakdown",
+      "hook": "Listen to how Kevin Parker's drums blend with Don Toliver's autotune melody\u2014it's a masterclass in cross-genre production.",
+      "voice_style": "authoritative",
+      "music_mood": "mysterious",
+      "target_duration": 41
+    },
+    {
+      "category": "prince harry meghan markle",
+      "topic": "Analyzing the media production empire being built by Prince Harry and Meghan Markle",
+      "hook": "Forget the royal drama; Prince Harry and Meghan Markle's behind-the-scenes content studio is quietly outperforming traditional networks.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 48
+    },
+    {
+      "category": "prince harry meghan markle",
+      "topic": "Decoding the body language of Prince Harry and Meghan Markle during their latest public appearance",
+      "hook": "Body language experts are freaking out over this subtle interaction between Prince Harry and Meghan Markle on the red carpet.",
       "voice_style": "mysterious",
       "music_mood": "mysterious",
       "target_duration": 45
     },
     {
-      "category": "Financial Hype & Collectible Auctions",
-      "topic": "The High-Stakes Pok\u00e9mon Card Auction War",
-      "hook": "The auction room just went silent, and here is why.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 44
-    },
-    {
-      "category": "Year-in-Review Recaps",
-      "topic": "2023's Most Unbelievable Cultural Shifts",
-      "hook": "2023 was a total fever dream, and these five moments prove it.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Cinematic Fan Edits",
-      "topic": "Noir Reimagining of Disney Princesses",
-      "hook": "What if Cinderella lived in a dark, 1940s crime thriller?",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 40
-    },
-    {
-      "category": "Fitness & Boxing Training Routines",
-      "topic": "Eliminating Beginner Mistakes in Heavy Bag Work",
-      "hook": "Stop punching like a beginner; do this to actually gain power.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 47
-    },
-    {
-      "category": "Retro Gaming & Collector Culture",
-      "topic": "The Lost Nintendo-PlayStation Collaboration",
-      "hook": "The console that never was, but changed gaming history forever.",
-      "voice_style": "mysterious",
-      "music_mood": "chill",
-      "target_duration": 43
-    },
-    {
-      "category": "Celebrity News & Red Carpet Fashion",
-      "topic": "Why Minimalist Fashion is Dying on the Red Carpet",
-      "hook": "The fashion world is officially over the 'Quiet Luxury' trend.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 41
-    },
-    {
-      "category": "Sports Highlights & Athlete Deep Dives",
-      "topic": "Formula 1 Driver Neck Strength Training",
-      "hook": "Even the pros are terrified of the G-force this training prevents.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 46
-    },
-    {
-      "category": "Parenting & Early Childhood Development Debates",
-      "topic": "The Digital Screen Time Controversy",
-      "hook": "Is your child's tablet actually rewriting their brain?",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 49
-    },
-    {
-      "category": "Holiday Gift Guides & Winter Aesthetic",
-      "topic": "Luxury DIY Candle Making for Gifting",
-      "hook": "Turn your kitchen into a luxury candle studio this winter.",
+      "category": "holiday prep",
+      "topic": "The 5-step master meal-prep schedule to make your holiday dinner completely stress-free",
+      "hook": "Stop spending Christmas day trapped in the kitchen; this reverse-engineering holiday prep schedule lets you relax with your family.",
       "voice_style": "friendly",
       "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "holiday prep",
+      "topic": "Pro-designer hacks for wrapping oddly shaped holiday gifts without wasting paper",
+      "hook": "If you struggle to wrap awkward holiday gifts, this Japanese department store folding technique will blow your mind.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 42
     },
     {
-      "category": "Nostalgic Pop Culture Commentary",
-      "topic": "Why the 2000s Aesthetic is Dominating TikTok",
-      "hook": "The Y2K era didn't die; it just waited for us to come back.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "category": "winter aesthetics",
+      "topic": "Curating the ultimate moody winter aesthetic for your living room on a budget",
+      "hook": "Transform your space into a hyper-cozy winter aesthetic cabin using just lighting, thrifted wool, and ambient shadows.",
+      "voice_style": "calm",
+      "music_mood": "chill",
       "target_duration": 44
     },
     {
-      "category": "Financial Hype & Collectible Auctions",
-      "topic": "Is the Sneaker Resale Market Dead?",
-      "hook": "Your sneaker collection might be a money pit, not a gold mine.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Year-in-Review Recaps",
-      "topic": "The Internet's Most Viral Memes of the Year",
-      "hook": "Forget the news; these are the memes that actually defined us.",
+      "category": "winter aesthetics",
+      "topic": "Cinematic camera settings to capture moody, snow-filled winter aesthetics on your phone",
+      "hook": "Your snow videos look flat because you're shooting on auto mode\u2014change these three settings to capture peak winter aesthetics.",
       "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Cinematic Fan Edits",
-      "topic": "Cyberpunk Pride & Prejudice Edit",
-      "hook": "A cinematic universe you were never supposed to see.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 43
-    },
-    {
-      "category": "Fitness & Boxing Training Routines",
-      "topic": "The 3-Minute Elite Shadowboxing Drill",
-      "hook": "The secret to an elite reaction time is in this one drill.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 40
+      "music_mood": "chill",
+      "target_duration": 47
     }
   ],
   "voice_music_pairs": [
     {
       "voice": "en-US-JennyNeural",
-      "rate": "-3%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
       "rate": "+5%",
       "music_mood": "dramatic"
     },
     {
       "voice": "en-US-EricNeural",
-      "rate": "-3%",
+      "rate": "+5%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
+      "voice": "en-US-GuyNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-JennyNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-AriaNeural",
       "rate": "+8%",
-      "music_mood": "inspirational"
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-ChristopherNeural",
-      "rate": "+8%",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
       "music_mood": "chill"
     },
     {
       "voice": "en-CA-LiamNeural",
       "rate": "+5%",
-      "music_mood": "inspirational"
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-AU-WilliamNeural",
-      "rate": "+8%",
+      "rate": "-3%",
       "music_mood": "dramatic"
     },
     {
       "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-GB-RyanNeural",
       "rate": "+5%",
-      "music_mood": "inspirational"
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "dramatic"
+      "rate": "+5%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
     }
   ],
   "concepts_used": 0,
