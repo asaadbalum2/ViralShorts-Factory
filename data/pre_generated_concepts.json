@@ -1,245 +1,245 @@
 {
-  "generated_at": "2026-12-05T14:40:09.267710",
-  "valid_until": "2026-12-05T23:59:09.267722",
+  "generated_at": "2026-12-06T14:38:11.917987",
+  "valid_until": "2026-12-06T23:59:11.917997",
   "categories": [
-    "Football Match Analysis & Predictions",
-    "Rising Sports Stars & Skill Highlights",
-    "AI & Tech Market Analysis",
-    "Culinary Reactions & Cooking Tutorials",
-    "Holiday Gift Guides & Winter Lifestyle",
-    "End-of-Year Retrospectives",
-    "Celebrity News & Pop Culture",
-    "Stock Market & Investing Tips",
-    "Premier League & Football League Updates",
-    "Athlete Lifestyle & Training Vlogs",
-    "Winter Aesthetic & Seasonal Trends",
-    "Niche Celebrity Commentary",
-    "AI-Driven Future Predictions",
-    "Professional Chef Lifestyle",
-    "Sports Betting & Statistical Insights"
+    "athletic vs real madrid match analysis",
+    "driver of the day reactions",
+    "republican party policy updates",
+    "todd blanche legal updates",
+    "is tee higgins playing this week fantasy advice",
+    "commanders vs titans game preview",
+    "troyes vs ol match breakdown",
+    "what time do the eagles play today schedule",
+    "nfl sunday predictions",
+    "december holiday vlogs",
+    "winter fashion styling",
+    "viral dance challenges",
+    "last minute holiday gift guides",
+    "weekend workout routines",
+    "comfort food recipes"
   ],
   "concepts": [
     {
-      "category": "Football Match Analysis & Predictions",
-      "topic": "Tactical error in the upcoming El Cl\u00e1sico",
-      "hook": "Pep Guardiola just made a mistake that could cost him the Champions League title.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Rising Sports Stars & Skill Highlights",
-      "topic": "Lamine Yamal's technical breakdown",
-      "hook": "Is Lamine Yamal actually the heir to Messi's throne, or is it just hype?",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "AI & Tech Market Analysis",
-      "topic": "OpenAI's Sora and the future of film",
-      "hook": "The film industry is about to be completely destroyed by this one AI tool.",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Culinary Reactions & Cooking Tutorials",
-      "topic": "Trying the world's most expensive chocolate",
-      "hook": "I spent $500 on a single bar of chocolate to see if it actually tastes like heaven.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Holiday Gift Guides & Winter Lifestyle",
-      "topic": "Minimalist tech gifts under $50",
-      "hook": "Stop buying boring gifts this year; these five gadgets are game changers.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "End-of-Year Retrospectives",
-      "topic": "The year that redefined streaming wars",
-      "hook": "2024 was the year traditional TV officially died, and here is why.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Celebrity News & Pop Culture",
-      "topic": "The mystery behind a pop star's sudden hiatus",
-      "hook": "The real reason she vanished from the spotlight has nothing to do with her music.",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Stock Market & Investing Tips",
-      "topic": "The danger of 'FOMO' investing",
-      "hook": "Your bank account is losing money every single day because you're following the crowd.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Premier League & Football League Updates",
-      "topic": "Arsenal's title race survival tactics",
-      "hook": "Is the Premier League title officially out of reach for Arsenal?",
-      "voice_style": "energetic",
-      "music_mood": "dramatic",
-      "target_duration": 40
-    },
-    {
-      "category": "Athlete Lifestyle & Training Vlogs",
-      "topic": "Elite marathon runner morning routine",
-      "hook": "The 4 AM ritual that makes world-class marathon runners unstoppable.",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Football Match Analysis & Predictions",
-      "topic": "The underdog dark horse for the Euro Cup",
-      "hook": "Nobody is talking about this team, but they are about to shock the world.",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Rising Sports Stars & Skill Highlights",
-      "topic": "The most insane dunk of the season",
-      "hook": "He's only 17 and he just did something that should be physically impossible.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "AI & Tech Market Analysis",
-      "topic": "NVIDIA's dominance in the AI era",
-      "hook": "NVIDIA isn't just a chip company anymore\u2014it's the new engine of the world.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 50
-    },
-    {
-      "category": "Culinary Reactions & Cooking Tutorials",
-      "topic": "Making the viral 'Cloud Bread' recipe",
-      "hook": "Stop making regular bread; this fluffy cloud texture will change your life.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Holiday Gift Guides & Winter Lifestyle",
-      "topic": "Cozy winter home aesthetic decor",
-      "hook": "Transform your living room into a winter sanctuary with just these three items.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "End-of-Year Retrospectives",
-      "topic": "The most impactful scientific discovery of 2024",
-      "hook": "This one discovery in 2024 just changed how we view the entire universe.",
-      "voice_style": "mysterious",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Celebrity News & Pop Culture",
-      "topic": "Red carpet fashion analysis",
-      "hook": "The one fashion choice that just cost this celebrity their entire reputation.",
+      "category": "athletic vs real madrid match analysis",
+      "topic": "How Athletic Bilbao's high press completely suffocated Jude Bellingham in the first half",
+      "hook": "Real Madrid thought they had solved their midfield problem, until San Mam\u00e9s turned the oxygen off.",
       "voice_style": "dramatic",
       "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "athletic vs real madrid match analysis",
+      "topic": "The tactical shift Carlo Ancelotti made at halftime that salvaged a point away from home",
+      "hook": "Ancelotti looked completely lost on the bench, but this one 45th-minute tactical switch saved Real Madrid.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 42
+    },
+    {
+      "category": "driver of the day reactions",
+      "topic": "Fan outrage over rookie Franco Colapinto missing out on Driver of the Day after a chaotic wet-weather masterclass",
+      "hook": "F1 fans are rioting in the comments because the actual Driver of the Day got robbed.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 48
+    },
+    {
+      "category": "driver of the day reactions",
+      "topic": "Breaking down the shocking landslide vote that gave a backmarker team Driver of the Day",
+      "hook": "You won't BELIEVE who just stole the Driver of the Day trophy from Max Verstappen.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Stock Market & Investing Tips",
-      "topic": "Dividend investing for beginners",
-      "hook": "How to turn $100 into a monthly paycheck without ever working a second job.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
+      "category": "republican party policy updates",
+      "topic": "The proposed tax credit overhaul for domestic manufacturing and what it means for middle-class families",
+      "hook": "The GOP just dropped a brand new economic proposal that could drastically change your next tax return.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
       "target_duration": 45
     },
     {
-      "category": "Premier League & Football League Updates",
-      "topic": "The truth behind recent transfer rumors",
-      "hook": "The secret meeting that just changed the entire transfer window.",
+      "category": "republican party policy updates",
+      "topic": "New border security funding bill requirements and how they impact state-level federal grants",
+      "hook": "Nobody is talking about the hidden clause in the Republican party's latest border funding blueprint.",
       "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 45
+      "music_mood": "mysterious",
+      "target_duration": 50
     },
     {
-      "category": "Athlete Lifestyle & Training Vlogs",
-      "topic": "MMA fighter's recovery secrets",
-      "hook": "The weird way pro fighters recover so they can go back into the cage tomorrow.",
+      "category": "todd blanche legal updates",
+      "topic": "Todd Blanche's strategic filing regarding upcoming sentencing guidelines and appellate arguments",
+      "hook": "Todd Blanche just made a masterclass legal move that completely flips the script on the defense strategy.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "todd blanche legal updates",
+      "topic": "Analyzing Todd Blanche's recent courthouse press briefing and the subtle messages sent to the judge",
+      "hook": "If you look closely at what Todd Blanche said outside the courthouse today, you'll realize the trial isn't actually over.",
+      "voice_style": "mysterious",
+      "music_mood": "suspenseful",
+      "target_duration": 42
+    },
+    {
+      "category": "is tee higgins playing this week fantasy advice",
+      "topic": "Tee Higgins' latest practice report status and pivoting to emergency waiver wire replacements",
+      "hook": "Stop what you're doing and take Tee Higgins out of your fantasy lineup right now.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 46
+    },
+    {
+      "category": "is tee higgins playing this week fantasy advice",
+      "topic": "Decoding Zac Taylor's cryptic coach-speak regarding Tee Higgins' hamstring injury designation",
+      "hook": "Zac Taylor is hiding something about Tee Higgins, and your fantasy championship depends on figuring it out.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 40
+    },
+    {
+      "category": "commanders vs titans game preview",
+      "topic": "Jayden Daniels vs the Titans Cover-3 zone defense: Why this rookie is about to drop 300 yards",
+      "hook": "Titans defenders have no idea what's coming for them when Jayden Daniels steps onto the field this Sunday.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 47
+    },
+    {
+      "category": "commanders vs titans game preview",
+      "topic": "How Tennessee's defensive front plans to contain Washington's zone-read rushing attack",
+      "hook": "This one matchup in the trenches is going to completely decide the Commanders vs Titans game.",
       "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 45
+    },
+    {
+      "category": "troyes vs ol match breakdown",
+      "topic": "Lyon's defensive frailties on set pieces and how Troyes plans to exploit them in Ligue 2",
+      "hook": "Lyon is falling apart defensively, and Troyes has a secret weapon ready to expose them.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 43
+    },
+    {
+      "category": "troyes vs ol match breakdown",
+      "topic": "Tactical analysis of Lyon's new winger and his head-to-head battle against Troyes' veteran fullback",
+      "hook": "You need to watch this specific 1v1 matchup during the Troyes vs Lyon clash\u2014it\u2019s going to be a bloodbath.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 41
+    },
+    {
+      "category": "what time do the eagles play today schedule",
+      "topic": "Flex scheduling adjustments and the exact kickoff time for today's Philadelphia Eagles showdown",
+      "hook": "If you think the Eagles game starts at 1 PM today, you are completely wrong and about to miss the opening kickoff.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "what time do the eagles play today schedule",
+      "topic": "Weather delay risks and updated broadcast channel information for today's Eagles game",
+      "hook": "Wait, did the Eagles game time just get changed? Here is your ultimate Sunday broadcast schedule update.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "nfl sunday predictions",
+      "topic": "Three massive underdogs that are outright locking in to win their matchups this Sunday",
+      "hook": "Vegas got these three NFL spreads completely wrong, and I'm putting my money where my mouth is.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 49
+    },
+    {
+      "category": "nfl sunday predictions",
+      "topic": "Weather forecast chaos in Green Bay and how it wrecks the over/under for today's game",
+      "hook": "Do NOT touch any over/under bets today until you see what the weather is doing in Lambeau.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 44
+    },
+    {
+      "category": "december holiday vlogs",
+      "topic": "Visiting the coziest underground Christmas market in Europe hidden inside a medieval salt mine",
+      "hook": "I found the most magical, secret Christmas market in the world, and almost nobody is here.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 50
+    },
+    {
+      "category": "december holiday vlogs",
+      "topic": "Baking traditional family holiday recipes in a snowy cabin with zero modern kitchen gadgets",
+      "hook": "Spend a snowy December afternoon with me making my grandmother's secret 100-year-old holiday cookie recipe.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 48
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
+      "voice": "en-US-JennyNeural",
       "rate": "+0%",
       "music_mood": "mysterious"
     },
     {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
       "voice": "en-US-GuyNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "-3%",
       "music_mood": "dramatic"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "+8%",
+      "rate": "+0%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-AU-WilliamNeural",
       "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+0%",
       "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-DavisNeural",
       "rate": "+5%",
-      "music_mood": "inspirational"
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
     },
     {
       "voice": "en-US-JennyNeural",
@@ -247,14 +247,14 @@
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
       "voice": "en-US-MichelleNeural",
       "rate": "+0%",
-      "music_mood": "mysterious"
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
     }
   ],
   "concepts_used": 0,
