@@ -1,259 +1,259 @@
 {
-  "generated_at": "2026-12-06T14:38:11.917987",
-  "valid_until": "2026-12-06T23:59:11.917997",
+  "generated_at": "2026-12-07T17:27:39.695915",
+  "valid_until": "2026-12-07T23:59:39.695924",
   "categories": [
-    "athletic vs real madrid match analysis",
-    "driver of the day reactions",
-    "republican party policy updates",
-    "todd blanche legal updates",
-    "is tee higgins playing this week fantasy advice",
-    "commanders vs titans game preview",
-    "troyes vs ol match breakdown",
-    "what time do the eagles play today schedule",
-    "nfl sunday predictions",
-    "december holiday vlogs",
-    "winter fashion styling",
-    "viral dance challenges",
-    "last minute holiday gift guides",
-    "weekend workout routines",
-    "comfort food recipes"
+    "Sports Match Analysis & Highlights",
+    "Gaming Leaks & Hardware News",
+    "Celebrity Gossip & Pop Culture Updates",
+    "Social Justice & Advocacy Commentary",
+    "Athlete Lifestyle & Training Routines",
+    "Holiday Lifestyle & Winter Aesthetics",
+    "Pop Culture Nostalgia",
+    "Tech & PC Gaming Setup",
+    "Daily News Reaction",
+    "Winter Fashion & Seasonal GRWM",
+    "Motivational Athlete Content",
+    "Comedy & Relatable POV Skits",
+    "Sports Betting & Predictions",
+    "Educational Social Explainer Videos",
+    "End-of-Year Recap & Reflection"
   ],
   "concepts": [
     {
-      "category": "athletic vs real madrid match analysis",
-      "topic": "How Athletic Bilbao's high press completely suffocated Jude Bellingham in the first half",
-      "hook": "Real Madrid thought they had solved their midfield problem, until San Mam\u00e9s turned the oxygen off.",
-      "voice_style": "dramatic",
+      "category": "Sports Match Analysis & Highlights",
+      "topic": "NBA Playoff Momentum Shift",
+      "hook": "Everyone missed the exact moment this game was lost in the second quarter.",
+      "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "athletic vs real madrid match analysis",
-      "topic": "The tactical shift Carlo Ancelotti made at halftime that salvaged a point away from home",
-      "hook": "Ancelotti looked completely lost on the bench, but this one 45th-minute tactical switch saved Real Madrid.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
+      "category": "Gaming Leaks & Hardware News",
+      "topic": "PS5 Pro Spec Leaks",
+      "hook": "Stop saving for the base model, because this leak just changed everything.",
+      "voice_style": "energetic",
+      "music_mood": "mysterious",
       "target_duration": 42
     },
     {
-      "category": "driver of the day reactions",
-      "topic": "Fan outrage over rookie Franco Colapinto missing out on Driver of the Day after a chaotic wet-weather masterclass",
-      "hook": "F1 fans are rioting in the comments because the actual Driver of the Day got robbed.",
-      "voice_style": "energetic",
+      "category": "Celebrity Gossip & Pop Culture Updates",
+      "topic": "Timoth\u00e9e Chalamet's Red Carpet Evolution",
+      "hook": "Is this the moment Chalamet officially redefined Hollywood's style rules?",
+      "voice_style": "friendly",
       "music_mood": "upbeat",
       "target_duration": 48
     },
     {
-      "category": "driver of the day reactions",
-      "topic": "Breaking down the shocking landslide vote that gave a backmarker team Driver of the Day",
-      "hook": "You won't BELIEVE who just stole the Driver of the Day trophy from Max Verstappen.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "republican party policy updates",
-      "topic": "The proposed tax credit overhaul for domestic manufacturing and what it means for middle-class families",
-      "hook": "The GOP just dropped a brand new economic proposal that could drastically change your next tax return.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
-      "target_duration": 45
-    },
-    {
-      "category": "republican party policy updates",
-      "topic": "New border security funding bill requirements and how they impact state-level federal grants",
-      "hook": "Nobody is talking about the hidden clause in the Republican party's latest border funding blueprint.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
+      "category": "Social Justice & Advocacy Commentary",
+      "topic": "The Hidden Cost of Fast Fashion",
+      "hook": "Your $5 t-shirt has a much darker story than you realize.",
+      "voice_style": "calm",
+      "music_mood": "dramatic",
       "target_duration": 50
     },
     {
-      "category": "todd blanche legal updates",
-      "topic": "Todd Blanche's strategic filing regarding upcoming sentencing guidelines and appellate arguments",
-      "hook": "Todd Blanche just made a masterclass legal move that completely flips the script on the defense strategy.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
+      "category": "Athlete Lifestyle & Training Routines",
+      "topic": "Erling Haaland's High-Performance Diet",
+      "hook": "What a world-class striker actually eats to maintain 25mph sprinting speed.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Holiday Lifestyle & Winter Aesthetics",
+      "topic": "Minimalist Scandinavian Winter Decor",
+      "hook": "How to make your tiny apartment feel like a cozy Nordic cabin in three steps.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 40
+    },
+    {
+      "category": "Pop Culture Nostalgia",
+      "topic": "The Rise and Fall of Vine",
+      "hook": "Remember when six seconds was all we needed to change the internet forever?",
+      "voice_style": "friendly",
+      "music_mood": "chill",
       "target_duration": 44
     },
     {
-      "category": "todd blanche legal updates",
-      "topic": "Analyzing Todd Blanche's recent courthouse press briefing and the subtle messages sent to the judge",
-      "hook": "If you look closely at what Todd Blanche said outside the courthouse today, you'll realize the trial isn't actually over.",
-      "voice_style": "mysterious",
-      "music_mood": "suspenseful",
+      "category": "Tech & PC Gaming Setup",
+      "topic": "Invisible Cable Management Hacks",
+      "hook": "Stop letting messy cables ruin your expensive gaming aesthetic.",
+      "voice_style": "authoritative",
+      "music_mood": "chill",
       "target_duration": 42
     },
     {
-      "category": "is tee higgins playing this week fantasy advice",
-      "topic": "Tee Higgins' latest practice report status and pivoting to emergency waiver wire replacements",
-      "hook": "Stop what you're doing and take Tee Higgins out of your fantasy lineup right now.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 46
-    },
-    {
-      "category": "is tee higgins playing this week fantasy advice",
-      "topic": "Decoding Zac Taylor's cryptic coach-speak regarding Tee Higgins' hamstring injury designation",
-      "hook": "Zac Taylor is hiding something about Tee Higgins, and your fantasy championship depends on figuring it out.",
+      "category": "Daily News Reaction",
+      "topic": "AI's Impact on Creative Industries",
+      "hook": "The news just dropped, and it is a massive wake-up call for every digital artist.",
       "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 40
-    },
-    {
-      "category": "commanders vs titans game preview",
-      "topic": "Jayden Daniels vs the Titans Cover-3 zone defense: Why this rookie is about to drop 300 yards",
-      "hook": "Titans defenders have no idea what's coming for them when Jayden Daniels steps onto the field this Sunday.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "music_mood": "intense",
       "target_duration": 47
     },
     {
-      "category": "commanders vs titans game preview",
-      "topic": "How Tennessee's defensive front plans to contain Washington's zone-read rushing attack",
-      "hook": "This one matchup in the trenches is going to completely decide the Commanders vs Titans game.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "troyes vs ol match breakdown",
-      "topic": "Lyon's defensive frailties on set pieces and how Troyes plans to exploit them in Ligue 2",
-      "hook": "Lyon is falling apart defensively, and Troyes has a secret weapon ready to expose them.",
-      "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 43
-    },
-    {
-      "category": "troyes vs ol match breakdown",
-      "topic": "Tactical analysis of Lyon's new winger and his head-to-head battle against Troyes' veteran fullback",
-      "hook": "You need to watch this specific 1v1 matchup during the Troyes vs Lyon clash\u2014it\u2019s going to be a bloodbath.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 41
-    },
-    {
-      "category": "what time do the eagles play today schedule",
-      "topic": "Flex scheduling adjustments and the exact kickoff time for today's Philadelphia Eagles showdown",
-      "hook": "If you think the Eagles game starts at 1 PM today, you are completely wrong and about to miss the opening kickoff.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "what time do the eagles play today schedule",
-      "topic": "Weather delay risks and updated broadcast channel information for today's Eagles game",
-      "hook": "Wait, did the Eagles game time just get changed? Here is your ultimate Sunday broadcast schedule update.",
+      "category": "Winter Fashion & Seasonal GRWM",
+      "topic": "Mastering the Art of Layering",
+      "hook": "Stop wearing just one heavy jacket; this is how you actually layer for sub-zero temps.",
       "voice_style": "friendly",
-      "music_mood": "chill",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "nfl sunday predictions",
-      "topic": "Three massive underdogs that are outright locking in to win their matchups this Sunday",
-      "hook": "Vegas got these three NFL spreads completely wrong, and I'm putting my money where my mouth is.",
-      "voice_style": "energetic",
+      "category": "Sports Match Analysis & Highlights",
+      "topic": "Formula 1 Tire Strategy Failures",
+      "hook": "This wasn't just a bad pit stop, it was a tactical disaster that cost the championship.",
+      "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 49
     },
     {
-      "category": "nfl sunday predictions",
-      "topic": "Weather forecast chaos in Green Bay and how it wrecks the over/under for today's game",
-      "hook": "Do NOT touch any over/under bets today until you see what the weather is doing in Lambeau.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 44
+      "category": "Gaming Leaks & Hardware News",
+      "topic": "GTA VI Map Size Rumors",
+      "hook": "The latest leaked GTA VI map might be twice as big as we ever imagined.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 43
     },
     {
-      "category": "december holiday vlogs",
-      "topic": "Visiting the coziest underground Christmas market in Europe hidden inside a medieval salt mine",
-      "hook": "I found the most magical, secret Christmas market in the world, and almost nobody is here.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
+      "category": "Celebrity Gossip & Pop Culture Updates",
+      "topic": "Met Gala Unspoken Tensions",
+      "hook": "Did anyone else catch that awkward glance between these two stars during the livestream?",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 41
+    },
+    {
+      "category": "Social Justice & Advocacy Commentary",
+      "topic": "Urban Accessibility Issues",
+      "hook": "Why most modern cities are actually designed to exclude the people who need them most.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
       "target_duration": 50
     },
     {
-      "category": "december holiday vlogs",
-      "topic": "Baking traditional family holiday recipes in a snowy cabin with zero modern kitchen gadgets",
-      "hook": "Spend a snowy December afternoon with me making my grandmother's secret 100-year-old holiday cookie recipe.",
+      "category": "Athlete Lifestyle & Training Routines",
+      "topic": "Simone Biles' Mental Resilience Routine",
+      "hook": "The secret to staying at the top isn't physical\u2014it's how she manages the mental game.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 46
+    },
+    {
+      "category": "Holiday Lifestyle & Winter Aesthetics",
+      "topic": "Homemade Spiced Winter Cider",
+      "hook": "The scent of Christmas in a single glass\u2014and it's easier than you think.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 40
+    },
+    {
+      "category": "Pop Culture Nostalgia",
+      "topic": "The Era of the iPod Click-Wheel",
+      "hook": "If you remember the feeling of the click-wheel, you were there for the golden age of music.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "Tech & PC Gaming Setup",
+      "topic": "Custom Mechanical Keyboard Sound Test",
+      "hook": "The sound of this specific keyboard build is literally addictive.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Daily News Reaction",
+      "topic": "New Mars Rover Discoveries",
+      "hook": "NASA just found something on Mars that wasn't in the original mission plan.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 48
+    },
+    {
+      "category": "Winter Fashion & Seasonal GRWM",
+      "topic": "The 'Old Money' Winter Aesthetic",
+      "hook": "How to look expensive this winter without breaking your entire budget.",
       "voice_style": "friendly",
       "music_mood": "chill",
-      "target_duration": 48
+      "target_duration": 44
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-JennyNeural",
+      "voice": "en-US-GuyNeural",
       "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
+      "voice": "en-AU-WilliamNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+8%",
+      "voice": "en-US-MichelleNeural",
+      "rate": "+0%",
       "music_mood": "inspirational"
     },
     {
       "voice": "en-US-EricNeural",
       "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
       "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-MichelleNeural",
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
       "rate": "-3%",
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-GB-RyanNeural",
+      "voice": "en-AU-WilliamNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-DavisNeural",
       "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+5%",
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-JennyNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+5%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-AU-WilliamNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-DavisNeural",
       "rate": "+5%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
       "music_mood": "upbeat"
     }
   ],
