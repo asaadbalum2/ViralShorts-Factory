@@ -1,234 +1,244 @@
 {
-  "generated_at": "2026-12-08T17:03:02.667907",
-  "valid_until": "2026-12-08T23:59:02.667916",
+  "generated_at": "2026-12-09T19:20:06.941900",
+  "valid_until": "2026-12-09T23:59:06.941912",
   "categories": [
-    "melania trump kennedy center honors outfit",
-    "barcelona vs espanyol",
-    "keisha lance",
-    "dark energy",
-    "2026 college football underperforming teams",
-    "frank miller",
-    "carey hart",
-    "holiday recipe hacks",
-    "last minute holiday shopping",
-    "winter fashion trends",
-    "gym motivation",
-    "study tips for finals",
-    "cozy home aesthetics",
-    "diy holiday gifts",
-    "tech gadget reviews"
+    "True Crime & Security Alerts",
+    "J-Pop & Anime Aesthetics",
+    "College Basketball Analysis",
+    "International Soccer Highlights",
+    "Pro Golf Breakdowns",
+    "Athletic Talent Spotlights",
+    "Historical Storytelling & Edutainment",
+    "Holiday Gift Guides & Shopping Hauls",
+    "Winter Wellness & Cozy Living",
+    "Year-in-Review Recaps",
+    "AI Productivity Tools",
+    "Festive Quick-Recipes",
+    "2027 Financial Planning & Budgeting",
+    "POV Relatable Comedy",
+    "Oddly Satisfying ASMR"
   ],
   "concepts": [
     {
-      "category": "melania trump kennedy center honors outfit",
-      "topic": "Decoding the hidden political messaging behind Melania's iconic white tailored suit at the Kennedy Center",
-      "hook": "Everyone missed the massive style statement Melania Trump made at the Kennedy Center Honors\u2014until now.",
-      "voice_style": "mysterious",
+      "category": "True Crime & Security Alerts",
+      "topic": "QR Code 'Quishing' Scams",
+      "hook": "That QR code you just scanned at the restaurant might have just drained your bank account.",
+      "voice_style": "authoritative",
       "music_mood": "mysterious",
       "target_duration": 45
     },
     {
-      "category": "melania trump kennedy center honors outfit",
-      "topic": "Comparing the staggering cost of Melania Trump's gala gown to historical First Lady fashion faux pas",
-      "hook": "Was Melania Trump's Kennedy Center outfit a fashion triumph or a multi-thousand-dollar miscalculation?",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 42
-    },
-    {
-      "category": "barcelona vs espanyol",
-      "topic": "The fierce tactical battle that decided the Catalan derby and why Xavi's squad barely survived",
-      "hook": "Espanyol almost pulled off the greatest upset of the season against Barcelona, and nobody is talking about how.",
-      "voice_style": "energetic",
+      "category": "True Crime & Security Alerts",
+      "topic": "The Isabella Stewart Gardner Museum Heist",
+      "hook": "Two men walked in as cops and walked out with $500 million in art\u2014and they've never been found.",
+      "voice_style": "dramatic",
       "music_mood": "intense",
       "target_duration": 48
     },
     {
-      "category": "barcelona vs espanyol",
-      "topic": "The intense referee controversy and red card drama that completely flipped the Barcelona vs Espanyol rivalry match",
-      "hook": "This single referee decision in the Barcelona versus Espanyol derby completely changed the La Liga title race.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 40
+      "category": "J-Pop & Anime Aesthetics",
+      "topic": "The Visual Language of Studio Ghibli Food",
+      "hook": "Ever wonder why anime food looks more delicious than real food? Here is the secret.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 42
     },
     {
-      "category": "keisha lance",
-      "topic": "Tracing Keisha Lance Bottoms' incredible political trajectory and her surprising next big career move",
-      "hook": "What is Keisha Lance Bottoms actually planning next? The clues have been right in front of us.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
+      "category": "J-Pop & Anime Aesthetics",
+      "topic": "The Evolution of Tokyo Street Style (80s vs Now)",
+      "hook": "From neon shoulder pads to futuristic tech-wear: this is how Tokyo redefined cool.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "keisha lance",
-      "topic": "How Keisha Lance Bottoms handled Atlanta's biggest modern crises behind closed doors",
-      "hook": "The untold story of the exact night Keisha Lance Bottoms had to make the hardest leadership call of her career.",
+      "category": "College Basketball Analysis",
+      "topic": "The Impact of NIL Deals on Mid-Major Recruitment",
+      "hook": "The million-dollar athlete is no longer just for Duke and Kentucky.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "College Basketball Analysis",
+      "topic": "Anatomy of the Perfect Big Ten Pick-and-Roll",
+      "hook": "This is the exact second a defense collapses, and here is why the shooter is wide open.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "International Soccer Highlights",
+      "topic": "Xabi Alonso's Tactical Revolution at Bayer Leverkusen",
+      "hook": "How one man turned a struggling team into an invincible machine in a single season.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
+      "target_duration": 49
+    },
+    {
+      "category": "International Soccer Highlights",
+      "topic": "The Rise of the Inverted Fullback",
+      "hook": "Why the best defenders in the world are suddenly playing in the middle of the pitch.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 44
+    },
+    {
+      "category": "Pro Golf Breakdowns",
+      "topic": "The Physics of the 'Stinger' Shot",
+      "hook": "One inch of movement in your hips is the difference between a birdie and a bunker.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 46
+    },
+    {
+      "category": "Pro Golf Breakdowns",
+      "topic": "Tiger Woods' Short Game Psychology",
+      "hook": "It's not the drive; it's the three feet of grass where the game is actually won.",
       "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 41
+    },
+    {
+      "category": "Athletic Talent Spotlights",
+      "topic": "Biomechanics of Simone Biles' Yurchenko Double Pike",
+      "hook": "What happens to the human body when it rotates this fast in mid-air?",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Athletic Talent Spotlights",
+      "topic": "Ultra-Marathoners' Brain Chemistry",
+      "hook": "How do people run 100 miles without stopping, and what happens to their mind at mile 80?",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 48
+    },
+    {
+      "category": "Historical Storytelling & Edutainment",
+      "topic": "The War of the Bucket (Modena vs Bologna)",
+      "hook": "Believe it or not, thousands of people once died in a war started by a stolen wooden bucket.",
+      "voice_style": "mysterious",
       "music_mood": "dramatic",
       "target_duration": 47
     },
     {
-      "category": "dark energy",
-      "topic": "New James Webb Space Telescope data reveals dark energy might actually be tearing the universe apart faster",
-      "hook": "Scientists just found terrifying proof that dark energy is behaving in a way physics can't explain.",
+      "category": "Historical Storytelling & Edutainment",
+      "topic": "The Roanoke Colony Disappearance",
+      "hook": "An entire village vanished, leaving only one cryptic word carved into a tree.",
       "voice_style": "mysterious",
       "music_mood": "mysterious",
-      "target_duration": 44
-    },
-    {
-      "category": "dark energy",
-      "topic": "Breaking down the cosmic mystery of dark energy using simple everyday objects",
-      "hook": "If dark energy makes up 70 percent of our universe, why can't modern science touch it or see it?",
-      "voice_style": "friendly",
-      "music_mood": "chill",
       "target_duration": 50
     },
     {
-      "category": "2026 college football underperforming teams",
-      "topic": "Predicting which powerhouse college football programs will completely implode in the 2026 season",
-      "hook": "These three college football bluebloods are on a guaranteed crash course for disaster by the 2026 season.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 46
-    },
-    {
-      "category": "2026 college football underperforming teams",
-      "topic": "Why massive recruiting blunders are setting up these specific 2026 college football teams for absolute failure",
-      "hook": "Stop buying the hype\u2014this projected top-tier college football team is actually total fraud for 2026.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 43
-    },
-    {
-      "category": "frank miller",
-      "topic": "Analyzing Frank Miller's gritty noir art style and how it permanently revolutionized the comic book industry",
-      "hook": "How one single comic book artist changed Hollywood storytelling forever without ever directing a blockbusting movie.",
-      "voice_style": "energetic",
-      "music_mood": "inspirational",
-      "target_duration": 45
-    },
-    {
-      "category": "frank miller",
-      "topic": "The hidden artistic references and brutal drafting techniques behind Frank Miller's Sin City masterpieces",
-      "hook": "Look closely at this panel from Frank Miller's Sin City\u2014you've probably missed this hidden Easter egg.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 41
-    },
-    {
-      "category": "carey hart",
-      "topic": "Inside Carey Hart's transition from rebellious motocross legend to devoted, hands-on family man",
-      "hook": "You won't believe how extreme sports icon Carey Hart spends his weekends now compared to his wild past.",
+      "category": "Holiday Gift Guides & Shopping Hauls",
+      "topic": "The Digital Detox Gift Bundle",
+      "hook": "The best gift you can give this year is actually... nothing electronic.",
       "voice_style": "friendly",
       "music_mood": "chill",
-      "target_duration": 48
-    },
-    {
-      "category": "carey hart",
-      "topic": "The crazy custom motorcycle build Carey Hart spent two entire years engineering in his secret workshop",
-      "hook": "Carey Hart just built a custom motorcycle that breaks every single rule of modern bike design.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
       "target_duration": 42
     },
     {
-      "category": "holiday recipe hacks",
-      "topic": "Three genius holiday cooking hacks using canned cranberry sauce that will fool your entire family",
-      "hook": "Stop spending hours in the kitchen\u2014this bizarre canned cranberry sauce hack looks like a five-star pastry.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "holiday recipe hacks",
-      "topic": "The viral butter-board trend turned into a savory holiday appetizer hack for stress-free hosting",
-      "hook": "This five-minute holiday grazing board hack is about to make you the favorite host of the year.",
+      "category": "Holiday Gift Guides & Shopping Hauls",
+      "topic": "High-End 'Clean Girl' Aesthetic Dupes",
+      "hook": "Stop spending $100 on this viral skincare\u2014I found the $10 version that works better.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 40
+      "target_duration": 44
     },
     {
-      "category": "last minute holiday shopping",
-      "topic": "Genius last-minute holiday gift ideas you can grab at the grocery store checkout lane that look expensive",
-      "hook": "Panicking because you forgot holiday gifts? Here are four grocery store items you can turn into luxury presents.",
-      "voice_style": "friendly",
+      "category": "Winter Wellness & Cozy Living",
+      "topic": "The Science of Cold Plunging for Mental Health",
+      "hook": "Why are thousands of people jumping into frozen lakes every morning to fix their mood?",
+      "voice_style": "calm",
       "music_mood": "chill",
       "target_duration": 46
     },
     {
-      "category": "last minute holiday shopping",
-      "topic": "How to hack expedited shipping deadlines so your last-minute holiday packages actually arrive on time",
-      "hook": "Do not pay extra for express shipping until you know this secret holiday shopping loophole.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 44
-    },
-    {
-      "category": "winter fashion trends",
-      "topic": "Styling statement oversized faux-fur coats without looking like a walking teddy bear this winter",
-      "hook": "The biggest winter fashion trend of the year is super hard to style\u2014unless you use this exact trick.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "winter fashion trends",
-      "topic": "High-street fashion dupes for this season's most viral luxury runway winter boots",
-      "hook": "Why spend twelve hundred dollars on these winter boots when you can thrift-hack them for twenty bucks?",
-      "voice_style": "energetic",
+      "category": "Winter Wellness & Cozy Living",
+      "topic": "Designing a Low-Sensory Winter Sanctuary",
+      "hook": "Your home should be a sanctuary, not a stress-zone, during the winter blues.",
+      "voice_style": "calm",
       "music_mood": "chill",
       "target_duration": 43
+    },
+    {
+      "category": "Year-in-Review Recaps",
+      "topic": "The Most Influential Internet Micro-Trends of the Year",
+      "hook": "From 'Mob Wife' to 'Quiet Luxury'\u2014here is how your style was manipulated this year.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 47
+    },
+    {
+      "category": "Year-in-Review Recaps",
+      "topic": "The Year's Biggest Sporting Cinderella Stories",
+      "hook": "Nobody saw these three underdogs coming, but they redefined the sporting world.",
+      "voice_style": "dramatic",
+      "music_mood": "inspirational",
+      "target_duration": 49
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-DavisNeural",
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+0%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "+8%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-EricNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
       "rate": "+0%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+5%",
       "music_mood": "dramatic"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-GuyNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+5%",
       "music_mood": "upbeat"
     },
     {
@@ -237,22 +247,12 @@
       "music_mood": "intense"
     },
     {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
       "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "+8%",
       "music_mood": "mysterious"
     }
