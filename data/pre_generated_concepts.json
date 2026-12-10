@@ -1,245 +1,205 @@
 {
-  "generated_at": "2026-12-09T19:20:06.941900",
-  "valid_until": "2026-12-09T23:59:06.941912",
+  "generated_at": "2026-12-10T21:14:22.854296",
+  "valid_until": "2026-12-10T23:59:22.854305",
   "categories": [
-    "True Crime & Security Alerts",
-    "J-Pop & Anime Aesthetics",
-    "College Basketball Analysis",
-    "International Soccer Highlights",
-    "Pro Golf Breakdowns",
-    "Athletic Talent Spotlights",
-    "Historical Storytelling & Edutainment",
-    "Holiday Gift Guides & Shopping Hauls",
-    "Winter Wellness & Cozy Living",
-    "Year-in-Review Recaps",
-    "AI Productivity Tools",
-    "Festive Quick-Recipes",
-    "2027 Financial Planning & Budgeting",
-    "POV Relatable Comedy",
-    "Oddly Satisfying ASMR"
+    "Football/Soccer Match Highlights",
+    "Athlete Deep Dives & Skill Clips",
+    "Real-Time News & Health Updates",
+    "Winter Weather & Emergency Preparedness",
+    "Travel Safety & Road Trip Advice",
+    "Sports Standings & Tactical Analysis",
+    "Holiday Travel Logistics",
+    "Sports Reaction & Fan Culture",
+    "Winter Lifestyle & Aesthetics",
+    "News Commentary & Rapid News Updates",
+    "Athlete Motivation & Training",
+    "Seasonal Survival Hacks",
+    "Travel Comedy & Relatable Struggles",
+    "Sports Debates & Rankings",
+    "Daily News Digest"
   ],
   "concepts": [
     {
-      "category": "True Crime & Security Alerts",
-      "topic": "QR Code 'Quishing' Scams",
-      "hook": "That QR code you just scanned at the restaurant might have just drained your bank account.",
-      "voice_style": "authoritative",
-      "music_mood": "mysterious",
+      "category": "Football/Soccer Match Highlights",
+      "topic": "The 94th-minute Champions League miracle",
+      "hook": "Nobody thought it was possible, until this exact moment happened.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "True Crime & Security Alerts",
-      "topic": "The Isabella Stewart Gardner Museum Heist",
-      "hook": "Two men walked in as cops and walked out with $500 million in art\u2014and they've never been found.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 48
+      "category": "Athlete Deep Dives & Skill Clips",
+      "topic": "Kylian Mbapp\u00e9's explosive acceleration physics",
+      "hook": "It\u2019s not just speed; it\u2019s the way his mechanics break the laws of physics.",
+      "voice_style": "authoritative",
+      "music_mood": "mysterious",
+      "target_duration": 40
     },
     {
-      "category": "J-Pop & Anime Aesthetics",
-      "topic": "The Visual Language of Studio Ghibli Food",
-      "hook": "Ever wonder why anime food looks more delicious than real food? Here is the secret.",
+      "category": "Real-Time News & Health Updates",
+      "topic": "The sudden rise in seasonal Vitamin D deficiency",
+      "hook": "If you've been feeling unusually exhausted lately, your body might be screaming for this one thing.",
       "voice_style": "friendly",
       "music_mood": "chill",
-      "target_duration": 42
-    },
-    {
-      "category": "J-Pop & Anime Aesthetics",
-      "topic": "The Evolution of Tokyo Street Style (80s vs Now)",
-      "hook": "From neon shoulder pads to futuristic tech-wear: this is how Tokyo redefined cool.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "College Basketball Analysis",
-      "topic": "The Impact of NIL Deals on Mid-Major Recruitment",
-      "hook": "The million-dollar athlete is no longer just for Duke and Kentucky.",
+      "category": "Winter Weather & Emergency Preparedness",
+      "topic": "Preventing frozen water pipes in your home",
+      "hook": "Stop! Don't let a single freeze ruin your entire plumbing system with this one mistake.",
       "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 47
+      "music_mood": "dramatic",
+      "target_duration": 40
     },
     {
-      "category": "College Basketball Analysis",
-      "topic": "Anatomy of the Perfect Big Ten Pick-and-Roll",
-      "hook": "This is the exact second a defense collapses, and here is why the shooter is wide open.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 43
-    },
-    {
-      "category": "International Soccer Highlights",
-      "topic": "Xabi Alonso's Tactical Revolution at Bayer Leverkusen",
-      "hook": "How one man turned a struggling team into an invincible machine in a single season.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
-      "target_duration": 49
-    },
-    {
-      "category": "International Soccer Highlights",
-      "topic": "The Rise of the Inverted Fullback",
-      "hook": "Why the best defenders in the world are suddenly playing in the middle of the pitch.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 44
-    },
-    {
-      "category": "Pro Golf Breakdowns",
-      "topic": "The Physics of the 'Stinger' Shot",
-      "hook": "One inch of movement in your hips is the difference between a birdie and a bunker.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 46
-    },
-    {
-      "category": "Pro Golf Breakdowns",
-      "topic": "Tiger Woods' Short Game Psychology",
-      "hook": "It's not the drive; it's the three feet of grass where the game is actually won.",
+      "category": "Travel Safety & Road Trip Advice",
+      "topic": "Identifying invisible black ice on highways",
+      "hook": "This is the most dangerous thing on the road right now, and you literally can't see it.",
       "voice_style": "dramatic",
       "music_mood": "intense",
-      "target_duration": 41
-    },
-    {
-      "category": "Athletic Talent Spotlights",
-      "topic": "Biomechanics of Simone Biles' Yurchenko Double Pike",
-      "hook": "What happens to the human body when it rotates this fast in mid-air?",
-      "voice_style": "energetic",
-      "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Athletic Talent Spotlights",
-      "topic": "Ultra-Marathoners' Brain Chemistry",
-      "hook": "How do people run 100 miles without stopping, and what happens to their mind at mile 80?",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
-      "target_duration": 48
-    },
-    {
-      "category": "Historical Storytelling & Edutainment",
-      "topic": "The War of the Bucket (Modena vs Bologna)",
-      "hook": "Believe it or not, thousands of people once died in a war started by a stolen wooden bucket.",
-      "voice_style": "mysterious",
+      "category": "Sports Standings & Tactical Analysis",
+      "topic": "Why the Premier League title race is mathematically impossible",
+      "hook": "The math just changed everything\u2014the title race is officially over.",
+      "voice_style": "authoritative",
       "music_mood": "dramatic",
-      "target_duration": 47
-    },
-    {
-      "category": "Historical Storytelling & Edutainment",
-      "topic": "The Roanoke Colony Disappearance",
-      "hook": "An entire village vanished, leaving only one cryptic word carved into a tree.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
       "target_duration": 50
     },
     {
-      "category": "Holiday Gift Guides & Shopping Hauls",
-      "topic": "The Digital Detox Gift Bundle",
-      "hook": "The best gift you can give this year is actually... nothing electronic.",
+      "category": "Holiday Travel Logistics",
+      "topic": "The hidden TSA liquid rule update",
+      "hook": "If you're flying this holiday season, you need to see this new security rule immediately.",
       "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 42
-    },
-    {
-      "category": "Holiday Gift Guides & Shopping Hauls",
-      "topic": "High-End 'Clean Girl' Aesthetic Dupes",
-      "hook": "Stop spending $100 on this viral skincare\u2014I found the $10 version that works better.",
-      "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 44
+      "target_duration": 40
     },
     {
-      "category": "Winter Wellness & Cozy Living",
-      "topic": "The Science of Cold Plunging for Mental Health",
-      "hook": "Why are thousands of people jumping into frozen lakes every morning to fix their mood?",
+      "category": "Sports Reaction & Fan Culture",
+      "topic": "The chaos of a VAR decision in a local derby",
+      "hook": "I have never seen a stadium erupt in pure rage quite like this.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Winter Lifestyle & Aesthetics",
+      "topic": "Creating a cozy Hygge sanctuary on a budget",
+      "hook": "Transform your freezing apartment into a winter dream with just three items.",
       "voice_style": "calm",
       "music_mood": "chill",
-      "target_duration": 46
+      "target_duration": 40
     },
     {
-      "category": "Winter Wellness & Cozy Living",
-      "topic": "Designing a Low-Sensory Winter Sanctuary",
-      "hook": "Your home should be a sanctuary, not a stress-zone, during the winter blues.",
+      "category": "News Commentary & Rapid News Updates",
+      "topic": "The sudden shift in global tech stock prices",
+      "hook": "The market just took a massive turn, and here is why your portfolio might be at risk.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 45
+    },
+    {
+      "category": "Football/Soccer Match Highlights",
+      "topic": "The most controversial red card of the season",
+      "hook": "Was it a foul or a robbery? The referee just changed the entire season.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 40
+    },
+    {
+      "category": "Athlete Deep Dives & Skill Clips",
+      "topic": "Erling Haaland's 'Predator' positioning secret",
+      "hook": "He doesn't run more than others; he just knows exactly where to stand.",
+      "voice_style": "mysterious",
+      "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "Real-Time News & Health Updates",
+      "topic": "New research on blue light and winter sleep cycles",
+      "hook": "Your phone is making your winter blues significantly worse, according to this new study.",
       "voice_style": "calm",
       "music_mood": "chill",
-      "target_duration": 43
+      "target_duration": 45
     },
     {
-      "category": "Year-in-Review Recaps",
-      "topic": "The Most Influential Internet Micro-Trends of the Year",
-      "hook": "From 'Mob Wife' to 'Quiet Luxury'\u2014here is how your style was manipulated this year.",
+      "category": "Winter Weather & Emergency Preparedness",
+      "topic": "What to do if your car battery dies in a snowstorm",
+      "hook": "If you're stranded in the cold, do NOT do this one thing to your car.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 40
+    },
+    {
+      "category": "Travel Safety & Road Trip Advice",
+      "topic": "The best way to pack for a winter road trip",
+      "hook": "Most people pack for warmth, but they forget the one thing that actually saves lives.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Sports Standings & Tactical Analysis",
+      "topic": "How a mid-table team broke the 'Big Six' dominance",
+      "hook": "The tactical masterclass that just flipped the entire league standings upside down.",
+      "voice_style": "energetic",
+      "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "Holiday Travel Logistics",
+      "topic": "Avoiding the 'Lost Luggage' nightmare",
+      "hook": "Don't leave for the airport without doing this one simple trick to track your bags.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Sports Reaction & Fan Culture",
+      "topic": "The world's most expensive football match tickets",
+      "hook": "Would you actually pay five thousand dollars for a single seat in this stadium?",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 47
+      "target_duration": 45
     },
     {
-      "category": "Year-in-Review Recaps",
-      "topic": "The Year's Biggest Sporting Cinderella Stories",
-      "hook": "Nobody saw these three underdogs coming, but they redefined the sporting world.",
+      "category": "Winter Lifestyle & Aesthetics",
+      "topic": "Winter skincare essentials for extreme cold",
+      "hook": "If your skin feels like it's cracking, you are using the wrong moisturizer.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 40
+    },
+    {
+      "category": "News Commentary & Rapid News Updates",
+      "topic": "The latest breakthrough in renewable energy tech",
+      "hook": "The energy crisis might have just met its match\u2014look at this.",
       "voice_style": "dramatic",
       "music_mood": "inspirational",
-      "target_duration": 49
+      "target_duration": 50
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+0%",
-      "music_mood": "upbeat"
-    },
-    {
       "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
       "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-GuyNeural",
       "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-DavisNeural",
       "rate": "+8%",
-      "music_mood": "intense"
+      "music_mood": "chill"
     },
     {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
-      "music_mood": "upbeat"
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-CA-LiamNeural",
@@ -247,14 +207,54 @@
       "music_mood": "intense"
     },
     {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
+      "voice": "en-US-EricNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
       "music_mood": "inspirational"
     },
     {
       "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-DavisNeural",
       "rate": "+8%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+0%",
       "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
     }
   ],
   "concepts_used": 0,
