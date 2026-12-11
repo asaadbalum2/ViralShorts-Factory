@@ -1,260 +1,260 @@
 {
-  "generated_at": "2026-12-10T21:14:22.854296",
-  "valid_until": "2026-12-10T23:59:22.854305",
+  "generated_at": "2026-12-11T22:18:10.381894",
+  "valid_until": "2026-12-11T23:59:10.381906",
   "categories": [
-    "Football/Soccer Match Highlights",
-    "Athlete Deep Dives & Skill Clips",
-    "Real-Time News & Health Updates",
-    "Winter Weather & Emergency Preparedness",
-    "Travel Safety & Road Trip Advice",
-    "Sports Standings & Tactical Analysis",
-    "Holiday Travel Logistics",
-    "Sports Reaction & Fan Culture",
-    "Winter Lifestyle & Aesthetics",
-    "News Commentary & Rapid News Updates",
-    "Athlete Motivation & Training",
-    "Seasonal Survival Hacks",
-    "Travel Comedy & Relatable Struggles",
-    "Sports Debates & Rankings",
-    "Daily News Digest"
+    "Sports & Athlete Updates",
+    "Celebrity News & Gossip",
+    "Philanthropy & Social Impact",
+    "Legal Drama & True Crime",
+    "Holiday Travel & Winter Destinations",
+    "Influencer Lifestyle & Pop Culture",
+    "Entertainment Industry News",
+    "Winter Weather & Seasonal Trends",
+    "Wealth & High-Net-Worth News",
+    "Personalities & Niche Lore",
+    "Seasonal Lifestyle & Aesthetics",
+    "Holiday Travel Vlogs",
+    "Winter Fashion & Ice Aesthetics",
+    "Social Media News & Trends",
+    "Current Events & Legal Updates"
   ],
   "concepts": [
     {
-      "category": "Football/Soccer Match Highlights",
-      "topic": "The 94th-minute Champions League miracle",
-      "hook": "Nobody thought it was possible, until this exact moment happened.",
+      "category": "Sports & Athlete Updates",
+      "topic": "Caitlin Clark's impact on WNBA viewership",
+      "hook": "Is Caitlin Clark actually single-handedly saving the WNBA?",
       "voice_style": "energetic",
-      "music_mood": "intense",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "Athlete Deep Dives & Skill Clips",
-      "topic": "Kylian Mbapp\u00e9's explosive acceleration physics",
-      "hook": "It\u2019s not just speed; it\u2019s the way his mechanics break the laws of physics.",
-      "voice_style": "authoritative",
-      "music_mood": "mysterious",
+      "category": "Celebrity News & Gossip",
+      "topic": "The mystery behind a major Hollywood breakup",
+      "hook": "The real reason behind the breakup that shocked Hollywood just came to light.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
       "target_duration": 40
     },
     {
-      "category": "Real-Time News & Health Updates",
-      "topic": "The sudden rise in seasonal Vitamin D deficiency",
-      "hook": "If you've been feeling unusually exhausted lately, your body might be screaming for this one thing.",
+      "category": "Philanthropy & Social Impact",
+      "topic": "A billionaire's secret reforestation project",
+      "hook": "What if I told you a secret billionaire is building a forest for the entire planet?",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 48
+    },
+    {
+      "category": "Legal Drama & True Crime",
+      "topic": "The $50 million TikTok privacy lawsuit",
+      "hook": "Your morning scroll might just be part of a $50 million legal battle.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 42
+    },
+    {
+      "category": "Holiday Travel & Winter Destinations",
+      "topic": "The most exclusive igloo stays in Lapland",
+      "hook": "Forget five-star hotels; this is where the world's elite are sleeping this winter.",
       "voice_style": "friendly",
       "music_mood": "chill",
       "target_duration": 45
     },
     {
-      "category": "Winter Weather & Emergency Preparedness",
-      "topic": "Preventing frozen water pipes in your home",
-      "hook": "Stop! Don't let a single freeze ruin your entire plumbing system with this one mistake.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 40
-    },
-    {
-      "category": "Travel Safety & Road Trip Advice",
-      "topic": "Identifying invisible black ice on highways",
-      "hook": "This is the most dangerous thing on the road right now, and you literally can't see it.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Sports Standings & Tactical Analysis",
-      "topic": "Why the Premier League title race is mathematically impossible",
-      "hook": "The math just changed everything\u2014the title race is officially over.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Travel Logistics",
-      "topic": "The hidden TSA liquid rule update",
-      "hook": "If you're flying this holiday season, you need to see this new security rule immediately.",
-      "voice_style": "friendly",
+      "category": "Influencer Lifestyle & Pop Culture",
+      "topic": "The death of the 'Clean Girl' aesthetic",
+      "hook": "The 'Clean Girl' aesthetic is officially dead, and here is what's taking its place.",
+      "voice_style": "energetic",
       "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Sports Reaction & Fan Culture",
-      "topic": "The chaos of a VAR decision in a local derby",
-      "hook": "I have never seen a stadium erupt in pure rage quite like this.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Winter Lifestyle & Aesthetics",
-      "topic": "Creating a cozy Hygge sanctuary on a budget",
-      "hook": "Transform your freezing apartment into a winter dream with just three items.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "News Commentary & Rapid News Updates",
-      "topic": "The sudden shift in global tech stock prices",
-      "hook": "The market just took a massive turn, and here is why your portfolio might be at risk.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Football/Soccer Match Highlights",
-      "topic": "The most controversial red card of the season",
-      "hook": "Was it a foul or a robbery? The referee just changed the entire season.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 40
-    },
-    {
-      "category": "Athlete Deep Dives & Skill Clips",
-      "topic": "Erling Haaland's 'Predator' positioning secret",
-      "hook": "He doesn't run more than others; he just knows exactly where to stand.",
+      "category": "Entertainment Industry News",
+      "topic": "The secret casting battles in major superhero franchises",
+      "hook": "The actor who almost played Iron Man was actually someone you'd never expect.",
       "voice_style": "mysterious",
-      "music_mood": "inspirational",
+      "music_mood": "dramatic",
       "target_duration": 50
     },
     {
-      "category": "Real-Time News & Health Updates",
-      "topic": "New research on blue light and winter sleep cycles",
-      "hook": "Your phone is making your winter blues significantly worse, according to this new study.",
+      "category": "Winter Weather & Seasonal Trends",
+      "topic": "The science behind 'Diamond Dust' snowfall",
+      "hook": "Look up! This rare winter phenomenon is actually floating in the air right now.",
       "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 44
+    },
+    {
+      "category": "Wealth & High-Net-Worth News",
+      "topic": "The insane cost of maintaining a superyacht",
+      "hook": "Owning a superyacht is easy; it's the weekly maintenance that will break you.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "Personalities & Niche Lore",
+      "topic": "The mystery of the 'Backrooms' internet legend",
+      "hook": "Have you ever felt like you've stepped into a place that shouldn't exist?",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 49
+    },
+    {
+      "category": "Sports & Athlete Updates",
+      "topic": "F1 drivers' extreme physical training secrets",
+      "hook": "This is how F1 drivers survive 5Gs of pressure without passing out.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 43
+    },
+    {
+      "category": "Celebrity News & Gossip",
+      "topic": "The rise of 'De-influencing' in Hollywood",
+      "hook": "Why the biggest stars are suddenly telling you NOT to buy their favorite products.",
+      "voice_style": "friendly",
       "music_mood": "chill",
+      "target_duration": 41
+    },
+    {
+      "category": "Philanthropy & Social Impact",
+      "topic": "How a single viral video funded a school",
+      "hook": "One 15-second video just changed the lives of an entire village forever.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 46
+    },
+    {
+      "category": "Legal Drama & True Crime",
+      "topic": "The art heist that baffled detectives for decades",
+      "hook": "They walked out with a masterpiece in broad daylight, and no one noticed.",
+      "voice_style": "mysterious",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "Holiday Travel & Winter Destinations",
+      "topic": "Hidden gem Christmas markets in Germany",
+      "hook": "Stop going to the tourist traps; these are the real magical Christmas markets.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "Influencer Lifestyle & Pop Culture",
+      "topic": "The economics of 'Get Ready With Me' videos",
+      "hook": "How much do influencers actually make from a single 'Get Ready With Me' video?",
+      "voice_style": "authoritative",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "Winter Weather & Emergency Preparedness",
-      "topic": "What to do if your car battery dies in a snowstorm",
-      "hook": "If you're stranded in the cold, do NOT do this one thing to your car.",
+      "category": "Entertainment Industry News",
+      "topic": "The truth about streaming service price hikes",
+      "hook": "Your favorite streaming service is about to get a lot more expensive, and here's why.",
       "voice_style": "authoritative",
       "music_mood": "dramatic",
       "target_duration": 40
     },
     {
-      "category": "Travel Safety & Road Trip Advice",
-      "topic": "The best way to pack for a winter road trip",
-      "hook": "Most people pack for warmth, but they forget the one thing that actually saves lives.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Sports Standings & Tactical Analysis",
-      "topic": "How a mid-table team broke the 'Big Six' dominance",
-      "hook": "The tactical masterclass that just flipped the entire league standings upside down.",
-      "voice_style": "energetic",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Travel Logistics",
-      "topic": "Avoiding the 'Lost Luggage' nightmare",
-      "hook": "Don't leave for the airport without doing this one simple trick to track your bags.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Sports Reaction & Fan Culture",
-      "topic": "The world's most expensive football match tickets",
-      "hook": "Would you actually pay five thousand dollars for a single seat in this stadium?",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Winter Lifestyle & Aesthetics",
-      "topic": "Winter skincare essentials for extreme cold",
-      "hook": "If your skin feels like it's cracking, you are using the wrong moisturizer.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "News Commentary & Rapid News Updates",
-      "topic": "The latest breakthrough in renewable energy tech",
-      "hook": "The energy crisis might have just met its match\u2014look at this.",
+      "category": "Winter Weather & Seasonal Trends",
+      "topic": "The 'Polar Vortex' and your electricity bill",
+      "hook": "Don't get caught off guard by the Polar Vortex hitting your city this week.",
       "voice_style": "dramatic",
-      "music_mood": "inspirational",
-      "target_duration": 50
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "Wealth & High-Net-Worth News",
+      "topic": "Inside the world's most expensive watch auctions",
+      "hook": "Why people are spending millions on watches that don't even tell the time correctly.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 48
+    },
+    {
+      "category": "Personalities & Niche Lore",
+      "topic": "The deep lore of 'Liminal Spaces'",
+      "hook": "Why do these empty hallways feel so incredibly terrifying?",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 47
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "-3%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-ChristopherNeural",
       "rate": "+5%",
       "music_mood": "intense"
     },
     {
-      "voice": "en-US-EricNeural",
+      "voice": "en-AU-WilliamNeural",
       "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+8%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
       "music_mood": "inspirational"
     },
     {
       "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
+      "rate": "-3%",
+      "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
+      "voice": "en-US-EricNeural",
+      "rate": "+5%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "+8%",
-      "music_mood": "intense"
+      "rate": "+0%",
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-CA-LiamNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
+      "rate": "+5%",
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-US-AriaNeural",
       "rate": "-3%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+8%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-GuyNeural",
       "rate": "+0%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
       "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
     }
   ],
   "concepts_used": 0,
