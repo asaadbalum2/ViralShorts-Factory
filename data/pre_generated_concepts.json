@@ -1,260 +1,260 @@
 {
-  "generated_at": "2026-12-11T22:18:10.381894",
-  "valid_until": "2026-12-11T23:59:10.381906",
+  "generated_at": "2026-12-12T20:58:26.960178",
+  "valid_until": "2026-12-12T23:59:26.960188",
   "categories": [
-    "Sports & Athlete Updates",
-    "Celebrity News & Gossip",
-    "Philanthropy & Social Impact",
-    "Legal Drama & True Crime",
-    "Holiday Travel & Winter Destinations",
-    "Influencer Lifestyle & Pop Culture",
-    "Entertainment Industry News",
-    "Winter Weather & Seasonal Trends",
-    "Wealth & High-Net-Worth News",
-    "Personalities & Niche Lore",
-    "Seasonal Lifestyle & Aesthetics",
-    "Holiday Travel Vlogs",
-    "Winter Fashion & Ice Aesthetics",
-    "Social Media News & Trends",
-    "Current Events & Legal Updates"
+    "freeze warning",
+    "st john's vs alabama",
+    "florida state vs texas a&m",
+    "air force football",
+    "todd monken",
+    "columbus blue jackets",
+    "blake horvath",
+    "bitcoin mining",
+    "winter weather life hacks",
+    "holiday gift guides",
+    "college basketball upsets",
+    "cfb transfer portal drama",
+    "nhl highlights",
+    "cryptocurrency market updates",
+    "gym motivation"
   ],
   "concepts": [
     {
-      "category": "Sports & Athlete Updates",
-      "topic": "Caitlin Clark's impact on WNBA viewership",
-      "hook": "Is Caitlin Clark actually single-handedly saving the WNBA?",
+      "category": "freeze warning",
+      "topic": "Why wrapping your outdoor pipes in newspaper is better than fancy foam sleeves",
+      "hook": "Stop spending money on expensive pipe insulation until you've tried this $2 trick from your recycling bin.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "Celebrity News & Gossip",
-      "topic": "The mystery behind a major Hollywood breakup",
-      "hook": "The real reason behind the breakup that shocked Hollywood just came to light.",
+      "category": "freeze warning",
+      "topic": "The exact temperature your garage fridge will freeze and ruin your groceries",
+      "hook": "If you keep drinks in your garage right now, you are one night away from a total kitchen disaster.",
       "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 40
-    },
-    {
-      "category": "Philanthropy & Social Impact",
-      "topic": "A billionaire's secret reforestation project",
-      "hook": "What if I told you a secret billionaire is building a forest for the entire planet?",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
-      "target_duration": 48
-    },
-    {
-      "category": "Legal Drama & True Crime",
-      "topic": "The $50 million TikTok privacy lawsuit",
-      "hook": "Your morning scroll might just be part of a $50 million legal battle.",
-      "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 42
     },
     {
-      "category": "Holiday Travel & Winter Destinations",
-      "topic": "The most exclusive igloo stays in Lapland",
-      "hook": "Forget five-star hotels; this is where the world's elite are sleeping this winter.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
+      "category": "st john's vs alabama",
+      "topic": "Rick Pitino's tactical adjustments to neutralize Alabama's fast-break offense",
+      "hook": "Everyone is talking about Alabama's scoring, but Rick Pitino just built the ultimate trap.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 48
+    },
+    {
+      "category": "st john's vs alabama",
+      "topic": "The hidden matchup stats that favor a massive St. John's upset",
+      "hook": "Vegas got this spread completely wrong, and these three rebounding stats prove it.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "Influencer Lifestyle & Pop Culture",
-      "topic": "The death of the 'Clean Girl' aesthetic",
-      "hook": "The 'Clean Girl' aesthetic is officially dead, and here is what's taking its place.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Entertainment Industry News",
-      "topic": "The secret casting battles in major superhero franchises",
-      "hook": "The actor who almost played Iron Man was actually someone you'd never expect.",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
+      "category": "florida state vs texas a&m",
+      "topic": "Recruiting battles and bad blood fueling the FSU vs Texas A&M showdown",
+      "hook": "This game isn't just about a trophy; it's a bitter recruiting war coming to a head on national TV.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
       "target_duration": 50
     },
     {
-      "category": "Winter Weather & Seasonal Trends",
-      "topic": "The science behind 'Diamond Dust' snowfall",
-      "hook": "Look up! This rare winter phenomenon is actually floating in the air right now.",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
-      "target_duration": 44
-    },
-    {
-      "category": "Wealth & High-Net-Worth News",
-      "topic": "The insane cost of maintaining a superyacht",
-      "hook": "Owning a superyacht is easy; it's the weekly maintenance that will break you.",
+      "category": "florida state vs texas a&m",
+      "topic": "Breaking down the trenches: why FSU's defensive line holds the ultimate key",
+      "hook": "Texas A&M's quarterback has nightmares about this specific pass-rusher.",
       "voice_style": "authoritative",
       "music_mood": "intense",
-      "target_duration": 47
+      "target_duration": 40
     },
     {
-      "category": "Personalities & Niche Lore",
-      "topic": "The mystery of the 'Backrooms' internet legend",
-      "hook": "Have you ever felt like you've stepped into a place that shouldn't exist?",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 49
-    },
-    {
-      "category": "Sports & Athlete Updates",
-      "topic": "F1 drivers' extreme physical training secrets",
-      "hook": "This is how F1 drivers survive 5Gs of pressure without passing out.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 43
-    },
-    {
-      "category": "Celebrity News & Gossip",
-      "topic": "The rise of 'De-influencing' in Hollywood",
-      "hook": "Why the biggest stars are suddenly telling you NOT to buy their favorite products.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 41
-    },
-    {
-      "category": "Philanthropy & Social Impact",
-      "topic": "How a single viral video funded a school",
-      "hook": "One 15-second video just changed the lives of an entire village forever.",
+      "category": "air force football",
+      "topic": "How Air Force's triple option continues to baffle modern defensive coordinators",
+      "hook": "How do you stop an offense that relies entirely on geometry and military precision?",
       "voice_style": "calm",
       "music_mood": "inspirational",
       "target_duration": 46
     },
     {
-      "category": "Legal Drama & True Crime",
-      "topic": "The art heist that baffled detectives for decades",
-      "hook": "They walked out with a masterpiece in broad daylight, and no one noticed.",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 50
+      "category": "air force football",
+      "topic": "Inside the grueling daily schedule of an Air Force academy football player",
+      "hook": "These players wake up at 5 AM for military drills, then go drop 300 yards rushing.",
+      "voice_style": "dramatic",
+      "music_mood": "inspirational",
+      "target_duration": 44
     },
     {
-      "category": "Holiday Travel & Winter Destinations",
-      "topic": "Hidden gem Christmas markets in Germany",
-      "hook": "Stop going to the tourist traps; these are the real magical Christmas markets.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 42
-    },
-    {
-      "category": "Influencer Lifestyle & Pop Culture",
-      "topic": "The economics of 'Get Ready With Me' videos",
-      "hook": "How much do influencers actually make from a single 'Get Ready With Me' video?",
-      "voice_style": "authoritative",
+      "category": "todd monken",
+      "topic": "Decoding Todd Monken's play-calling genius in the red zone",
+      "hook": "Todd Monken is playing 4D chess while every other offensive coordinator is playing checkers.",
+      "voice_style": "energetic",
       "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "Entertainment Industry News",
-      "topic": "The truth about streaming service price hikes",
-      "hook": "Your favorite streaming service is about to get a lot more expensive, and here's why.",
+      "category": "todd monken",
+      "topic": "The evolution of Todd Monken's offense from college to the NFL",
+      "hook": "How one simple motion changed the entire identity of Monken's playbook.",
       "voice_style": "authoritative",
-      "music_mood": "dramatic",
+      "music_mood": "chill",
+      "target_duration": 42
+    },
+    {
+      "category": "columbus blue jackets",
+      "topic": "The resurgence of the Columbus Blue Jackets' young core and what's driving it",
+      "hook": "Sleep on the Columbus Blue Jackets at your own risk\u2014their kids are officially taking over.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Winter Weather & Seasonal Trends",
-      "topic": "The 'Polar Vortex' and your electricity bill",
-      "hook": "Don't get caught off guard by the Polar Vortex hitting your city this week.",
-      "voice_style": "dramatic",
+      "category": "columbus blue jackets",
+      "topic": "Inside the locker room culture shift after a turbulent season in Columbus",
+      "hook": "Something massive changed behind closed doors in Columbus, and the results are terrifying for opponents.",
+      "voice_style": "mysterious",
       "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "blake horvath",
+      "topic": "Why Blake Horvath is quietly becoming the most dangerous dual-threat in the country",
+      "hook": "If you haven't watched Blake Horvath play yet, you're missing out on the most explosive runner in college football.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "blake horvath",
+      "topic": "Film breakdown: Analyzing Blake Horvath's option decision-making speed",
+      "hook": "Watch how fast Blake Horvath makes this read\u2014it defies human reaction time.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 41
+    },
+    {
+      "category": "bitcoin mining",
+      "topic": "Using home Bitcoin miners as space heaters during the winter months",
+      "hook": "What if I told you your space heater could actually pay your electric bill instead of raising it?",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "bitcoin mining",
+      "topic": "The hidden environmental shift in Bitcoin mining operations using flared natural gas",
+      "hook": "Oil fields are burning off gas that is currently powering the future of Bitcoin mining.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 49
+    },
+    {
+      "category": "winter weather life hacks",
+      "topic": "Using a potato on your car windshield to prevent overnight frost buildup",
+      "hook": "Rubbing a raw potato on your windshield sounds insane, but it completely stops ice from forming.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "winter weather life hacks",
+      "topic": "The genius sock trick to keep your boots warm and dry in deep snow",
+      "hook": "Stop letting freezing toes ruin your winter walks\u2014this grocery bag boot hack changes everything.",
+      "voice_style": "energetic",
+      "music_mood": "chill",
+      "target_duration": 46
+    },
+    {
+      "category": "holiday gift guides",
+      "topic": "Best tech gifts under $50 that actually feel expensive and high-end",
+      "hook": "Stop buying boring Amazon gadgets; these three tech gifts under $50 look like they cost a hundred bucks.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
       "target_duration": 44
     },
     {
-      "category": "Wealth & High-Net-Worth News",
-      "topic": "Inside the world's most expensive watch auctions",
-      "hook": "Why people are spending millions on watches that don't even tell the time correctly.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 48
-    },
-    {
-      "category": "Personalities & Niche Lore",
-      "topic": "The deep lore of 'Liminal Spaces'",
-      "hook": "Why do these empty hallways feel so incredibly terrifying?",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 47
+      "category": "holiday gift guides",
+      "topic": "Curated coffee lover gift guide for the person who has every gadget imaginable",
+      "hook": "If the coffee lover in your life already has an espresso machine, get them this weird little tool instead.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 45
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
       "voice": "en-US-MichelleNeural",
       "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+5%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
       "music_mood": "mysterious"
     },
     {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+5%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
       "voice": "en-US-GuyNeural",
-      "rate": "+0%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-DavisNeural",
       "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
       "music_mood": "inspirational"
     },
     {
       "voice": "en-AU-WilliamNeural",
       "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "-3%",
       "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
     }
   ],
   "concepts_used": 0,
