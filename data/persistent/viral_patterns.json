@@ -1,87 +1,87 @@
 {
   "title_patterns": [
-    "{Number} {Topic} SECRETS No One Tells You",
-    "The SHOCKING Truth About {Topic}",
-    "Why You're Still {Struggling/Misconception} (and how to fix it)",
-    "I Tried {Trend/Product} For {Time} \u2014 Here's What Happened",
-    "STOP Doing {Ineffective Action} \u2013 Do This Instead!",
-    "This {Specific Niche} Hack Will Change Your Life",
-    "You're Using {Common Item/Concept} WRONG: Do This!",
-    "The {Controversial Statement} That Started A Debate",
-    "Watch Me {Achieve Goal/Complete Task} In {Timeframe}",
-    "DON'T Buy {Product/Service} Until You See This!"
+    "{number} {topic} You Didn't Know",
+    "Why {topic} Changes Everything",
+    "Stop {doing topic} Right Now!",
+    "The {topic} Secret No One Tells You",
+    "How I {result} in {short time}",
+    "{topic} is a Lie",
+    "This {topic} Hack feels Illegal",
+    "Don't {action} until you watch this",
+    "The Truth About {topic}",
+    "{topic} Hacks for {audience}"
   ],
   "hook_patterns": [
-    "STOP SCROLLING if you {relatable pain point}!",
-    "Did you know {shocking, little-known fact}?",
-    "This one trick will {desired, specific outcome}...",
-    "I bet you can't {challenging, quick action}...",
-    "Here's why you're WRONG about {common belief}...",
-    "WAIT! Before you {common action}, watch this.",
-    "The secret to {desired result} is NOT what you think.",
-    "You won't BELIEVE what happened when {situation}...",
-    "My life changed when I learned {simple concept}.",
-    "This is the ONLY {solution type} you need for {problem}."
+    "Stop scrolling if you want to {result}!",
+    "I bet you didn't know this about {topic}.",
+    "This is exactly why your {topic} is failing.",
+    "Most people think {topic} is {common belief}, but they're wrong.",
+    "Watch this if you're tired of {problem}.",
+    "Nobody is talking about this {topic} secret.",
+    "Do NOT {action} until you see this.",
+    "This one {topic} hack changed my entire life.",
+    "POV: You just discovered the secret to {topic}.",
+    "Can you believe this {topic} actually works?"
   ],
   "engagement_baits": [
-    "What's YOUR biggest {challenge/opinion} on this?",
-    "Do you agree or disagree? Let me know in the comments!",
-    "Save this for when you need {specific tip/inspiration}!",
-    "Tag a friend who needs to see this {advice/product}!",
-    "Which part resonated with you the most?",
-    "If you could only pick one {option}, which would it be?",
-    "Hit 'share' if this changed your perspective!",
-    "Tell me a story about YOUR {related experience}!"
+    "Am I wrong? Let me know in the comments.",
+    "Type '{keyword}' if you agree!",
+    "Tag a friend who needs to see this immediately.",
+    "Which one is your favorite: A or B?",
+    "Save this so you don't forget it later!",
+    "What should I cover in the next video?",
+    "On a scale of 1-10, how {adjective} is this?",
+    "Only 1% of people can {task}. Can you?"
   ],
   "psychological_triggers": [
     "Curiosity",
     "FOMO",
     "Scarcity",
-    "Urgency",
     "Authority",
-    "Social Proof",
-    "Reciprocity",
-    "Aspiration"
+    "Controversy",
+    "Relatability",
+    "Urgency",
+    "Validation"
   ],
   "scroll_stop_openers": [
-    "What if I told you {shocking truth}?",
-    "Your biggest {problem} is actually {simple solution}.",
-    "I cracked the code to {desired outcome}...",
-    "Don't make this {common mistake}!",
-    "Prepare to have your mind blown about {topic}.",
-    "This is the fastest way to {achieve goal}.",
-    "You've been lied to about {popular belief}...",
-    "Only {small percentage} know this secret to {success area}."
+    "Stop everything you're doing and look at this.",
+    "I can't believe I'm actually showing you this.",
+    "Most people are doing {topic} completely wrong.",
+    "This is the fastest way to {result} in 2024.",
+    "You've been lied to about {topic}.",
+    "If you want to {result}, listen closely.",
+    "I found a massive loophole in {topic}.",
+    "This secret is literally hiding in plain sight."
   ],
   "proven_categories": [
-    "Money",
     "Psychology",
-    "Self-Improvement",
-    "Health",
+    "Wealth",
+    "Fitness",
     "Tech",
-    "DIY",
-    "Food",
-    "Travel"
+    "Lifestyle",
+    "Storytelling",
+    "Self-improvement",
+    "Entertainment"
   ],
   "retention_tricks": [
-    "Rapid Cuts: Quick transitions every 1-3 seconds to maintain pace.",
-    "On-Screen Text: Highlight key points or add context for visual learners.",
-    "Open Loops: Hint at future information or a reveal to keep viewers waiting.",
-    "Sound Design: Use trending audio, sound effects, and clear voiceover.",
-    "Pattern Interrupts: Unexpected visual or auditory changes to re-grab attention.",
-    "Direct Address: Speak directly to the viewer, creating a personal connection."
+    "Micro-cuts: Change camera angle or zoom every 2-3 seconds.",
+    "Dynamic Captions: Use large, colorful, animated subtitles.",
+    "Seamless Looping: End the video mid-sentence to loop to the start.",
+    "Visual Pacing: Use progress bars or rapid movement to maintain interest.",
+    "Sound Design: Use trending audio and heavy SFX for emphasis.",
+    "Open Loops: Mention a massive payoff that only happens at the end."
   ],
   "cta_formulas": [
-    "Follow for more {value-driven content}!",
-    "Link in bio for the full {resource/product}!",
-    "Double tap if you {relatable sentiment}!",
-    "Subscribe to never miss {type of content}!",
-    "Comment 'YES' if you're ready for {positive change}!",
-    "Visit my website for exclusive {offers/insights}!"
+    "Subscribe for more {topic} tips!",
+    "Hit that + if you want to {result}.",
+    "Check the link in bio for {resource}!",
+    "Follow for part {number} of this series.",
+    "Comment '{word}' for the full guide!",
+    "Share this with someone who {action}."
   ],
   "ai_generated": true,
   "patterns_source": "AI_GENERATED",
-  "last_ai_update": "2026-11-29T14:51:02.469001",
+  "last_ai_update": "2026-12-13T20:43:36.078775",
   "generation_model": "gemini/groq",
-  "last_saved": "2026-11-29T14:51:02.469014"
+  "last_saved": "2026-12-13T20:43:36.078787"
 }
