@@ -1,195 +1,235 @@
 {
-  "generated_at": "2026-12-13T20:15:22.992145",
-  "valid_until": "2026-12-13T23:59:22.992155",
+  "generated_at": "2026-12-14T23:11:26.496647",
+  "valid_until": "2026-12-14T23:59:26.496657",
   "categories": [
-    "Sports Highlights & Match Analysis",
-    "Athlete Hype Edits & Scouting",
-    "Celebrity Lifestyle & News",
-    "Holiday Gift Guides & Shopping",
-    "Christmas Decor & DIY Projects",
-    "Year-End 2026 Reflections",
-    "POV Relatable Comedy",
-    "Get Ready With Me (GRWM) Holiday Edition",
-    "Fitness & Athletic Performance Training",
-    "Reaction & Commentary",
-    "ASMR & Aesthetic Winter Vlogs",
-    "Current Event News Bites",
-    "Gaming & Esport Highlights",
-    "Travel & Winter Destination Guides",
-    "Motivational & Success Storytelling"
+    "El Ni\u00f1o Winter Weather Tracking & Blizzard Prep",
+    "Housing Recession & Real Estate Market Survival Tips",
+    "Holiday Baking & Ree Drummond-Inspired Comfort Recipes",
+    "Awards Season Film Analysis & Cate Blanchett Performances",
+    "College Football Coaching Carousel & Blake Baker Defensive Schemes",
+    "Global Geopolitics & Latin American Breaking News (Nicol\u00e1s Maduro Updates)",
+    "College Football & NFL Draft Prospect Breakdowns (Jacoby Windmon & Josh Cameron)",
+    "Last-Minute Budget-Friendly Holiday Gift Guides",
+    "2026 End-of-Year 'Wrapped' & Recap Video Trends",
+    "Winter Aesthetics & Cozy December Daily Vlogs",
+    "Macroeconomics, Inflation, & Cost-of-Living Realities",
+    "Festive Holiday Hosting & DIY Party Planning Hacks",
+    "Cold-Weather Streetwear & Winter Layering Fashion",
+    "Holiday Travel Chaos & Airport Survival Guides",
+    "Viral Sports Commentary & Game-Winning Highlights"
   ],
   "concepts": [
     {
-      "category": "Sports Highlights & Match Analysis",
-      "topic": "The tactical error that cost the Champions League Final",
-      "hook": "One single movement by the defender changed everything in the 90th minute.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Athlete Hype Edits & Scouting",
-      "topic": "Scouting the next NBA superstar: Lamine Yamal style rise",
-      "hook": "Is this kid actually human, or is he just a glitch in the matrix?",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 40
-    },
-    {
-      "category": "Celebrity Lifestyle & News",
-      "topic": "Inside the $50M secret holiday estate of a Hollywood A-lister",
-      "hook": "You won't believe what\u2019s hidden behind the gates of this celebrity sanctuary.",
-      "voice_style": "mysterious",
-      "music_mood": "chill",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Gift Guides & Shopping",
-      "topic": "5 Tech Gadgets under $30 that feel like luxury",
-      "hook": "Stop wasting money on boring gifts; these 5 gadgets are pure gold.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Christmas Decor & DIY Projects",
-      "topic": "DIY Scandi-style Dried Orange Garlands",
-      "hook": "This is the cheapest way to make your entire house smell like a winter wonderland.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "Year-End 2026 Reflections",
-      "topic": "How the 2026 AI revolution changed our daily lives",
-      "hook": "Looking back, can you believe we actually used handheld phones in early 2026?",
-      "voice_style": "mysterious",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "POV Relatable Comedy",
-      "topic": "POV: Trying to wrap a gift with zero patience",
-      "hook": "Tell me why I thought I could do this in under five minutes.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Get Ready With Me (GRWM) Holiday Edition",
-      "topic": "Glittery 'Midnight Sparkle' Makeup for New Year's Eve",
-      "hook": "Let's create a look that is literally blinding for the countdown.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Fitness & Athletic Performance Training",
-      "topic": "The secret plyometric drill for a 40-inch vertical jump",
-      "hook": "If you aren't doing this one specific drill, you're leaving inches on the table.",
+      "category": "El Ni\u00f1o Winter Weather Tracking & Blizzard Prep",
+      "topic": "Sub-zero pipe burst prevention using an unadvertised air-lock drainage method",
+      "hook": "Most homeowners don't realize this five-second valve check is the only thing standing between them and a fifteen-thousand-dollar indoor ice rink.",
       "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Reaction & Commentary",
-      "topic": "Reacting to 'unbelievable' holiday life hacks",
-      "hook": "Wait... there is absolutely no way that actually works.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Sports Highlights & Match Analysis",
-      "topic": "Why the F1 pit crew's 1.8s stop was a mathematical miracle",
-      "hook": "This wasn't just fast; it was a masterclass in physics.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Athlete Hype Edits & Scouting",
-      "topic": "The untold training grind of a heavy-weight boxer",
-      "hook": "Everyone sees the knockout, but nobody sees the 4 AM darkness.",
+      "category": "El Ni\u00f1o Winter Weather Tracking & Blizzard Prep",
+      "topic": "Decoding the El Ni\u00f1o split jet stream shifting blizzard tracks into unexpected southern zones",
+      "hook": "Meteorologists are tracking a split in the jet stream right now that could drop three feet of snow where plows don't even exist.",
       "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 40
+      "music_mood": "mysterious",
+      "target_duration": 48
     },
     {
-      "category": "Celebrity Lifestyle & News",
-      "topic": "The real reason behind the biggest celebrity breakup of the year",
-      "hook": "The evidence suggests this wasn't a sudden split, but a planned exit.",
+      "category": "Housing Recession & Real Estate Market Survival Tips",
+      "topic": "The 'Temporary 2-1 Rate Buy-Down' concession strategy to exploit desperate home sellers",
+      "hook": "If you're house hunting right now, stop begging for price cuts\u2014demand this specific seller concession instead.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 44
+    },
+    {
+      "category": "Housing Recession & Real Estate Market Survival Tips",
+      "topic": "Spotting artificial appraisal gaps in suburban subdivisions before entering escrow",
+      "hook": "Lenders are quietly blacklisting comps in these three suburban housing types, and sellers are praying you won't check the ledger.",
       "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 50
+      "music_mood": "intense",
+      "target_duration": 47
     },
     {
-      "category": "Holiday Gift Guides & Shopping",
-      "topic": "The 'Aesthetic' Gift Guide for Coffee Lovers",
-      "hook": "If they live for caffeine, they need one of these three things.",
+      "category": "Holiday Baking & Ree Drummond-Inspired Comfort Recipes",
+      "topic": "Ree Drummond-style browned butter bourbon pecan sheet cake with crackly praline crust",
+      "hook": "The secret to bakery-level holiday sheet cake isn't extra sugar\u2014it's burning your butter until it smells like roasted hazelnuts.",
       "voice_style": "friendly",
       "music_mood": "chill",
-      "target_duration": 40
+      "target_duration": 42
     },
     {
-      "category": "Christmas Decor & DIY Projects",
-      "topic": "Minimalist Mushroom Ornaments with Clay",
-      "hook": "Stop buying plastic decor; let's make something timeless instead.",
-      "voice_style": "calm",
-      "music_mood": "chill",
+      "category": "Holiday Baking & Ree Drummond-Inspired Comfort Recipes",
+      "topic": "Cast-iron cinnamon roll soak hack using warm salted heavy cream",
+      "hook": "Drenching your raw cinnamon roll dough in warm heavy cream sounds excessive, but it produces the gooiest center on earth.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "Awards Season Film Analysis & Cate Blanchett Performances",
+      "topic": "Micro-expression breakdown: Cate Blanchett's psychological collapse in T\u00e1r's rehearsal scene",
+      "hook": "Watch Blanchett's left shoulder in this exact rehearsal cut\u2014it quietly signals her character's total psychological ruin.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 49
+    },
+    {
+      "category": "Awards Season Film Analysis & Cate Blanchett Performances",
+      "topic": "Contrasting physical status dynamics between Blanchett in Carol versus Blue Jasmine",
+      "hook": "Cate Blanchett doesn't just change accents; she physically alters her spine's alignment depending on her character's bank account.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 46
+    },
+    {
+      "category": "College Football Coaching Carousel & Blake Baker Defensive Schemes",
+      "topic": "Deconstructing Blake Baker's 3-3-5 third-down blitz disguises that confuse elite QBs",
+      "hook": "Defensive coordinator Blake Baker runs a creep-front blitz package so deceptive that starting SEC quarterbacks are throwing directly into traps.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Year-End 2026 Reflections",
-      "topic": "The moment the 2026 World Cup changed global tourism",
-      "hook": "Remember when the world actually felt smaller after the 2026 Cup?",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
+      "category": "College Football Coaching Carousel & Blake Baker Defensive Schemes",
+      "topic": "How hidden buyout offset language triggers multi-program coaching carousel chain reactions",
+      "hook": "One tiny mitigation clause hidden inside this head coach's contract is about to set off a five-school hiring domino effect.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 46
+    },
+    {
+      "category": "Global Geopolitics & Latin American Breaking News (Nicol\u00e1s Maduro Updates)",
+      "topic": "Analyzing Nicol\u00e1s Maduro's maritime energy decree and regional naval deployments",
+      "hook": "While international cameras looked elsewhere, a quiet late-night maritime decree in Caracas just triggered emergency diplomatic cables.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
       "target_duration": 50
     },
     {
-      "category": "POV Relatable Comedy",
-      "topic": "POV: The family member who takes Christmas decor too far",
-      "hook": "It's December 1st, and we're already in full battle mode.",
+      "category": "Global Geopolitics & Latin American Breaking News (Nicol\u00e1s Maduro Updates)",
+      "topic": "Behind-the-scenes breakdown of Venezuela's cross-border gold and currency swap maneuvers",
+      "hook": "Satellite trackers just caught unscheduled cargo movements that explain exactly how Maduro is bypassing new regional financial roadblocks.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 48
+    },
+    {
+      "category": "College Football & NFL Draft Prospect Breakdowns (Jacoby Windmon & Josh Cameron)",
+      "topic": "Film study on Jacoby Windmon's explosive first-step ankle flexion as an NFL edge rusher",
+      "hook": "NFL scouts are deadlocked on Jacoby Windmon, but this single defensive snap shows a bend angle that pro tackles can't mirror.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 40
+      "target_duration": 44
     },
     {
-      "category": "Get Ready With Me (GRWM) Holiday Edition",
-      "topic": "Cozy 'Winter Frost' skincare and makeup routine",
-      "hook": "Let's get that 'just walked through a snowstorm' glow.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Fitness & Athletic Performance Training",
-      "topic": "Why your recovery routine is killing your muscle gains",
-      "hook": "You're training hard, but you're actually sabotaging your progress.",
+      "category": "College Football & NFL Draft Prospect Breakdowns (Jacoby Windmon & Josh Cameron)",
+      "topic": "Analyzing Baylor wideout Josh Cameron's leverage manipulation and catch-radius metrics",
+      "hook": "He doesn't have 4.3 speed, but Josh Cameron's sudden stem-break makes perimeter cornerbacks look completely off-balance.",
       "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Reaction & Commentary",
-      "topic": "Reacting to the most expensive Christmas decorations on the internet",
-      "hook": "Is a $10,000 ornament actually worth it? Let's find out.",
+      "category": "Last-Minute Budget-Friendly Holiday Gift Guides",
+      "topic": "Crafting a luxury custom wood-smoked cocktail infusion kit for under fifteen dollars",
+      "hook": "Do not pay seventy dollars for a boutique cocktail smoking kit when you can build a superior version with three hardware store items.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 40
+      "target_duration": 41
+    },
+    {
+      "category": "Last-Minute Budget-Friendly Holiday Gift Guides",
+      "topic": "The curated digitized archive technique: A deeply sentimental zero-dollar gift guide",
+      "hook": "The absolute most emotional holiday gift you can give this year costs exactly zero dollars and takes less than an hour to assemble.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 43
+    },
+    {
+      "category": "2026 End-of-Year 'Wrapped' & Recap Video Trends",
+      "topic": "The 'Sensory Layering' audio trend transforming basic camera roll recaps into cinema",
+      "hook": "Throw away basic photo slideshows; this 2026 layered ambient audio technique is making personal recaps feel like indie film trailers.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 46
+    },
+    {
+      "category": "2026 End-of-Year 'Wrapped' & Recap Video Trends",
+      "topic": "The dual-timeline split-screen recap format tracking resolution attempts versus reality",
+      "hook": "This split-screen pacing trick is going viral because it shows the brutal contrast between your January 1st goals and your actual year.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "Winter Aesthetics & Cozy December Daily Vlogs",
+      "topic": "The 6:00 AM Scandinavian hygge ritual to conquer harsh winter morning lethargy",
+      "hook": "In Nordic winters with zero daylight, they use this three-phase sensory ritual to instantly eliminate the seasonal slump.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 47
+    },
+    {
+      "category": "Winter Aesthetics & Cozy December Daily Vlogs",
+      "topic": "Transforming a small city rental into an alpine sanctuary using 2200K lighting placement",
+      "hook": "You don't need a mountain cabin; moving two floor lamps to this exact low-level angle turns any cramped apartment into a cozy lodge.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 44
     }
   ],
   "voice_music_pairs": [
     {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
       "voice": "en-US-JennyNeural",
-      "rate": "-3%",
+      "rate": "+8%",
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-GB-RyanNeural",
+      "voice": "en-US-MichelleNeural",
       "rate": "+5%",
-      "music_mood": "mysterious"
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+5%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-DavisNeural",
@@ -197,64 +237,24 @@
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-US-MichelleNeural",
+      "voice": "en-AU-WilliamNeural",
       "rate": "-3%",
-      "music_mood": "chill"
+      "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-AriaNeural",
-      "rate": "+5%",
-      "music_mood": "upbeat"
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+0%",
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-CA-LiamNeural",
       "rate": "-3%",
       "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+5%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
     }
   ],
   "concepts_used": 0,
