@@ -1,235 +1,235 @@
 {
-  "generated_at": "2026-12-16T01:28:02.805758",
-  "valid_until": "2026-12-16T23:59:02.805767",
+  "generated_at": "2026-12-16T16:15:09.737243",
+  "valid_until": "2026-12-16T23:59:09.737254",
   "categories": [
-    "top 5 news",
-    "infinity vision",
-    "only murders in london cast",
-    "drew carey",
-    "viola davis",
-    "buffalo vs north texas",
-    "america de cali",
-    "auburn basketball",
-    "holiday gift guides",
-    "winter fashion trends",
-    "last minute travel",
-    "year in review",
-    "diy home decor",
-    "productivity hacks",
-    "fitness challenges"
+    "Field Yates Mock Draft Analysis",
+    "Kate Middleton and Prince William Arrival Fashion",
+    "Al-Fayha vs Al-Nassr Match Highlights",
+    "LOVB Nebraska Volleyball Craze",
+    "Jaden Smith Style Evolution",
+    "Nithya Raman Mayoral Updates",
+    "Andi Jackson Rising Star Spotlight",
+    "Kathryn Newton Red Carpet Moments",
+    "December Holiday Vlogs",
+    "Winter Outfit Styling",
+    "Last-Minute Gift Guides",
+    "New Year Goal Setting",
+    "Viral TikTok Dances",
+    "Aesthetic Cozy Vlogs",
+    "Pop Culture Recap"
   ],
   "concepts": [
     {
-      "category": "top 5 news",
-      "topic": "The bizarre global headlines you completely missed this week",
-      "hook": "While everyone was arguing online, these five insane things actually happened.",
+      "category": "Field Yates Mock Draft Analysis",
+      "topic": "Surprise Round 1 Trade That Changes the Entire Top 10",
+      "hook": "Field Yates just dropped Mock Draft 4.0 and this single trade is going to break NFL Twitter.",
       "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "top 5 news",
-      "topic": "Mind-blowing technological breakthroughs about to change daily life",
-      "hook": "Scientists just unlocked a cheat code for reality, and nobody is talking about it.",
-      "voice_style": "mysterious",
-      "music_mood": "intense",
-      "target_duration": 42
-    },
-    {
-      "category": "infinity vision",
-      "topic": "How the groundbreaking spatial computing headset is secretly altering human posture and perception",
-      "hook": "Put on the goggles and step into the simulation\u2014your brain is already being rewired.",
+      "category": "Field Yates Mock Draft Analysis",
+      "topic": "The Draft Steal Falling All the Way to Pick 32",
+      "hook": "How did a generational prospect just fall completely out of the top 20 in Field Yates' latest board?",
       "voice_style": "authoritative",
-      "music_mood": "mysterious",
+      "music_mood": "dramatic",
       "target_duration": 48
     },
     {
-      "category": "infinity vision",
-      "topic": "The hidden Easter eggs and interface secrets inside the Infinity Vision UI",
-      "hook": "Developers hid a terrifying feature deep inside the settings menu, and I found it.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "only murders in london cast",
-      "topic": "Deconstructing the rumored dream-team crossover cast for the new London spinoff",
-      "hook": "Meryl Streep, Tom Holland, and Judi Dench walk into a crime scene... no, this isn't a joke.",
+      "category": "Kate Middleton and Prince William Arrival Fashion",
+      "topic": "The Hidden Meaning Behind Kate's Emerald Coat in Boston",
+      "hook": "Nobody caught this subtle nod in Kate Middleton\u2019s arrival outfit until now\u2014let's break it down.",
       "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 46
+      "music_mood": "chill",
+      "target_duration": 42
     },
     {
-      "category": "only murders in london cast",
-      "topic": "Why fans are losing their minds over the unexpected villain casting in the London series",
-      "hook": "The nicest actor in British cinema is playing the most ruthless killer on television.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 44
-    },
-    {
-      "category": "drew carey",
-      "topic": "The untold behind-the-scenes philanthropy and kindness of daytime TV legend Drew Carey",
-      "hook": "Drew Carey has been quietly changing lives with his own money for decades, and nobody knows.",
+      "category": "Kate Middleton and Prince William Arrival Fashion",
+      "topic": "Prince William's Subtle Matching Detail at the Airport",
+      "hook": "Look closely at William's tie here; it's an exact color match to Kate's bespoke vintage blazer.",
       "voice_style": "calm",
       "music_mood": "inspirational",
+      "target_duration": 40
+    },
+    {
+      "category": "Al-Fayha vs Al-Nassr Match Highlights",
+      "topic": "Ronaldo's 90th Minute Free Kick Winner Analysis",
+      "hook": "If you missed the Al-Fayha vs Al-Nassr finish, you missed one of the craziest free kicks of the year.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
       "target_duration": 50
     },
     {
-      "category": "drew carey",
-      "topic": "How Drew Carey completely revolutionized the Price is Right without ruining the nostalgia",
-      "hook": "They told him he could never replace Bob Barker, so he did something even better.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 43
-    },
-    {
-      "category": "viola davis",
-      "topic": "Analyzing Viola Davis's most intense method-acting transformations that left directors speechless",
-      "hook": "She doesn't just play the character; she completely evacuates her soul and lets them in.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 47
-    },
-    {
-      "category": "viola davis",
-      "topic": "The powerful motivational speech by Viola Davis that every struggling creator needs to hear",
-      "hook": "Stop waiting for permission to be great. Viola Davis just dropped the ultimate truth bomb.",
-      "voice_style": "energetic",
-      "music_mood": "inspirational",
-      "target_duration": 41
-    },
-    {
-      "category": "buffalo vs north texas",
-      "topic": "Breaking down the ultimate college basketball buzzer-beater upset in the Buffalo vs North Texas rivalry",
-      "hook": "With 1.4 seconds left on the clock, this impossible shot shattered college basketball history.",
+      "category": "Al-Fayha vs Al-Nassr Match Highlights",
+      "topic": "The Defensive Blunder That Cost Al-Fayha the Clean Sheet",
+      "hook": "Al-Fayha held off Al-Nassr for 80 minutes, until this unbelievable tactical collapse happened.",
       "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "buffalo vs north texas",
-      "topic": "The tactical masterclass that decided the intense Buffalo versus North Texas showdown",
-      "hook": "How a shocking defensive gamble completely dismantled North Texas in the final quarter.",
-      "voice_style": "authoritative",
-      "music_mood": "upbeat",
+      "music_mood": "dramatic",
       "target_duration": 46
     },
     {
-      "category": "america de cali",
-      "topic": "Inside the electrifying fan culture and tactical revival of Am\u00e9rica de Cali",
-      "hook": "This is the most terrifying and beautiful stadium atmosphere in South American football.",
+      "category": "LOVB Nebraska Volleyball Craze",
+      "topic": "Why Nebraska Sell-Out Crowds Are Shocking the Pro Sports World",
+      "hook": "Pro volleyball in Nebraska is officially drawing bigger crowds than half the NBA\u2014here is why.",
       "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 49
-    },
-    {
-      "category": "america de cali",
-      "topic": "The historic transfer market moves positioning Am\u00e9rica de Cali for continental glory",
-      "hook": "Am\u00e9rica de Cali just signed a player nobody saw coming, and it changes everything.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 43
-    },
-    {
-      "category": "auburn basketball",
-      "topic": "Auburn basketball's secret weapon strategy dominating the SEC this season",
-      "hook": "Bruce Pearl is running a defense this year that literally defies the laws of basketball.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 47
-    },
-    {
-      "category": "auburn basketball",
-      "topic": "The emotional journey of Auburn basketball's underdog star breaking scoring records",
-      "hook": "Cut from three high school teams, he just dropped 40 points in the Jungle.",
-      "voice_style": "calm",
       "music_mood": "inspirational",
-      "target_duration": 48
+      "target_duration": 45
     },
     {
-      "category": "holiday gift guides",
-      "topic": "The most genius tech gadgets under $50 that everyone will fight over at White Elephant",
-      "hook": "Stop buying boring candles. These five tech stocking stuffers are absolute game-changers.",
+      "category": "LOVB Nebraska Volleyball Craze",
+      "topic": "Inside the Pre-Match Energy of the LOVB Nebraska Arena",
+      "hook": "You have never heard an arena this loud for a women's volleyball match. Turn your volume up.",
       "voice_style": "friendly",
       "music_mood": "upbeat",
       "target_duration": 42
     },
     {
-      "category": "holiday gift guides",
-      "topic": "Luxury holiday gifts for the impossible-to-shop-for person who already owns everything",
-      "hook": "If they have everything, get them the one bizarre luxury item they never knew existed.",
-      "voice_style": "calm",
+      "category": "Jaden Smith Style Evolution",
+      "topic": "From Skater Boy to Avant-Garde Fashion Icon",
+      "hook": "Jaden Smith didn't just change his clothes over the years; he completely rewrote modern menswear rules.",
+      "voice_style": "mysterious",
       "music_mood": "chill",
+      "target_duration": 47
+    },
+    {
+      "category": "Jaden Smith Style Evolution",
+      "topic": "Ranking Jaden Smith\u2019s Wildest Met Gala Looks",
+      "hook": "Remember when Jaden Smith carried his own dreadlocks down the Met Gala red carpet? Let's rank his top 5 looks.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 44
+    },
+    {
+      "category": "Nithya Raman Mayoral Updates",
+      "topic": "Key Housing Policy Changes Proposed by Nithya Raman",
+      "hook": "This new policy from Councilmember Nithya Raman is about to change LA renters' rights forever.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 49
+    },
+    {
+      "category": "Nithya Raman Mayoral Updates",
+      "topic": "Behind the Scenes of Nithya Raman's Community Town Hall",
+      "hook": "Tempers flared at the latest town hall\u2014here is exactly what Nithya Raman said to shut the critics down.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "winter fashion trends",
-      "topic": "How to style oversized vintage leather coats without looking like you're drowning in fabric",
-      "hook": "The mob-wife aesthetic is out, and this effortless winter outerwear trend is taking over.",
+      "category": "Andi Jackson Rising Star Spotlight",
+      "topic": "How Andi Jackson Became College Volleyball's Most Feared Middle",
+      "hook": "If you don't know the name Andi Jackson yet, you need to watch this blocking clinic right now.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "Andi Jackson Rising Star Spotlight",
+      "topic": "Andi Jackson\u2019s Off-Court Training Routine Revealed",
+      "hook": "Want to know how Andi Jackson gets a vertical that high? It all comes down to this brutal workout.",
       "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 46
+    },
+    {
+      "category": "Kathryn Newton Red Carpet Moments",
+      "topic": "Kathryn Newton's Boldest Valentino Gown Breakdown",
+      "hook": "Kathryn Newton just showed up to the premiere wearing a dress that literally defies gravity.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 41
+    },
+    {
+      "category": "Kathryn Newton Red Carpet Moments",
+      "topic": "Accessorizing Like Kathryn Newton: Best Jewelry Highlights",
+      "hook": "Let\u2019s talk about the seven-figure vintage jewelry stack Kathryn Newton wore last night.",
+      "voice_style": "calm",
       "music_mood": "chill",
       "target_duration": 44
     },
     {
-      "category": "winter fashion trends",
-      "topic": "The unexpected footwear trend replacing chunky boots for the upcoming freezing months",
-      "hook": "Throw away your snow boots. Fashion insiders are wearing this bizarre shoe instead.",
+      "category": "December Holiday Vlogs",
+      "topic": "Cozy Cabin Morning Routine in Lake Tahoe",
+      "hook": "Wake up with me in a snow-covered Tahoe cabin for the ultimate December slow morning.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 48
+    },
+    {
+      "category": "December Holiday Vlogs",
+      "topic": "Last-Minute NYC Christmas Market Food Craw",
+      "hook": "I spent 24 hours eating everything at the Bryant Park winter village so you don't have to waste your money.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 40
+      "target_duration": 47
+    },
+    {
+      "category": "Winter Outfit Styling",
+      "topic": "How to Layer Chunky Knits Without Looking Bulky",
+      "hook": "Stop looking like a marshmallow this winter. Here is the secret three-piece layering formula.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 42
+    },
+    {
+      "category": "Winter Outfit Styling",
+      "topic": "Transitioning Your Fall Trench Coat Into Deep Winter",
+      "hook": "You don't need a new winter coat yet\u2014just steal this one stylist trick to winterize your favorite trench.",
+      "voice_style": "authoritative",
+      "music_mood": "chill",
+      "target_duration": 45
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+5%",
       "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-JennyNeural",
+      "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-AriaNeural",
       "rate": "+8%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-AriaNeural",
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-JennyNeural",
       "rate": "+5%",
       "music_mood": "mysterious"
     },
     {
       "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-EricNeural",
       "rate": "+0%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-MichelleNeural",
@@ -237,24 +237,24 @@
       "music_mood": "inspirational"
     },
     {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+0%",
+      "music_mood": "mysterious"
+    },
+    {
       "voice": "en-US-JennyNeural",
       "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
+      "music_mood": "upbeat"
     }
   ],
   "concepts_used": 0,
