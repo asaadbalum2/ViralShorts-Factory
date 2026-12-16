@@ -1,230 +1,240 @@
 {
-  "generated_at": "2026-12-14T23:11:26.496647",
-  "valid_until": "2026-12-14T23:59:26.496657",
+  "generated_at": "2026-12-16T01:28:02.805758",
+  "valid_until": "2026-12-16T23:59:02.805767",
   "categories": [
-    "El Ni\u00f1o Winter Weather Tracking & Blizzard Prep",
-    "Housing Recession & Real Estate Market Survival Tips",
-    "Holiday Baking & Ree Drummond-Inspired Comfort Recipes",
-    "Awards Season Film Analysis & Cate Blanchett Performances",
-    "College Football Coaching Carousel & Blake Baker Defensive Schemes",
-    "Global Geopolitics & Latin American Breaking News (Nicol\u00e1s Maduro Updates)",
-    "College Football & NFL Draft Prospect Breakdowns (Jacoby Windmon & Josh Cameron)",
-    "Last-Minute Budget-Friendly Holiday Gift Guides",
-    "2026 End-of-Year 'Wrapped' & Recap Video Trends",
-    "Winter Aesthetics & Cozy December Daily Vlogs",
-    "Macroeconomics, Inflation, & Cost-of-Living Realities",
-    "Festive Holiday Hosting & DIY Party Planning Hacks",
-    "Cold-Weather Streetwear & Winter Layering Fashion",
-    "Holiday Travel Chaos & Airport Survival Guides",
-    "Viral Sports Commentary & Game-Winning Highlights"
+    "top 5 news",
+    "infinity vision",
+    "only murders in london cast",
+    "drew carey",
+    "viola davis",
+    "buffalo vs north texas",
+    "america de cali",
+    "auburn basketball",
+    "holiday gift guides",
+    "winter fashion trends",
+    "last minute travel",
+    "year in review",
+    "diy home decor",
+    "productivity hacks",
+    "fitness challenges"
   ],
   "concepts": [
     {
-      "category": "El Ni\u00f1o Winter Weather Tracking & Blizzard Prep",
-      "topic": "Sub-zero pipe burst prevention using an unadvertised air-lock drainage method",
-      "hook": "Most homeowners don't realize this five-second valve check is the only thing standing between them and a fifteen-thousand-dollar indoor ice rink.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
+      "category": "top 5 news",
+      "topic": "The bizarre global headlines you completely missed this week",
+      "hook": "While everyone was arguing online, these five insane things actually happened.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "El Ni\u00f1o Winter Weather Tracking & Blizzard Prep",
-      "topic": "Decoding the El Ni\u00f1o split jet stream shifting blizzard tracks into unexpected southern zones",
-      "hook": "Meteorologists are tracking a split in the jet stream right now that could drop three feet of snow where plows don't even exist.",
-      "voice_style": "dramatic",
+      "category": "top 5 news",
+      "topic": "Mind-blowing technological breakthroughs about to change daily life",
+      "hook": "Scientists just unlocked a cheat code for reality, and nobody is talking about it.",
+      "voice_style": "mysterious",
+      "music_mood": "intense",
+      "target_duration": 42
+    },
+    {
+      "category": "infinity vision",
+      "topic": "How the groundbreaking spatial computing headset is secretly altering human posture and perception",
+      "hook": "Put on the goggles and step into the simulation\u2014your brain is already being rewired.",
+      "voice_style": "authoritative",
       "music_mood": "mysterious",
       "target_duration": 48
     },
     {
-      "category": "Housing Recession & Real Estate Market Survival Tips",
-      "topic": "The 'Temporary 2-1 Rate Buy-Down' concession strategy to exploit desperate home sellers",
-      "hook": "If you're house hunting right now, stop begging for price cuts\u2014demand this specific seller concession instead.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 44
-    },
-    {
-      "category": "Housing Recession & Real Estate Market Survival Tips",
-      "topic": "Spotting artificial appraisal gaps in suburban subdivisions before entering escrow",
-      "hook": "Lenders are quietly blacklisting comps in these three suburban housing types, and sellers are praying you won't check the ledger.",
-      "voice_style": "mysterious",
-      "music_mood": "intense",
-      "target_duration": 47
-    },
-    {
-      "category": "Holiday Baking & Ree Drummond-Inspired Comfort Recipes",
-      "topic": "Ree Drummond-style browned butter bourbon pecan sheet cake with crackly praline crust",
-      "hook": "The secret to bakery-level holiday sheet cake isn't extra sugar\u2014it's burning your butter until it smells like roasted hazelnuts.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 42
-    },
-    {
-      "category": "Holiday Baking & Ree Drummond-Inspired Comfort Recipes",
-      "topic": "Cast-iron cinnamon roll soak hack using warm salted heavy cream",
-      "hook": "Drenching your raw cinnamon roll dough in warm heavy cream sounds excessive, but it produces the gooiest center on earth.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 43
-    },
-    {
-      "category": "Awards Season Film Analysis & Cate Blanchett Performances",
-      "topic": "Micro-expression breakdown: Cate Blanchett's psychological collapse in T\u00e1r's rehearsal scene",
-      "hook": "Watch Blanchett's left shoulder in this exact rehearsal cut\u2014it quietly signals her character's total psychological ruin.",
+      "category": "infinity vision",
+      "topic": "The hidden Easter eggs and interface secrets inside the Infinity Vision UI",
+      "hook": "Developers hid a terrifying feature deep inside the settings menu, and I found it.",
       "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 49
-    },
-    {
-      "category": "Awards Season Film Analysis & Cate Blanchett Performances",
-      "topic": "Contrasting physical status dynamics between Blanchett in Carol versus Blue Jasmine",
-      "hook": "Cate Blanchett doesn't just change accents; she physically alters her spine's alignment depending on her character's bank account.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 46
-    },
-    {
-      "category": "College Football Coaching Carousel & Blake Baker Defensive Schemes",
-      "topic": "Deconstructing Blake Baker's 3-3-5 third-down blitz disguises that confuse elite QBs",
-      "hook": "Defensive coordinator Blake Baker runs a creep-front blitz package so deceptive that starting SEC quarterbacks are throwing directly into traps.",
-      "voice_style": "energetic",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "College Football Coaching Carousel & Blake Baker Defensive Schemes",
-      "topic": "How hidden buyout offset language triggers multi-program coaching carousel chain reactions",
-      "hook": "One tiny mitigation clause hidden inside this head coach's contract is about to set off a five-school hiring domino effect.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
+      "category": "only murders in london cast",
+      "topic": "Deconstructing the rumored dream-team crossover cast for the new London spinoff",
+      "hook": "Meryl Streep, Tom Holland, and Judi Dench walk into a crime scene... no, this isn't a joke.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
       "target_duration": 46
     },
     {
-      "category": "Global Geopolitics & Latin American Breaking News (Nicol\u00e1s Maduro Updates)",
-      "topic": "Analyzing Nicol\u00e1s Maduro's maritime energy decree and regional naval deployments",
-      "hook": "While international cameras looked elsewhere, a quiet late-night maritime decree in Caracas just triggered emergency diplomatic cables.",
+      "category": "only murders in london cast",
+      "topic": "Why fans are losing their minds over the unexpected villain casting in the London series",
+      "hook": "The nicest actor in British cinema is playing the most ruthless killer on television.",
       "voice_style": "dramatic",
-      "music_mood": "intense",
+      "music_mood": "dramatic",
+      "target_duration": 44
+    },
+    {
+      "category": "drew carey",
+      "topic": "The untold behind-the-scenes philanthropy and kindness of daytime TV legend Drew Carey",
+      "hook": "Drew Carey has been quietly changing lives with his own money for decades, and nobody knows.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
       "target_duration": 50
     },
     {
-      "category": "Global Geopolitics & Latin American Breaking News (Nicol\u00e1s Maduro Updates)",
-      "topic": "Behind-the-scenes breakdown of Venezuela's cross-border gold and currency swap maneuvers",
-      "hook": "Satellite trackers just caught unscheduled cargo movements that explain exactly how Maduro is bypassing new regional financial roadblocks.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 48
-    },
-    {
-      "category": "College Football & NFL Draft Prospect Breakdowns (Jacoby Windmon & Josh Cameron)",
-      "topic": "Film study on Jacoby Windmon's explosive first-step ankle flexion as an NFL edge rusher",
-      "hook": "NFL scouts are deadlocked on Jacoby Windmon, but this single defensive snap shows a bend angle that pro tackles can't mirror.",
+      "category": "drew carey",
+      "topic": "How Drew Carey completely revolutionized the Price is Right without ruining the nostalgia",
+      "hook": "They told him he could never replace Bob Barker, so he did something even better.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 44
+      "target_duration": 43
     },
     {
-      "category": "College Football & NFL Draft Prospect Breakdowns (Jacoby Windmon & Josh Cameron)",
-      "topic": "Analyzing Baylor wideout Josh Cameron's leverage manipulation and catch-radius metrics",
-      "hook": "He doesn't have 4.3 speed, but Josh Cameron's sudden stem-break makes perimeter cornerbacks look completely off-balance.",
+      "category": "viola davis",
+      "topic": "Analyzing Viola Davis's most intense method-acting transformations that left directors speechless",
+      "hook": "She doesn't just play the character; she completely evacuates her soul and lets them in.",
       "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 47
+    },
+    {
+      "category": "viola davis",
+      "topic": "The powerful motivational speech by Viola Davis that every struggling creator needs to hear",
+      "hook": "Stop waiting for permission to be great. Viola Davis just dropped the ultimate truth bomb.",
+      "voice_style": "energetic",
+      "music_mood": "inspirational",
+      "target_duration": 41
+    },
+    {
+      "category": "buffalo vs north texas",
+      "topic": "Breaking down the ultimate college basketball buzzer-beater upset in the Buffalo vs North Texas rivalry",
+      "hook": "With 1.4 seconds left on the clock, this impossible shot shattered college basketball history.",
+      "voice_style": "dramatic",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Last-Minute Budget-Friendly Holiday Gift Guides",
-      "topic": "Crafting a luxury custom wood-smoked cocktail infusion kit for under fifteen dollars",
-      "hook": "Do not pay seventy dollars for a boutique cocktail smoking kit when you can build a superior version with three hardware store items.",
-      "voice_style": "energetic",
+      "category": "buffalo vs north texas",
+      "topic": "The tactical masterclass that decided the intense Buffalo versus North Texas showdown",
+      "hook": "How a shocking defensive gamble completely dismantled North Texas in the final quarter.",
+      "voice_style": "authoritative",
       "music_mood": "upbeat",
-      "target_duration": 41
-    },
-    {
-      "category": "Last-Minute Budget-Friendly Holiday Gift Guides",
-      "topic": "The curated digitized archive technique: A deeply sentimental zero-dollar gift guide",
-      "hook": "The absolute most emotional holiday gift you can give this year costs exactly zero dollars and takes less than an hour to assemble.",
-      "voice_style": "friendly",
-      "music_mood": "inspirational",
-      "target_duration": 43
-    },
-    {
-      "category": "2026 End-of-Year 'Wrapped' & Recap Video Trends",
-      "topic": "The 'Sensory Layering' audio trend transforming basic camera roll recaps into cinema",
-      "hook": "Throw away basic photo slideshows; this 2026 layered ambient audio technique is making personal recaps feel like indie film trailers.",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
       "target_duration": 46
     },
     {
-      "category": "2026 End-of-Year 'Wrapped' & Recap Video Trends",
-      "topic": "The dual-timeline split-screen recap format tracking resolution attempts versus reality",
-      "hook": "This split-screen pacing trick is going viral because it shows the brutal contrast between your January 1st goals and your actual year.",
+      "category": "america de cali",
+      "topic": "Inside the electrifying fan culture and tactical revival of Am\u00e9rica de Cali",
+      "hook": "This is the most terrifying and beautiful stadium atmosphere in South American football.",
       "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 49
+    },
+    {
+      "category": "america de cali",
+      "topic": "The historic transfer market moves positioning Am\u00e9rica de Cali for continental glory",
+      "hook": "Am\u00e9rica de Cali just signed a player nobody saw coming, and it changes everything.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "auburn basketball",
+      "topic": "Auburn basketball's secret weapon strategy dominating the SEC this season",
+      "hook": "Bruce Pearl is running a defense this year that literally defies the laws of basketball.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "auburn basketball",
+      "topic": "The emotional journey of Auburn basketball's underdog star breaking scoring records",
+      "hook": "Cut from three high school teams, he just dropped 40 points in the Jungle.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 48
+    },
+    {
+      "category": "holiday gift guides",
+      "topic": "The most genius tech gadgets under $50 that everyone will fight over at White Elephant",
+      "hook": "Stop buying boring candles. These five tech stocking stuffers are absolute game-changers.",
+      "voice_style": "friendly",
       "music_mood": "upbeat",
       "target_duration": 42
     },
     {
-      "category": "Winter Aesthetics & Cozy December Daily Vlogs",
-      "topic": "The 6:00 AM Scandinavian hygge ritual to conquer harsh winter morning lethargy",
-      "hook": "In Nordic winters with zero daylight, they use this three-phase sensory ritual to instantly eliminate the seasonal slump.",
+      "category": "holiday gift guides",
+      "topic": "Luxury holiday gifts for the impossible-to-shop-for person who already owns everything",
+      "hook": "If they have everything, get them the one bizarre luxury item they never knew existed.",
       "voice_style": "calm",
       "music_mood": "chill",
-      "target_duration": 47
+      "target_duration": 45
     },
     {
-      "category": "Winter Aesthetics & Cozy December Daily Vlogs",
-      "topic": "Transforming a small city rental into an alpine sanctuary using 2200K lighting placement",
-      "hook": "You don't need a mountain cabin; moving two floor lamps to this exact low-level angle turns any cramped apartment into a cozy lodge.",
+      "category": "winter fashion trends",
+      "topic": "How to style oversized vintage leather coats without looking like you're drowning in fabric",
+      "hook": "The mob-wife aesthetic is out, and this effortless winter outerwear trend is taking over.",
       "voice_style": "friendly",
       "music_mood": "chill",
       "target_duration": 44
+    },
+    {
+      "category": "winter fashion trends",
+      "topic": "The unexpected footwear trend replacing chunky boots for the upcoming freezing months",
+      "hook": "Throw away your snow boots. Fashion insiders are wearing this bizarre shoe instead.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-JennyNeural",
       "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-AriaNeural",
       "rate": "+5%",
-      "music_mood": "intense"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-CA-LiamNeural",
       "rate": "+8%",
-      "music_mood": "inspirational"
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-US-GuyNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-EricNeural",
       "rate": "+0%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+5%",
       "music_mood": "chill"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-JennyNeural",
@@ -232,29 +242,19 @@
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-EricNeural",
       "rate": "+0%",
-      "music_mood": "mysterious"
+      "music_mood": "intense"
     },
     {
-      "voice": "en-CA-LiamNeural",
-      "rate": "-3%",
-      "music_mood": "mysterious"
+      "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
     }
   ],
   "concepts_used": 0,
