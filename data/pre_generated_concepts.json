@@ -1,99 +1,260 @@
 {
-  "generated_at": "2026-12-17T11:51:48.792076",
-  "valid_until": "2026-12-17T23:59:48.792086",
+  "generated_at": "2026-12-18T11:33:39.568879",
+  "valid_until": "2026-12-18T23:59:39.568888",
   "categories": [
-    "iOS 27.3 Features & Hidden Hacks",
-    "New York Winter Weather Survival",
-    "Cooper Flagg Basketball Stats & Highlights",
-    "Nature's Own Bread Recall Safety Alerts",
-    "NASCAR Off-Season Silly Season Updates",
-    "Senate Politics & Tom Cotton Commentary",
-    "Shuai Zhang Tennis Comeback Stories",
-    "Weekly Weather Forecast & Winter Storm Prep",
-    "December Holiday Meal Prep & Pantry Audits",
-    "End-of-Year Tech & iPhone Updates",
-    "Viral Winter Outfit Styling",
-    "Cozy Comfort Food & Grocery Swaps",
-    "Basketball Prodigy Breakdowns",
-    "Political News Explained Simply",
-    "Trending TikTok Sound Transitions"
+    "Political Commentary & Current Events",
+    "Daily Puzzles & Brain Teasers",
+    "Health & Wellness Updates",
+    "Weather & Emergency Alerts",
+    "Tech News & App Discoveries",
+    "Celebrity & Media Commentary",
+    "Educational & Student Life",
+    "Travel & Destination Lifestyle",
+    "Gaming & Interactive Daily Challenges",
+    "Seasonal & Holiday Trends",
+    "Daily News Roundups",
+    "Lifestyle & Luck/Chance",
+    "Tech Tutorials & App Tips",
+    "Community & Hyper-local Updates",
+    "Pop Culture Reactions"
   ],
-  "concepts": [],
+  "concepts": [
+    {
+      "category": "Political Commentary & Current Events",
+      "topic": "The Impact of the EU AI Act on Global Tech",
+      "hook": "The law that\u2019s about to change how you use ChatGPT forever has officially arrived.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Daily Puzzles & Brain Teasers",
+      "topic": "Visual Pattern Recognition Challenge",
+      "hook": "90% of people miss the hidden object in this 5-second clip. Can you find it?",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Health & Wellness Updates",
+      "topic": "The Cortisol-Fasting Connection",
+      "hook": "Why your 'healthy' intermittent fasting routine might actually be spiking your anxiety.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 48
+    },
+    {
+      "category": "Weather & Emergency Alerts",
+      "topic": "Upcoming Solar Storm Effects on GPS",
+      "hook": "Your GPS might stop working next Tuesday, and here is exactly why.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 42
+    },
+    {
+      "category": "Tech News & App Discoveries",
+      "topic": "AI-Powered 3D Sketching App",
+      "hook": "I just turned this napkin doodle into a professional 3D model in three seconds.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Celebrity & Media Commentary",
+      "topic": "The Death of the 'Quiet Luxury' Trend",
+      "hook": "Is the era of 'Quiet Luxury' officially over? Look at what celebrities are wearing now.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "Educational & Student Life",
+      "topic": "The Active Recall Study Method",
+      "hook": "Stop highlighting your textbooks; you are literally wasting your time.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
+      "target_duration": 44
+    },
+    {
+      "category": "Travel & Destination Lifestyle",
+      "topic": "Budget Luxury in Albania",
+      "hook": "Forget Italy\u2014this Mediterranean paradise is half the price and twice as beautiful.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 47
+    },
+    {
+      "category": "Gaming & Interactive Daily Challenges",
+      "topic": "Spot the Glitch Challenge",
+      "hook": "Can you find the one visual glitch in this high-res gameplay before the timer runs out?",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 40
+    },
+    {
+      "category": "Seasonal & Holiday Trends",
+      "topic": "90s Nostalgia Halloween Decor",
+      "hook": "Why your Halloween decor is about to look exactly like a 1995 sitcom.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    },
+    {
+      "category": "Political Commentary & Current Events",
+      "topic": "Digital Micro-nations and Sovereignty",
+      "hook": "You can actually start your own country from your bedroom, and people are already doing it.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 49
+    },
+    {
+      "category": "Daily Puzzles & Brain Teasers",
+      "topic": "Lateral Thinking Riddle",
+      "hook": "A man is found dead in a room with no doors and no windows. How did he get in?",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 41
+    },
+    {
+      "category": "Health & Wellness Updates",
+      "topic": "Magnesium for Deep Sleep",
+      "hook": "Stop taking melatonin and try this one mineral instead to fix your sleep cycle.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 46
+    },
+    {
+      "category": "Weather & Emergency Alerts",
+      "topic": "Preparing for the Mid-Summer Heat Dome",
+      "hook": "The Midwest is about to enter a literal furnace. Here is how to prep your home now.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "Tech News & App Discoveries",
+      "topic": "Hidden iOS Accessibility Feature",
+      "hook": "Your iPhone has a secret 'back tap' feature you didn't even know existed.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "Celebrity & Media Commentary",
+      "topic": "The Psychology of Cancel Culture",
+      "hook": "Why our brains are biologically wired to enjoy watching celebrities fall from grace.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "Educational & Student Life",
+      "topic": "Using AI for Custom Study Schedules",
+      "hook": "How to turn a messy syllabus into a perfect, personalized study plan in under 60 seconds.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 45
+    },
+    {
+      "category": "Travel & Destination Lifestyle",
+      "topic": "Solo Travel in Tokyo",
+      "hook": "The safest city in the world for solo travelers is closer than you think.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 48
+    },
+    {
+      "category": "Gaming & Interactive Daily Challenges",
+      "topic": "Choose Your Own Adventure (Comment Based)",
+      "hook": "You are trapped in a haunted library. Do you open the red book or the blue book? Comment below!",
+      "voice_style": "energetic",
+      "music_mood": "mysterious",
+      "target_duration": 40
+    },
+    {
+      "category": "Seasonal & Holiday Trends",
+      "topic": "Cozy Autumn Home Aesthetic",
+      "hook": "3 simple ways to turn your apartment into a cozy autumn dream without spending a fortune.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 44
+    }
+  ],
   "voice_music_pairs": [
     {
       "voice": "en-US-EricNeural",
       "rate": "+8%",
-      "music_mood": "chill"
+      "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+5%",
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-JennyNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
+      "rate": "+0%",
+      "music_mood": "chill"
     },
     {
-      "voice": "en-US-AriaNeural",
+      "voice": "en-GB-RyanNeural",
       "rate": "+0%",
-      "music_mood": "dramatic"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-CA-LiamNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
+      "rate": "+0%",
+      "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-EricNeural",
-      "rate": "+5%",
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
       "music_mood": "intense"
     },
     {
       "voice": "en-AU-WilliamNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
       "rate": "+0%",
       "music_mood": "chill"
     },
     {
       "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
+      "rate": "+5%",
+      "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
+      "voice": "en-US-GuyNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
+      "rate": "+0%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
     }
   ],
   "concepts_used": 0,
