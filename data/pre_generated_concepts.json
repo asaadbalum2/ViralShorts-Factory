@@ -1,219 +1,239 @@
 {
-  "generated_at": "2026-12-18T11:33:39.568879",
-  "valid_until": "2026-12-18T23:59:39.568888",
+  "generated_at": "2026-12-19T10:56:43.738146",
+  "valid_until": "2026-12-19T23:59:43.738154",
   "categories": [
-    "Political Commentary & Current Events",
-    "Daily Puzzles & Brain Teasers",
-    "Health & Wellness Updates",
-    "Weather & Emergency Alerts",
-    "Tech News & App Discoveries",
-    "Celebrity & Media Commentary",
-    "Educational & Student Life",
-    "Travel & Destination Lifestyle",
-    "Gaming & Interactive Daily Challenges",
-    "Seasonal & Holiday Trends",
-    "Daily News Roundups",
-    "Lifestyle & Luck/Chance",
-    "Tech Tutorials & App Tips",
-    "Community & Hyper-local Updates",
-    "Pop Culture Reactions"
+    "Los Angeles Earthquake Updates",
+    "Simi Valley Earthquake Footage",
+    "Southern California Emergency Preparedness",
+    "Eileen Gu Winter Sports Prep",
+    "DC Judge & Comey Indictment Drama",
+    "US-China Geopolitics & Venezuelan Oil",
+    "Last-Minute Holiday Shopping Hacks",
+    "Year-in-Review 2026 Trends",
+    "Cozy Winter Aesthetic & Vlogs",
+    "Viral TikTok Dances",
+    "Quick & Easy Holiday Recipes",
+    "Fitness & New Year Resolution Prep",
+    "Tech & Gadget Gift Guides",
+    "Financial Planning for 2027",
+    "ASMR Relaxation & Stress Relief"
   ],
   "concepts": [
     {
-      "category": "Political Commentary & Current Events",
-      "topic": "The Impact of the EU AI Act on Global Tech",
-      "hook": "The law that\u2019s about to change how you use ChatGPT forever has officially arrived.",
-      "voice_style": "authoritative",
+      "category": "Los Angeles Earthquake Updates",
+      "topic": "The hidden 4 AM fault line activity under downtown LA that scientists are quietly tracking.",
+      "hook": "If you felt that tiny vibration at 4:14 AM this morning in DTLA, you need to see this seismograph immediately.",
+      "voice_style": "mysterious",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Daily Puzzles & Brain Teasers",
-      "topic": "Visual Pattern Recognition Challenge",
-      "hook": "90% of people miss the hidden object in this 5-second clip. Can you find it?",
+      "category": "Los Angeles Earthquake Updates",
+      "topic": "Why LA skyscrapers survived the recent minor tremors and the engineering secrets behind them.",
+      "hook": "This multi-billion dollar skyscraper in Los Angeles was literally designed to sway like a palm tree in a hurricane.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
+      "target_duration": 42
+    },
+    {
+      "category": "Simi Valley Earthquake Footage",
+      "topic": "Dashcam and ring camera synchronized footage compilation of the unexpected Simi Valley jolt.",
+      "hook": "Watch the exact millisecond a backyard pool in Simi Valley turned into a wave pool during the midnight quake.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 48
+    },
+    {
+      "category": "Simi Valley Earthquake Footage",
+      "topic": "Local grocery store security footage showing aisle items raining down during the Simi Valley tremor.",
+      "hook": "The owner of this Simi Valley bodega checked his security cameras and found something unbelievable on aisle 4.",
       "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "music_mood": "intense",
       "target_duration": 40
     },
     {
-      "category": "Health & Wellness Updates",
-      "topic": "The Cortisol-Fasting Connection",
-      "hook": "Why your 'healthy' intermittent fasting routine might actually be spiking your anxiety.",
+      "category": "Southern California Emergency Preparedness",
+      "topic": "Building a $50 SoCal earthquake Go-Bag using only items from your local Target.",
+      "hook": "Stop buying those overpriced $300 survival kits\u2014here is how to build a disaster go-bag at Target for under fifty bucks.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 50
+    },
+    {
+      "category": "Southern California Emergency Preparedness",
+      "topic": "The crucial text message trick to use when cell towers fail during a major California earthquake.",
+      "hook": "When the next big SoCal earthquake hits, phone calls won't go through, but THIS hidden text feature will save your life.",
       "voice_style": "authoritative",
+      "music_mood": "mysterious",
+      "target_duration": 44
+    },
+    {
+      "category": "Eileen Gu Winter Sports Prep",
+      "topic": "Eileen Gu's grueling dry-land trampoline training routine for unprecedented aerial ski tricks.",
+      "hook": "This is the insane balance-board routine Eileen Gu uses in the gym before she ever touches a pair of skis.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 46
+    },
+    {
+      "category": "Eileen Gu Winter Sports Prep",
+      "topic": "Inside Eileen Gu's custom high-altitude gear setup and nutrition protocol for the winter circuit.",
+      "hook": "Want to know what an Olympic champion eats and wears when training at sub-zero temperatures? Let's break down Eileen Gu's kit.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 42
+    },
+    {
+      "category": "DC Judge & Comey Indictment Drama",
+      "topic": "Breaking down the unprecedented legal filings in the DC Federal District Court regarding the Comey indictment.",
+      "hook": "A federal judge in DC just dropped a 40-page opinion that completely rewrites the rules on high-profile indictments.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 49
+    },
+    {
+      "category": "DC Judge & Comey Indictment Drama",
+      "topic": "The unexpected courtroom exchange that stunned legal analysts following the latest DC grand jury updates.",
+      "hook": "Watch the exact moment the defense attorney left the courtroom completely speechless during the Comey hearing.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 45
+    },
+    {
+      "category": "US-China Geopolitics & Venezuelan Oil",
+      "topic": "How the new Venezuelan oil shipping corridors are drastically shifting US-China energy negotiations.",
+      "hook": "Tankers filled with Venezuelan crude are changing direction in the middle of the ocean, and Beijing is watching every move.",
+      "voice_style": "mysterious",
       "music_mood": "intense",
       "target_duration": 48
     },
     {
-      "category": "Weather & Emergency Alerts",
-      "topic": "Upcoming Solar Storm Effects on GPS",
-      "hook": "Your GPS might stop working next Tuesday, and here is exactly why.",
-      "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 42
-    },
-    {
-      "category": "Tech News & App Discoveries",
-      "topic": "AI-Powered 3D Sketching App",
-      "hook": "I just turned this napkin doodle into a professional 3D model in three seconds.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Celebrity & Media Commentary",
-      "topic": "The Death of the 'Quiet Luxury' Trend",
-      "hook": "Is the era of 'Quiet Luxury' officially over? Look at what celebrities are wearing now.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Educational & Student Life",
-      "topic": "The Active Recall Study Method",
-      "hook": "Stop highlighting your textbooks; you are literally wasting your time.",
+      "category": "US-China Geopolitics & Venezuelan Oil",
+      "topic": "The economic ripple effects of Latin American crude redirection on global superpower trade routes.",
+      "hook": "Why a quiet trade deal involving Venezuelan oil fields just became the biggest chess piece between Washington and Beijing.",
       "voice_style": "authoritative",
-      "music_mood": "inspirational",
-      "target_duration": 44
-    },
-    {
-      "category": "Travel & Destination Lifestyle",
-      "topic": "Budget Luxury in Albania",
-      "hook": "Forget Italy\u2014this Mediterranean paradise is half the price and twice as beautiful.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 47
-    },
-    {
-      "category": "Gaming & Interactive Daily Challenges",
-      "topic": "Spot the Glitch Challenge",
-      "hook": "Can you find the one visual glitch in this high-res gameplay before the timer runs out?",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 40
-    },
-    {
-      "category": "Seasonal & Holiday Trends",
-      "topic": "90s Nostalgia Halloween Decor",
-      "hook": "Why your Halloween decor is about to look exactly like a 1995 sitcom.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
+      "music_mood": "dramatic",
       "target_duration": 43
     },
     {
-      "category": "Political Commentary & Current Events",
-      "topic": "Digital Micro-nations and Sovereignty",
-      "hook": "You can actually start your own country from your bedroom, and people are already doing it.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 49
-    },
-    {
-      "category": "Daily Puzzles & Brain Teasers",
-      "topic": "Lateral Thinking Riddle",
-      "hook": "A man is found dead in a room with no doors and no windows. How did he get in?",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
+      "category": "Last-Minute Holiday Shopping Hacks",
+      "topic": "Using digital gift card stacking and local pickup tricks to win Christmas Eve shopping.",
+      "hook": "It is December 24th, your shipping didn't arrive, and these three secret local pickup hacks are your only way out.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 41
     },
     {
-      "category": "Health & Wellness Updates",
-      "topic": "Magnesium for Deep Sleep",
-      "hook": "Stop taking melatonin and try this one mineral instead to fix your sleep cycle.",
-      "voice_style": "calm",
+      "category": "Last-Minute Holiday Shopping Hacks",
+      "topic": "How to curate luxury-looking DIY gift baskets from grocery store items in under 20 minutes.",
+      "hook": "I went to Trader Joe's and a pharmacy with 20 minutes to spare, and nobody will ever guess these last-minute gifts were rushed.",
+      "voice_style": "friendly",
       "music_mood": "chill",
       "target_duration": 46
     },
     {
-      "category": "Weather & Emergency Alerts",
-      "topic": "Preparing for the Mid-Summer Heat Dome",
-      "hook": "The Midwest is about to enter a literal furnace. Here is how to prep your home now.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
+      "category": "Year-in-Review 2026 Trends",
+      "topic": "The bizarre fashion and tech micro-trends that actually defined the internet in 2026.",
+      "hook": "Looking back at 2026, we all agreed to wear these three ridiculous things and honestly, I refuse to apologize for it.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 44
     },
     {
-      "category": "Tech News & App Discoveries",
-      "topic": "Hidden iOS Accessibility Feature",
-      "hook": "Your iPhone has a secret 'back tap' feature you didn't even know existed.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 42
-    },
-    {
-      "category": "Celebrity & Media Commentary",
-      "topic": "The Psychology of Cancel Culture",
-      "hook": "Why our brains are biologically wired to enjoy watching celebrities fall from grace.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
+      "category": "Year-in-Review 2026 Trends",
+      "topic": "A cinematic recap of the biggest viral cultural moments that shaped global pop culture over the past year.",
+      "hook": "Remember when this audio took over the entire internet back in March? Here is how 2026 changed social media forever.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
       "target_duration": 50
     },
     {
-      "category": "Educational & Student Life",
-      "topic": "Using AI for Custom Study Schedules",
-      "hook": "How to turn a messy syllabus into a perfect, personalized study plan in under 60 seconds.",
-      "voice_style": "friendly",
-      "music_mood": "inspirational",
+      "category": "Cozy Winter Aesthetic & Vlogs",
+      "topic": "A rainy morning routine featuring matcha, heavy knit blankets, and slow-paced journal writing in a cabin.",
+      "hook": "Step away from the chaos for 45 seconds and romanticize this impossibly cozy rainy winter morning with me.",
+      "voice_style": "calm",
+      "music_mood": "chill",
       "target_duration": 45
     },
     {
-      "category": "Travel & Destination Lifestyle",
-      "topic": "Solo Travel in Tokyo",
-      "hook": "The safest city in the world for solo travelers is closer than you think.",
+      "category": "Cozy Winter Aesthetic & Vlogs",
+      "topic": "Evening winter reset vlog: candle making, jazz vinyl spinning, and comfort food baking.",
+      "hook": "Turn off your phone lights, put your headphones on, and let's do the ultimate aesthetic winter night-in reset.",
       "voice_style": "calm",
       "music_mood": "chill",
       "target_duration": 48
     },
     {
-      "category": "Gaming & Interactive Daily Challenges",
-      "topic": "Choose Your Own Adventure (Comment Based)",
-      "hook": "You are trapped in a haunted library. Do you open the red book or the blue book? Comment below!",
+      "category": "Viral TikTok Dances",
+      "topic": "Breaking down the intricate footwork of the newest trending dance challenge taking over the FYP.",
+      "hook": "Stop scrolling because the hardest dance trend of the month just dropped and I broke down the counts so you can learn it in a minute.",
       "voice_style": "energetic",
-      "music_mood": "mysterious",
+      "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Seasonal & Holiday Trends",
-      "topic": "Cozy Autumn Home Aesthetic",
-      "hook": "3 simple ways to turn your apartment into a cozy autumn dream without spending a fortune.",
+      "category": "Viral TikTok Dances",
+      "topic": "Reacting to the funniest celebrity fails while attempting the latest viral TikTok choreography.",
+      "hook": "I tried the internet's most impossible viral dance challenge and my joints actually made sound effects. Watch till the end.",
       "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 44
+      "music_mood": "upbeat",
+      "target_duration": 42
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-EricNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
     },
     {
       "voice": "en-US-AriaNeural",
       "rate": "+8%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+5%",
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
+      "voice": "en-GB-RyanNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+0%",
+      "rate": "+8%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "-3%",
+      "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
       "music_mood": "inspirational"
     },
     {
@@ -222,39 +242,19 @@
       "music_mood": "intense"
     },
     {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
       "voice": "en-US-AriaNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-GuyNeural",
       "rate": "-3%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-JennyNeural",
+      "voice": "en-GB-RyanNeural",
       "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
+      "music_mood": "inspirational"
     }
   ],
   "concepts_used": 0,
