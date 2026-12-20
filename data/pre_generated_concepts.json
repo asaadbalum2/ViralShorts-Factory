@@ -1,230 +1,240 @@
 {
-  "generated_at": "2026-12-19T10:56:43.738146",
-  "valid_until": "2026-12-19T23:59:43.738154",
+  "generated_at": "2026-12-20T11:03:22.001041",
+  "valid_until": "2026-12-20T23:59:22.001053",
   "categories": [
-    "Los Angeles Earthquake Updates",
-    "Simi Valley Earthquake Footage",
-    "Southern California Emergency Preparedness",
-    "Eileen Gu Winter Sports Prep",
-    "DC Judge & Comey Indictment Drama",
-    "US-China Geopolitics & Venezuelan Oil",
-    "Last-Minute Holiday Shopping Hacks",
-    "Year-in-Review 2026 Trends",
-    "Cozy Winter Aesthetic & Vlogs",
-    "Viral TikTok Dances",
-    "Quick & Easy Holiday Recipes",
-    "Fitness & New Year Resolution Prep",
-    "Tech & Gadget Gift Guides",
-    "Financial Planning for 2027",
-    "ASMR Relaxation & Stress Relief"
+    "Geopolitical Breaking News & Conflict Analysis",
+    "MCU Fandom & Superhero Movie Theories",
+    "Reality TV Recap & Winner Reactions",
+    "Celebrity Nostalgia & Hollywood Retrospectives",
+    "Holiday Lifestyle & End-of-Year Gift Guides",
+    "End-of-Year Wrapped & Top 10 Recaps",
+    "Pop Culture Commentary & Deep Dives",
+    "Cinematic Universe Lore & Easter Egg Hunting",
+    "Winter Aesthetic & Seasonal Fashion",
+    "Niche Personality & Influencer Spotlights",
+    "New Year's Resolution & Goal Setting Prep",
+    "Movie News & Trailer Reactions",
+    "Global Current Events Commentary",
+    "Celebrity Gossip & Entertainment Updates",
+    "Holiday Travel & Winter Survival Tips"
   ],
   "concepts": [
     {
-      "category": "Los Angeles Earthquake Updates",
-      "topic": "The hidden 4 AM fault line activity under downtown LA that scientists are quietly tracking.",
-      "hook": "If you felt that tiny vibration at 4:14 AM this morning in DTLA, you need to see this seismograph immediately.",
-      "voice_style": "mysterious",
+      "category": "Geopolitical Breaking News & Conflict Analysis",
+      "topic": "The Silicon Shield: Why Taiwan's chips are a global security priority",
+      "hook": "The next global conflict might not be fought over land, but over a single microchip.",
+      "voice_style": "authoritative",
       "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "Los Angeles Earthquake Updates",
-      "topic": "Why LA skyscrapers survived the recent minor tremors and the engineering secrets behind them.",
-      "hook": "This multi-billion dollar skyscraper in Los Angeles was literally designed to sway like a palm tree in a hurricane.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
+      "category": "MCU Fandom & Superhero Movie Theories",
+      "topic": "The Kang Multiverse Collapse Theory",
+      "hook": "What if Kang isn't just a villain, but a symptom of the Multiverse actually breaking?",
+      "voice_style": "energetic",
+      "music_mood": "mysterious",
       "target_duration": 42
     },
     {
-      "category": "Simi Valley Earthquake Footage",
-      "topic": "Dashcam and ring camera synchronized footage compilation of the unexpected Simi Valley jolt.",
-      "hook": "Watch the exact millisecond a backyard pool in Simi Valley turned into a wave pool during the midnight quake.",
+      "category": "Reality TV Recap & Winner Reactions",
+      "topic": "The Bachelor Finale Scandal and Fan Outrage",
+      "hook": "The Bachelor fans are absolutely losing it after last night's decision.",
       "voice_style": "dramatic",
-      "music_mood": "dramatic",
+      "music_mood": "upbeat",
       "target_duration": 48
     },
     {
-      "category": "Simi Valley Earthquake Footage",
-      "topic": "Local grocery store security footage showing aisle items raining down during the Simi Valley tremor.",
-      "hook": "The owner of this Simi Valley bodega checked his security cameras and found something unbelievable on aisle 4.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
+      "category": "Celebrity Nostalgia & Hollywood Retrospectives",
+      "topic": "The Rise and Fall of the 90s Boy Band Era",
+      "hook": "Before TikTok stars, these were the faces that ruled the entire world.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Holiday Lifestyle & End-of-Year Gift Guides",
+      "topic": "The Ultimate Tech Gift Guide Under $50",
+      "hook": "Stop wasting money on bad gifts\u2014these 3 gadgets are actually incredible.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Southern California Emergency Preparedness",
-      "topic": "Building a $50 SoCal earthquake Go-Bag using only items from your local Target.",
-      "hook": "Stop buying those overpriced $300 survival kits\u2014here is how to build a disaster go-bag at Target for under fifty bucks.",
-      "voice_style": "friendly",
+      "category": "End-of-Year Wrapped & Top 10 Recaps",
+      "topic": "2023's Most Viral Internet Moments",
+      "hook": "If you don't remember these 10 moments, were you even on the internet this year?",
+      "voice_style": "energetic",
       "music_mood": "upbeat",
       "target_duration": 50
     },
     {
-      "category": "Southern California Emergency Preparedness",
-      "topic": "The crucial text message trick to use when cell towers fail during a major California earthquake.",
-      "hook": "When the next big SoCal earthquake hits, phone calls won't go through, but THIS hidden text feature will save your life.",
-      "voice_style": "authoritative",
-      "music_mood": "mysterious",
-      "target_duration": 44
-    },
-    {
-      "category": "Eileen Gu Winter Sports Prep",
-      "topic": "Eileen Gu's grueling dry-land trampoline training routine for unprecedented aerial ski tricks.",
-      "hook": "This is the insane balance-board routine Eileen Gu uses in the gym before she ever touches a pair of skis.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 46
-    },
-    {
-      "category": "Eileen Gu Winter Sports Prep",
-      "topic": "Inside Eileen Gu's custom high-altitude gear setup and nutrition protocol for the winter circuit.",
-      "hook": "Want to know what an Olympic champion eats and wears when training at sub-zero temperatures? Let's break down Eileen Gu's kit.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 42
-    },
-    {
-      "category": "DC Judge & Comey Indictment Drama",
-      "topic": "Breaking down the unprecedented legal filings in the DC Federal District Court regarding the Comey indictment.",
-      "hook": "A federal judge in DC just dropped a 40-page opinion that completely rewrites the rules on high-profile indictments.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 49
-    },
-    {
-      "category": "DC Judge & Comey Indictment Drama",
-      "topic": "The unexpected courtroom exchange that stunned legal analysts following the latest DC grand jury updates.",
-      "hook": "Watch the exact moment the defense attorney left the courtroom completely speechless during the Comey hearing.",
+      "category": "Pop Culture Commentary & Deep Dives",
+      "topic": "The Death of the Movie Star in the Age of Franchises",
+      "hook": "Why are we obsessed with franchises now, but we've completely forgotten the actors?",
       "voice_style": "authoritative",
       "music_mood": "dramatic",
       "target_duration": 45
     },
     {
-      "category": "US-China Geopolitics & Venezuelan Oil",
-      "topic": "How the new Venezuelan oil shipping corridors are drastically shifting US-China energy negotiations.",
-      "hook": "Tankers filled with Venezuelan crude are changing direction in the middle of the ocean, and Beijing is watching every move.",
+      "category": "Cinematic Universe Lore & Easter Egg Hunting",
+      "topic": "Hidden Symbols in the New Avengers Trailer",
+      "hook": "I found a hidden symbol in the trailer that changes everything we know about the Avengers.",
       "voice_style": "mysterious",
       "music_mood": "intense",
-      "target_duration": 48
-    },
-    {
-      "category": "US-China Geopolitics & Venezuelan Oil",
-      "topic": "The economic ripple effects of Latin American crude redirection on global superpower trade routes.",
-      "hook": "Why a quiet trade deal involving Venezuelan oil fields just became the biggest chess piece between Washington and Beijing.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
       "target_duration": 43
     },
     {
-      "category": "Last-Minute Holiday Shopping Hacks",
-      "topic": "Using digital gift card stacking and local pickup tricks to win Christmas Eve shopping.",
-      "hook": "It is December 24th, your shipping didn't arrive, and these three secret local pickup hacks are your only way out.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 41
-    },
-    {
-      "category": "Last-Minute Holiday Shopping Hacks",
-      "topic": "How to curate luxury-looking DIY gift baskets from grocery store items in under 20 minutes.",
-      "hook": "I went to Trader Joe's and a pharmacy with 20 minutes to spare, and nobody will ever guess these last-minute gifts were rushed.",
+      "category": "Winter Aesthetic & Seasonal Fashion",
+      "topic": "Mastering the 'Old Money' Winter Look",
+      "hook": "How to look expensive this winter without spending a fortune.",
       "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 46
-    },
-    {
-      "category": "Year-in-Review 2026 Trends",
-      "topic": "The bizarre fashion and tech micro-trends that actually defined the internet in 2026.",
-      "hook": "Looking back at 2026, we all agreed to wear these three ridiculous things and honestly, I refuse to apologize for it.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 44
-    },
-    {
-      "category": "Year-in-Review 2026 Trends",
-      "topic": "A cinematic recap of the biggest viral cultural moments that shaped global pop culture over the past year.",
-      "hook": "Remember when this audio took over the entire internet back in March? Here is how 2026 changed social media forever.",
-      "voice_style": "calm",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Cozy Winter Aesthetic & Vlogs",
-      "topic": "A rainy morning routine featuring matcha, heavy knit blankets, and slow-paced journal writing in a cabin.",
-      "hook": "Step away from the chaos for 45 seconds and romanticize this impossibly cozy rainy winter morning with me.",
-      "voice_style": "calm",
       "music_mood": "chill",
       "target_duration": 45
     },
     {
-      "category": "Cozy Winter Aesthetic & Vlogs",
-      "topic": "Evening winter reset vlog: candle making, jazz vinyl spinning, and comfort food baking.",
-      "hook": "Turn off your phone lights, put your headphones on, and let's do the ultimate aesthetic winter night-in reset.",
+      "category": "Niche Personality & Influencer Spotlights",
+      "topic": "The Rise of the 'De-influencing' Movement",
+      "hook": "The era of constant buying is over, and here is why influencers are changing.",
       "voice_style": "calm",
       "music_mood": "chill",
+      "target_duration": 47
+    },
+    {
+      "category": "Geopolitical Breaking News & Conflict Analysis",
+      "topic": "The Arctic Scramble for Natural Resources",
+      "hook": "As the ice melts, a new secret war is heating up in the Arctic.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "MCU Fandom & Superhero Movie Theories",
+      "topic": "Is Spider-Man the Actual Multiverse Savior?",
+      "hook": "Everyone is looking at Doctor Strange, but they're completely ignoring Peter Parker.",
+      "voice_style": "energetic",
+      "music_mood": "mysterious",
+      "target_duration": 41
+    },
+    {
+      "category": "Reality TV Recap & Winner Reactions",
+      "topic": "Love Island: The Most Controversial Couple Ever",
+      "hook": "Did they actually win, or did they just manipulate the entire game?",
+      "voice_style": "dramatic",
+      "music_mood": "upbeat",
+      "target_duration": 46
+    },
+    {
+      "category": "Celebrity Nostalgia & Hollywood Retrospectives",
+      "topic": "The Unsolved Mystery of Hollywood's Lost Films",
+      "hook": "There are legendary movies that simply... vanished. Let's find them.",
+      "voice_style": "mysterious",
+      "music_mood": "dramatic",
+      "target_duration": 49
+    },
+    {
+      "category": "Holiday Lifestyle & End-of-Year Gift Guides",
+      "topic": "The Best Cozy Winter Self-Care Kits",
+      "hook": "Treat yourself this season with these three essentials for a perfect winter.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 42
+    },
+    {
+      "category": "End-of-Year Wrapped & Top 10 Recaps",
+      "topic": "Top 10 Most Iconic Red Carpet Moments of the Year",
+      "hook": "These 10 fashion moments literally broke the internet this year.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Pop Culture Commentary & Deep Dives",
+      "topic": "The Nostalgia Trap in Modern Remakes",
+      "hook": "Why is Hollywood so afraid to create anything new?",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
       "target_duration": 48
     },
     {
-      "category": "Viral TikTok Dances",
-      "topic": "Breaking down the intricate footwork of the newest trending dance challenge taking over the FYP.",
-      "hook": "Stop scrolling because the hardest dance trend of the month just dropped and I broke down the counts so you can learn it in a minute.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "category": "Cinematic Universe Lore & Easter Egg Hunting",
+      "topic": "The Secret Connection Between X-Men and MCU",
+      "hook": "The crossover we've been waiting for was actually hidden in plain sight.",
+      "voice_style": "mysterious",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "Winter Aesthetic & Seasonal Fashion",
+      "topic": "How to Layer for Maximum Winter Style",
+      "hook": "Stop wearing bulky coats that ruin your silhouette. Do this instead.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
       "target_duration": 40
     },
     {
-      "category": "Viral TikTok Dances",
-      "topic": "Reacting to the funniest celebrity fails while attempting the latest viral TikTok choreography.",
-      "hook": "I tried the internet's most impossible viral dance challenge and my joints actually made sound effects. Watch till the end.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 42
+      "category": "Niche Personality & Influencer Spotlights",
+      "topic": "The Micro-Influencer Revolution",
+      "hook": "Small creators are officially taking over the marketing world.",
+      "voice_style": "calm",
+      "music_mood": "inspirational",
+      "target_duration": 43
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
       "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
+      "rate": "+0%",
+      "music_mood": "intense"
     },
     {
-      "voice": "en-CA-LiamNeural",
-      "rate": "-3%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-EricNeural",
+      "voice": "en-US-MichelleNeural",
       "rate": "+5%",
       "music_mood": "dramatic"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
+      "rate": "+0%",
+      "music_mood": "chill"
     },
     {
-      "voice": "en-US-GuyNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
+      "voice": "en-CA-LiamNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
     },
     {
       "voice": "en-AU-WilliamNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-GuyNeural",
       "rate": "-3%",
-      "music_mood": "upbeat"
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "intense"
     },
     {
       "voice": "en-US-JennyNeural",
@@ -232,27 +242,17 @@
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
-    },
-    {
       "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
       "rate": "+8%",
-      "music_mood": "intense"
+      "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
+      "voice": "en-US-GuyNeural",
       "rate": "+8%",
       "music_mood": "inspirational"
     }
