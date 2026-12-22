@@ -1,260 +1,260 @@
 {
-  "generated_at": "2026-12-21T13:26:39.502136",
-  "valid_until": "2026-12-21T23:59:39.502144",
+  "generated_at": "2026-12-22T12:56:36.009849",
+  "valid_until": "2026-12-22T23:59:36.009858",
   "categories": [
-    "Meta Stock Price & Market Moves",
-    "Senate Confirms Trump Nominees",
-    "US Embassy EU Immigration Survey",
-    "Dow Futures Now & End-of-Year Trading",
-    "Royal Caribbean Holiday Cruises",
-    "Steam Free Games December 21",
-    "Heather Kovich Pop Culture Wave",
-    "Dead Ringers Psychological Thriller Talk",
-    "Last-Minute Holiday Shopping & Gift Guides",
-    "Winter Solstice & December Aesthetics",
-    "Viral TikTok Dances & Audio Trends",
-    "Aesthetic New Year Prep & Goal Setting",
-    "Cozy Winter Comfort Food Recipes",
-    "Tech Gadgets Unboxing & Holiday Tech",
-    "Year-in-Review & Memory Highlights"
+    "Climate & Extreme Weather Alerts",
+    "Breaking Global News Summaries",
+    "Tech & Wealth Commentary",
+    "Creator & Influencer Trends",
+    "Tropical Escapism & Summer Vibes",
+    "Holiday Season Lifestyle",
+    "Year-End Review & Recap",
+    "Holiday Mixology & Drinks",
+    "Environmental Awareness",
+    "Future Tech Speculation",
+    "Winter Fashion & Aesthetics",
+    "New Year's Resolution Prep",
+    "Daily News Breakdowns",
+    "POV Lifestyle Storytelling",
+    "Holiday Gift Guides"
   ],
   "concepts": [
     {
-      "category": "Meta Stock Price & Market Moves",
-      "topic": "Mark Zuckerberg's massive AI infrastructure spending spree and how it's dividing Wall Street analysts.",
-      "hook": "Is Meta's $60 billion bet on artificial intelligence going to make you rich or completely bankrupt the stock?",
-      "voice_style": "authoritative",
+      "category": "Climate & Extreme Weather Alerts",
+      "topic": "The Sudden Antarctic Sea Ice Anomaly",
+      "hook": "Something is happening in Antarctica that scientists didn't see coming.",
+      "voice_style": "dramatic",
       "music_mood": "intense",
-      "target_duration": 48
+      "target_duration": 45
     },
     {
-      "category": "Meta Stock Price & Market Moves",
-      "topic": "Options market unusual activity heading into the final trading weeks of the year for Meta shares.",
-      "hook": "Somebody just dropped millions on Meta puts for December\u2014here is what the smart money knows that you don't.",
-      "voice_style": "energetic",
+      "category": "Breaking Global News Summaries",
+      "topic": "The Global Semiconductor Shortage Ripple Effect",
+      "hook": "Your next smartphone might cost twice as much as you think, and here is why.",
+      "voice_style": "authoritative",
       "music_mood": "dramatic",
       "target_duration": 45
     },
     {
-      "category": "Senate Confirms Trump Nominees",
-      "topic": "The marathon confirmation hearings and behind-the-scenes political deals pushing controversial cabinet picks through.",
-      "hook": "The Senate just broke all the rules to fast-track these controversial nominees through Congress.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 42
-    },
-    {
-      "category": "Senate Confirms Trump Nominees",
-      "topic": "Constitutional showdowns and committee vote margins during the high-stakes nomination battles.",
-      "hook": "Watch the exact moment a single swing vote completely flipped the outcome of the most contentious Senate confirmation this year.",
-      "voice_style": "authoritative",
-      "music_mood": "mysterious",
-      "target_duration": 50
-    },
-    {
-      "category": "US Embassy EU Immigration Survey",
-      "topic": "The sudden rollout of new American expat data collection policies across European Union member states.",
-      "hook": "If you are an American living in Europe, the US Embassy just tracked your entire digital footprint with this one survey.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 46
-    },
-    {
-      "category": "US Embassy EU Immigration Survey",
-      "topic": "Expats reacting to the strict residency queries and visa background checks demanded by the latest diplomatic survey.",
-      "hook": "Thousands of US expats are deleting their social media accounts after receiving this terrifying email from the American Embassy.",
+      "category": "Tech & Wealth Commentary",
+      "topic": "The Rise of Niche Digital Empires",
+      "hook": "The 9-to-5 is dying, and the new wealthy class is building something much different.",
       "voice_style": "energetic",
-      "music_mood": "dramatic",
-      "target_duration": 44
-    },
-    {
-      "category": "Dow Futures Now & End-of-Year Trading",
-      "topic": "The Santa Claus rally indicators flashing green while economic inflation fears linger in the background.",
-      "hook": "The Dow is flashing a rare historical signal right now that has predicted every single year-end market melt-up.",
-      "voice_style": "authoritative",
       "music_mood": "upbeat",
-      "target_duration": 47
+      "target_duration": 40
     },
     {
-      "category": "Dow Futures Now & End-of-Year Trading",
-      "topic": "Institutional portfolio rebalancing and window dressing driving wild swings in blue-chip stock futures.",
-      "hook": "Wall Street insiders are quietly panic-buying Dow futures before the closing bell rings on the final trading week.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 43
-    },
-    {
-      "category": "Royal Caribbean Holiday Cruises",
-      "topic": "Life onboard a mega-cruise ship during Christmas week, featuring artificial snow flurries at sea and floating gingerbread villages.",
-      "hook": "Ever wondered what a 200-foot floating Christmas wonderland actually looks like in the middle of the Caribbean ocean?",
+      "category": "Creator & Influencer Trends",
+      "topic": "Micro-Trend Fatigue and the Death of Aesthetics",
+      "hook": "Are you tired of a new 'core' aesthetic every single week? You're not alone.",
       "voice_style": "friendly",
-      "music_mood": "upbeat",
+      "music_mood": "chill",
       "target_duration": 45
     },
     {
-      "category": "Royal Caribbean Holiday Cruises",
-      "topic": "Hidden fees, sold-out specialty dining, and insider hacks for surviving a peak holiday cruise sailing.",
-      "hook": "Do not book a holiday cruise with Royal Caribbean until you know this one secret about their drink package loophole.",
-      "voice_style": "energetic",
-      "music_mood": "chill",
-      "target_duration": 49
-    },
-    {
-      "category": "Steam Free Games December 21",
-      "topic": "A curated list of hidden gem indie games dropped onto Steam for zero dollars right before the winter sale.",
-      "hook": "Steam just accidentally leaked three incredible AAA-quality games that you can download and keep completely free right now.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 42
-    },
-    {
-      "category": "Steam Free Games December 21",
-      "topic": "Limited-time winter holiday playtest keys and seasonal prologues available exclusively on Steam this weekend.",
-      "hook": "Stop scrolling and go claim these four free Steam games before the holiday server crash takes them offline forever.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 46
-    },
-    {
-      "category": "Heather Kovich Pop Culture Wave",
-      "topic": "Breaking down the viral internet culture phenomenon and aesthetic explosion surrounding influencer Heather Kovich.",
-      "hook": "How did Heather Kovich completely hijack the internet algorithm overnight with just a single thirty-second clip?",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 44
-    },
-    {
-      "category": "Heather Kovich Pop Culture Wave",
-      "topic": "The fashion trends, meme economy, and backlash analysis driving the current Heather Kovich viral discourse.",
-      "hook": "Everyone is talking about Heather Kovich right now, but nobody is noticing the bizarre PR stunt hidden in plain sight.",
-      "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 48
-    },
-    {
-      "category": "Dead Ringers Psychological Thriller Talk",
-      "topic": "Deep dive into the deeply unsettling medical ethics and dual-performance brilliance of the psychological thriller 'Dead Ringers'.",
-      "hook": "If you thought psychological thrillers were intense, you clearly haven't watched the most disturbing scene in 'Dead Ringers'.",
+      "category": "Tropical Escapism & Summer Vibes",
+      "topic": "The Secret Blue Hole of the Bahamas",
+      "hook": "Deep beneath the Caribbean lies a portal you won't believe actually exists.",
       "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 45
+    },
+    {
+      "category": "Holiday Season Lifestyle",
+      "topic": "Creating a Hygge Sanctuary for Winter",
+      "hook": "Stop stressing about the holidays; here is how to build your own cozy escape.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 40
+    },
+    {
+      "category": "Year-End Review & Recap",
+      "topic": "The Year AI Became Human: 2024 Recap",
+      "hook": "2024 wasn't just another year; it was the year the machines finally woke up.",
+      "voice_style": "dramatic",
       "music_mood": "dramatic",
       "target_duration": 50
     },
     {
-      "category": "Dead Ringers Psychological Thriller Talk",
-      "topic": "Unpacking the metaphorical symbolism of identity, obsession, and surgical obsession in 'Dead Ringers'.",
-      "hook": "The ending of 'Dead Ringers' has a hidden psychological meaning that completely changes how you view the main character.",
-      "voice_style": "calm",
+      "category": "Holiday Mixology & Drinks",
+      "topic": "The Midnight Mistletoe Cocktail",
+      "hook": "This is the only cocktail you need to serve at your holiday party this year.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Environmental Awareness",
+      "topic": "The Truth About 'Eco-Friendly' Laundry Pods",
+      "hook": "Your 'green' laundry pods might actually be doing more harm than good.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Future Tech Speculation",
+      "topic": "The Internet of Medical Things (IoMT)",
+      "hook": "Imagine your smart fridge alerting your doctor before you even feel sick.",
+      "voice_style": "mysterious",
       "music_mood": "mysterious",
       "target_duration": 45
     },
     {
-      "category": "Last-Minute Holiday Shopping & Gift Guides",
-      "topic": "Genius experiential gifts and digital subscriptions you can buy five minutes before walking into a holiday party.",
-      "hook": "Panicking because you have zero gifts for tomorrow? Here are three digital presents that look like you spent months planning.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 43
+      "category": "Climate & Extreme Weather Alerts",
+      "topic": "The Approaching West Coast Heat Dome",
+      "hook": "Alert: A massive heat dome is moving in, and it's unlike anything we've seen.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 40
     },
     {
-      "category": "Last-Minute Holiday Shopping & Gift Guides",
-      "topic": "The best 24-hour delivery life hacks and store-pickup secrets for scraping together decent holiday gifts at the eleventh hour.",
-      "hook": "Stop buying generic gift cards\u2014these grocery store finds actually look like high-end luxury holiday presents.",
-      "voice_style": "energetic",
-      "music_mood": "chill",
-      "target_duration": 47
+      "category": "Breaking Global News Summaries",
+      "topic": "The New Lunar Mining Gold Rush",
+      "hook": "The next gold rush isn't on Earth\u2014it's happening in the asteroid belt.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 45
     },
     {
-      "category": "Winter Solstice & December Aesthetics",
-      "topic": "Embracing the darkest night of the year with ancient ritual aesthetics, moody lighting, and cozy winter styling.",
-      "hook": "Tonight is the Winter Solstice, and lighting a single candle a specific way is supposed to completely shift your energy.",
+      "category": "Tech & Wealth Commentary",
+      "topic": "Billionaire Survival Bunkers",
+      "hook": "Why the world's wealthiest people are building underground cities right now.",
+      "voice_style": "mysterious",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Creator & Influencer Trends",
+      "topic": "The Rise of Ghost Creators",
+      "hook": "Ever wonder who's actually behind that massive influencer's post? It might not be them.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 45
+    },
+    {
+      "category": "Tropical Escapism & Summer Vibes",
+      "topic": "Sunset Sailing in Bali",
+      "hook": "Escape the chaos and find peace in the heart of Bali's hidden waters.",
       "voice_style": "calm",
-      "music_mood": "inspirational",
-      "target_duration": 46
+      "music_mood": "chill",
+      "target_duration": 40
     },
     {
-      "category": "Winter Solstice & December Aesthetics",
-      "topic": "Curating the ultimate dark academia, rainy-window December aesthetic for the official arrival of winter.",
-      "hook": "Turn your room into a cozy December sanctuary with these three aesthetic lighting tricks for the longest night of the year.",
+      "category": "Holiday Season Lifestyle",
+      "topic": "Pro-Level Luxury Gift Wrapping",
+      "hook": "Stop using ugly tape; do this instead to make your gifts look like a million bucks.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Year-End Review & Recap",
+      "topic": "The 3 Biggest Economic Shifts of 2024",
+      "hook": "The economy just did a complete 180, and you need to see these three charts.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "Holiday Mixology & Drinks",
+      "topic": "Spiced Pomegranate Ginger Tonic (Non-Alcoholic)",
+      "hook": "The ultimate refreshing, festive sip for anyone skipping the alcohol this year.",
       "voice_style": "friendly",
       "music_mood": "chill",
-      "target_duration": 41
+      "target_duration": 40
+    },
+    {
+      "category": "Environmental Awareness",
+      "topic": "The Silent Death of the Great Barrier Reef",
+      "hook": "The ocean's lungs are struggling, and the clock is ticking faster than you think.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Future Tech Speculation",
+      "topic": "The Lab-Grown Meat Revolution",
+      "hook": "Will your next steak be grown in a lab rather than on a farm?",
+      "voice_style": "mysterious",
+      "music_mood": "intense",
+      "target_duration": 45
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
+      "voice": "en-US-MichelleNeural",
       "rate": "-3%",
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+5%",
-      "music_mood": "upbeat"
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-AriaNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "+8%",
+      "rate": "-3%",
       "music_mood": "intense"
     },
     {
       "voice": "en-GB-RyanNeural",
       "rate": "-3%",
-      "music_mood": "chill"
+      "music_mood": "intense"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-EricNeural",
       "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+5%",
-      "music_mood": "inspirational"
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-AU-WilliamNeural",
       "rate": "+5%",
       "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
     }
   ],
   "concepts_used": 0,
