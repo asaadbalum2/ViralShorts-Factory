@@ -1,260 +1,99 @@
 {
-  "generated_at": "2026-12-22T12:56:36.009849",
-  "valid_until": "2026-12-22T23:59:36.009858",
+  "generated_at": "2026-12-23T12:36:14.404321",
+  "valid_until": "2026-12-23T23:59:14.404330",
   "categories": [
-    "Climate & Extreme Weather Alerts",
-    "Breaking Global News Summaries",
-    "Tech & Wealth Commentary",
-    "Creator & Influencer Trends",
-    "Tropical Escapism & Summer Vibes",
-    "Holiday Season Lifestyle",
-    "Year-End Review & Recap",
-    "Holiday Mixology & Drinks",
-    "Environmental Awareness",
-    "Future Tech Speculation",
-    "Winter Fashion & Aesthetics",
-    "New Year's Resolution Prep",
-    "Daily News Breakdowns",
-    "POV Lifestyle Storytelling",
-    "Holiday Gift Guides"
+    "kare 11",
+    "pittsburgh weather",
+    "eric winter the rookie",
+    "fencing",
+    "mastercard",
+    "kentucky state police",
+    "wcco",
+    "th\u1eddi ti\u1ebft",
+    "holiday travel chaos",
+    "last minute christmas shopping",
+    "winter storm preparedness",
+    "new year goal setting",
+    "festive recipe hacks",
+    "viral holiday outfits",
+    "family gathering survival guide"
   ],
-  "concepts": [
-    {
-      "category": "Climate & Extreme Weather Alerts",
-      "topic": "The Sudden Antarctic Sea Ice Anomaly",
-      "hook": "Something is happening in Antarctica that scientists didn't see coming.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Breaking Global News Summaries",
-      "topic": "The Global Semiconductor Shortage Ripple Effect",
-      "hook": "Your next smartphone might cost twice as much as you think, and here is why.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Tech & Wealth Commentary",
-      "topic": "The Rise of Niche Digital Empires",
-      "hook": "The 9-to-5 is dying, and the new wealthy class is building something much different.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Creator & Influencer Trends",
-      "topic": "Micro-Trend Fatigue and the Death of Aesthetics",
-      "hook": "Are you tired of a new 'core' aesthetic every single week? You're not alone.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Tropical Escapism & Summer Vibes",
-      "topic": "The Secret Blue Hole of the Bahamas",
-      "hook": "Deep beneath the Caribbean lies a portal you won't believe actually exists.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 45
-    },
-    {
-      "category": "Holiday Season Lifestyle",
-      "topic": "Creating a Hygge Sanctuary for Winter",
-      "hook": "Stop stressing about the holidays; here is how to build your own cozy escape.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "Year-End Review & Recap",
-      "topic": "The Year AI Became Human: 2024 Recap",
-      "hook": "2024 wasn't just another year; it was the year the machines finally woke up.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Mixology & Drinks",
-      "topic": "The Midnight Mistletoe Cocktail",
-      "hook": "This is the only cocktail you need to serve at your holiday party this year.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Environmental Awareness",
-      "topic": "The Truth About 'Eco-Friendly' Laundry Pods",
-      "hook": "Your 'green' laundry pods might actually be doing more harm than good.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Future Tech Speculation",
-      "topic": "The Internet of Medical Things (IoMT)",
-      "hook": "Imagine your smart fridge alerting your doctor before you even feel sick.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 45
-    },
-    {
-      "category": "Climate & Extreme Weather Alerts",
-      "topic": "The Approaching West Coast Heat Dome",
-      "hook": "Alert: A massive heat dome is moving in, and it's unlike anything we've seen.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 40
-    },
-    {
-      "category": "Breaking Global News Summaries",
-      "topic": "The New Lunar Mining Gold Rush",
-      "hook": "The next gold rush isn't on Earth\u2014it's happening in the asteroid belt.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Tech & Wealth Commentary",
-      "topic": "Billionaire Survival Bunkers",
-      "hook": "Why the world's wealthiest people are building underground cities right now.",
-      "voice_style": "mysterious",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Creator & Influencer Trends",
-      "topic": "The Rise of Ghost Creators",
-      "hook": "Ever wonder who's actually behind that massive influencer's post? It might not be them.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 45
-    },
-    {
-      "category": "Tropical Escapism & Summer Vibes",
-      "topic": "Sunset Sailing in Bali",
-      "hook": "Escape the chaos and find peace in the heart of Bali's hidden waters.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "Holiday Season Lifestyle",
-      "topic": "Pro-Level Luxury Gift Wrapping",
-      "hook": "Stop using ugly tape; do this instead to make your gifts look like a million bucks.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Year-End Review & Recap",
-      "topic": "The 3 Biggest Economic Shifts of 2024",
-      "hook": "The economy just did a complete 180, and you need to see these three charts.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Mixology & Drinks",
-      "topic": "Spiced Pomegranate Ginger Tonic (Non-Alcoholic)",
-      "hook": "The ultimate refreshing, festive sip for anyone skipping the alcohol this year.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 40
-    },
-    {
-      "category": "Environmental Awareness",
-      "topic": "The Silent Death of the Great Barrier Reef",
-      "hook": "The ocean's lungs are struggling, and the clock is ticking faster than you think.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Future Tech Speculation",
-      "topic": "The Lab-Grown Meat Revolution",
-      "hook": "Will your next steak be grown in a lab rather than on a farm?",
-      "voice_style": "mysterious",
-      "music_mood": "intense",
-      "target_duration": 45
-    }
-  ],
+  "concepts": [],
   "voice_music_pairs": [
     {
-      "voice": "en-US-MichelleNeural",
+      "voice": "en-CA-LiamNeural",
       "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+5%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-JennyNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
-      "music_mood": "dramatic"
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-DavisNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-GuyNeural",
       "rate": "+8%",
-      "music_mood": "inspirational"
+      "music_mood": "mysterious"
     },
     {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
       "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-ChristopherNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
+      "rate": "+0%",
+      "music_mood": "intense"
     },
     {
       "voice": "en-US-JennyNeural",
       "rate": "-3%",
       "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+0%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+5%",
+      "music_mood": "inspirational"
     }
   ],
   "concepts_used": 0,
