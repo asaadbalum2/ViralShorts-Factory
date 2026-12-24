@@ -1,99 +1,99 @@
 {
-  "generated_at": "2026-12-23T12:36:14.404321",
-  "valid_until": "2026-12-23T23:59:14.404330",
+  "generated_at": "2026-12-24T12:43:30.071982",
+  "valid_until": "2026-12-24T23:59:30.071992",
   "categories": [
-    "kare 11",
-    "pittsburgh weather",
-    "eric winter the rookie",
-    "fencing",
-    "mastercard",
-    "kentucky state police",
-    "wcco",
-    "th\u1eddi ti\u1ebft",
-    "holiday travel chaos",
-    "last minute christmas shopping",
-    "winter storm preparedness",
-    "new year goal setting",
-    "festive recipe hacks",
-    "viral holiday outfits",
-    "family gathering survival guide"
+    "Spotify Outage",
+    "Fidelity Data Breach Cyberattack",
+    "January 2027 Air Jordan Releases",
+    "Guardians of the Galaxy Vol 3",
+    "Dale Earnhardt Jr.",
+    "Gary Player PNC Championship Exit",
+    "Catherine, Princess of Wales",
+    "Scratchcard",
+    "Last-Minute Christmas Eve Hacks",
+    "Holiday Baking Fails",
+    "New Year Weight Loss Prep",
+    "Winter Outfit Styling",
+    "Viral TikTok Dance Trends",
+    "Stocking Stuffer Unboxing",
+    "End of Year Reflections"
   ],
   "concepts": [],
   "voice_music_pairs": [
     {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-AriaNeural",
       "rate": "-3%",
-      "music_mood": "chill"
+      "music_mood": "dramatic"
     },
     {
-      "voice": "en-GB-RyanNeural",
+      "voice": "en-AU-WilliamNeural",
       "rate": "+8%",
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-US-DavisNeural",
+      "voice": "en-GB-RyanNeural",
       "rate": "+8%",
       "music_mood": "mysterious"
     },
     {
       "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
+      "rate": "+5%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-ChristopherNeural",
+      "voice": "en-US-JennyNeural",
       "rate": "+0%",
-      "music_mood": "intense"
+      "music_mood": "chill"
     },
     {
-      "voice": "en-US-JennyNeural",
+      "voice": "en-US-GuyNeural",
       "rate": "-3%",
-      "music_mood": "upbeat"
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-AriaNeural",
       "rate": "+5%",
-      "music_mood": "mysterious"
+      "music_mood": "chill"
     },
     {
       "voice": "en-AU-WilliamNeural",
       "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+0%",
       "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-ChristopherNeural",
       "rate": "+5%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "-3%",
       "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+8%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "+0%",
+      "music_mood": "upbeat"
     }
   ],
   "concepts_used": 0,
