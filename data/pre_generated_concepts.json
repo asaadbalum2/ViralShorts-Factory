@@ -1,99 +1,260 @@
 {
-  "generated_at": "2026-12-24T12:43:30.071982",
-  "valid_until": "2026-12-24T23:59:30.071992",
+  "generated_at": "2026-12-25T12:31:58.726454",
+  "valid_until": "2026-12-25T23:59:58.726464",
   "categories": [
-    "Spotify Outage",
-    "Fidelity Data Breach Cyberattack",
-    "January 2027 Air Jordan Releases",
-    "Guardians of the Galaxy Vol 3",
-    "Dale Earnhardt Jr.",
-    "Gary Player PNC Championship Exit",
-    "Catherine, Princess of Wales",
-    "Scratchcard",
-    "Last-Minute Christmas Eve Hacks",
-    "Holiday Baking Fails",
-    "New Year Weight Loss Prep",
-    "Winter Outfit Styling",
-    "Viral TikTok Dance Trends",
-    "Stocking Stuffer Unboxing",
-    "End of Year Reflections"
+    "Holiday Lifestyle Vlogs",
+    "Real-Time Travel & Flight Updates",
+    "Daily Word Game Challenges",
+    "Political Commentary & Breaking News",
+    "Holiday Utility & Retail Guides",
+    "Coffee Culture & Cafe Finds",
+    "Law Enforcement & Local News",
+    "Global News Summaries",
+    "Grocery & Holiday Shopping Hacks",
+    "Travel Chaos & Airport Life",
+    "Festive Morning Routines",
+    "Interactive Brain Teasers",
+    "Last-Minute Holiday Errands",
+    "Holiday Survival Tips",
+    "Seasonal Aesthetic & ASMR"
   ],
-  "concepts": [],
+  "concepts": [
+    {
+      "category": "Holiday Lifestyle Vlogs",
+      "topic": "Zero-Waste Holiday Dinner Prep",
+      "hook": "Stop throwing away your holiday money\u2014and your food\u2014with these three zero-waste hacks.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Real-Time Travel & Flight Updates",
+      "topic": "Massive Delay at JFK Terminal 4",
+      "hook": "If you are flying out of JFK Terminal 4 right now, do not head to your gate just yet.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 40
+    },
+    {
+      "category": "Daily Word Game Challenges",
+      "topic": "The Ultimate Wordle Strategy",
+      "hook": "I found the secret starting word pattern that solves today's Wordle in just three tries.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Political Commentary & Breaking News",
+      "topic": "New Tax Legislation Breakdown",
+      "hook": "The law that just passed in the Senate is about to change your tax return forever.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "Holiday Utility & Retail Guides",
+      "topic": "Black Friday Tech Steals",
+      "hook": "Do not buy a new laptop this week until you see this specific deal unfolding.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Coffee Culture & Cafe Finds",
+      "topic": "Hidden Speakeasy Cafe in Tokyo",
+      "hook": "I found a coffee shop in Tokyo that is hidden behind a literal vending machine.",
+      "voice_style": "mysterious",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Law Enforcement & Local News",
+      "topic": "New City Traffic Fine Implementation",
+      "hook": "If you drive on Main Street, this new automated fine is going to catch you off guard.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 40
+    },
+    {
+      "category": "Global News Summaries",
+      "topic": "The Shift in Global Gold Prices",
+      "hook": "Why the price of gold just spiked globally and what it actually means for your savings.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 50
+    },
+    {
+      "category": "Grocery & Holiday Shopping Hacks",
+      "topic": "The Perfect Turkey Selection Hack",
+      "hook": "Most people pick the wrong turkey every single year\u2014here is how to tell which one is perfect.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Travel Chaos & Airport Life",
+      "topic": "The Airport Charging Scam",
+      "hook": "Watch out for this common airport scam that targets travelers looking for a quick charge.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 40
+    },
+    {
+      "category": "Holiday Lifestyle Vlogs",
+      "topic": "Small Apartment Holiday Decorating",
+      "hook": "Can you actually make a tiny studio apartment look festive without losing all your floor space?",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 45
+    },
+    {
+      "category": "Real-Time Travel & Flight Updates",
+      "topic": "Airline Baggage System Failure",
+      "hook": "This is what is actually happening to the luggage at Heathrow right now.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Daily Word Game Challenges",
+      "topic": "Difficult Spelling Bee Challenge",
+      "hook": "90% of people fail this spelling challenge\u2014can you beat it before the timer ends?",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Political Commentary & Breaking News",
+      "topic": "Analyzing a Diplomatic Handshake",
+      "hook": "The one thing nobody noticed in the handshake between these two world leaders today.",
+      "voice_style": "mysterious",
+      "music_mood": "dramatic",
+      "target_duration": 45
+    },
+    {
+      "category": "Holiday Utility & Retail Guides",
+      "topic": "Gamer Gift Guide Under $50",
+      "hook": "Stop buying gift cards\u2014these five specific items are what actual gamers want this year.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Coffee Culture & Cafe Finds",
+      "topic": "The Science of the Perfect Latte",
+      "hook": "There is a scientific reason why your home latte never tastes like a professional cafe's.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 50
+    },
+    {
+      "category": "Law Enforcement & Local News",
+      "topic": "Breakdown of a Local Investigation",
+      "hook": "The police just released new footage, and it changes everything about this local case.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 50
+    },
+    {
+      "category": "Global News Summaries",
+      "topic": "Climate Summit Key Takeaways",
+      "hook": "Three things you absolutely need to know about the climate summit that happened today.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
+      "target_duration": 45
+    },
+    {
+      "category": "Grocery & Holiday Shopping Hacks",
+      "topic": "Bulk Buying Holiday Feast Savings",
+      "hook": "I saved $200 on my entire holiday feast using only this one grocery store trick.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Travel Chaos & Airport Life",
+      "topic": "Surviving a 12-Hour Layover",
+      "hook": "This is the ultimate survival kit you absolutely need for a massive airport layover.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    }
+  ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
+      "voice": "en-US-EricNeural",
       "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
+      "rate": "+8%",
+      "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-GuyNeural",
+      "voice": "en-US-MichelleNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-AriaNeural",
       "rate": "-3%",
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-AriaNeural",
+      "voice": "en-AU-WilliamNeural",
       "rate": "+5%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-AU-WilliamNeural",
+      "voice": "en-US-DavisNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-EricNeural",
       "rate": "-3%",
       "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-ChristopherNeural",
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
       "rate": "+5%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
     },
     {
-      "voice": "en-US-JennyNeural",
+      "voice": "en-US-AriaNeural",
       "rate": "-3%",
-      "music_mood": "inspirational"
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-GuyNeural",
-      "rate": "+0%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
       "rate": "+8%",
-      "music_mood": "intense"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-EricNeural",
       "rate": "+0%",
-      "music_mood": "upbeat"
+      "music_mood": "chill"
     }
   ],
   "concepts_used": 0,
