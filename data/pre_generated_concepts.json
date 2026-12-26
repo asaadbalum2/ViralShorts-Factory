@@ -1,195 +1,220 @@
 {
-  "generated_at": "2026-12-25T12:31:58.726454",
-  "valid_until": "2026-12-25T23:59:58.726464",
+  "generated_at": "2026-12-26T11:52:08.274024",
+  "valid_until": "2026-12-26T23:59:08.274035",
   "categories": [
-    "Holiday Lifestyle Vlogs",
-    "Real-Time Travel & Flight Updates",
-    "Daily Word Game Challenges",
-    "Political Commentary & Breaking News",
-    "Holiday Utility & Retail Guides",
-    "Coffee Culture & Cafe Finds",
-    "Law Enforcement & Local News",
-    "Global News Summaries",
-    "Grocery & Holiday Shopping Hacks",
-    "Travel Chaos & Airport Life",
-    "Festive Morning Routines",
-    "Interactive Brain Teasers",
-    "Last-Minute Holiday Errands",
-    "Holiday Survival Tips",
-    "Seasonal Aesthetic & ASMR"
+    "west virginia state police controversy",
+    "major lawsuit deep dives",
+    "rob manfred mlb updates",
+    "marilee burt true crime",
+    "illinois football highlights",
+    "pointclickcare outage tech talk",
+    "philadelphia phillies off-season",
+    "milwaukee brewers roster moves",
+    "post Christmas shopping hauls",
+    "new year fitness prep",
+    "end of year review trends",
+    "winter aesthetic vlogs",
+    "holiday return hacks",
+    "viral recipe makeovers",
+    "budgeting for the new year"
   ],
   "concepts": [
     {
-      "category": "Holiday Lifestyle Vlogs",
-      "topic": "Zero-Waste Holiday Dinner Prep",
-      "hook": "Stop throwing away your holiday money\u2014and your food\u2014with these three zero-waste hacks.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Real-Time Travel & Flight Updates",
-      "topic": "Massive Delay at JFK Terminal 4",
-      "hook": "If you are flying out of JFK Terminal 4 right now, do not head to your gate just yet.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 40
-    },
-    {
-      "category": "Daily Word Game Challenges",
-      "topic": "The Ultimate Wordle Strategy",
-      "hook": "I found the secret starting word pattern that solves today's Wordle in just three tries.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Political Commentary & Breaking News",
-      "topic": "New Tax Legislation Breakdown",
-      "hook": "The law that just passed in the Senate is about to change your tax return forever.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Holiday Utility & Retail Guides",
-      "topic": "Black Friday Tech Steals",
-      "hook": "Do not buy a new laptop this week until you see this specific deal unfolding.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Coffee Culture & Cafe Finds",
-      "topic": "Hidden Speakeasy Cafe in Tokyo",
-      "hook": "I found a coffee shop in Tokyo that is hidden behind a literal vending machine.",
+      "category": "west virginia state police controversy",
+      "topic": "The hidden evidence vault scandal that shook Charleston",
+      "hook": "What are the West Virginia State Police hiding inside the Charleston headquarters right now?",
       "voice_style": "mysterious",
-      "music_mood": "chill",
+      "music_mood": "suspenseful",
       "target_duration": 45
     },
     {
-      "category": "Law Enforcement & Local News",
-      "topic": "New City Traffic Fine Implementation",
-      "hook": "If you drive on Main Street, this new automated fine is going to catch you off guard.",
+      "category": "west virginia state police controversy",
+      "topic": "Whistleblower trooper speaks out on internal corruption",
+      "hook": "He wore the badge for 15 years, until he discovered what his commanding officers were really doing.",
+      "voice_style": "dramatic",
+      "music_mood": "dark",
+      "target_duration": 48
+    },
+    {
+      "category": "major lawsuit deep dives",
+      "topic": "The bizarre patent lawsuit that almost destroyed the internet",
+      "hook": "One tiny company tried to patent the 'hyperlink' and sued every major tech giant for billions.",
       "voice_style": "authoritative",
       "music_mood": "intense",
+      "target_duration": 42
+    },
+    {
+      "category": "major lawsuit deep dives",
+      "topic": "Inside the massive fast-food franchise class action you missed",
+      "hook": "If you bought a specific late-night value meal last year, you might be owed a massive payout.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "Global News Summaries",
-      "topic": "The Shift in Global Gold Prices",
-      "hook": "Why the price of gold just spiked globally and what it actually means for your savings.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Grocery & Holiday Shopping Hacks",
-      "topic": "The Perfect Turkey Selection Hack",
-      "hook": "Most people pick the wrong turkey every single year\u2014here is how to tell which one is perfect.",
-      "voice_style": "friendly",
+      "category": "rob manfred mlb updates",
+      "topic": "Rob Manfred's shocking new pitch clock penalties for next season",
+      "hook": "Rob Manfred just changed baseball forever with a rule change nobody saw coming.",
+      "voice_style": "energetic",
       "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "Travel Chaos & Airport Life",
-      "topic": "The Airport Charging Scam",
-      "hook": "Watch out for this common airport scam that targets travelers looking for a quick charge.",
-      "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 40
-    },
-    {
-      "category": "Holiday Lifestyle Vlogs",
-      "topic": "Small Apartment Holiday Decorating",
-      "hook": "Can you actually make a tiny studio apartment look festive without losing all your floor space?",
+      "category": "rob manfred mlb updates",
+      "topic": "Expansion teams in salt lake city and nashville under Manfred",
+      "hook": "MLB is finally expanding to these two cities, and Manfred just dropped the timeline.",
       "voice_style": "friendly",
       "music_mood": "inspirational",
-      "target_duration": 45
+      "target_duration": 50
     },
     {
-      "category": "Real-Time Travel & Flight Updates",
-      "topic": "Airline Baggage System Failure",
-      "hook": "This is what is actually happening to the luggage at Heathrow right now.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Daily Word Game Challenges",
-      "topic": "Difficult Spelling Bee Challenge",
-      "hook": "90% of people fail this spelling challenge\u2014can you beat it before the timer ends?",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Political Commentary & Breaking News",
-      "topic": "Analyzing a Diplomatic Handshake",
-      "hook": "The one thing nobody noticed in the handshake between these two world leaders today.",
+      "category": "marilee burt true crime",
+      "topic": "The unsolved 1980 disappearance of Marilee Burt",
+      "hook": "She walked out to mail a letter in 1980 and vanished off the face of the earth without a trace.",
       "voice_style": "mysterious",
       "music_mood": "dramatic",
-      "target_duration": 45
+      "target_duration": 47
     },
     {
-      "category": "Holiday Utility & Retail Guides",
-      "topic": "Gamer Gift Guide Under $50",
-      "hook": "Stop buying gift cards\u2014these five specific items are what actual gamers want this year.",
+      "category": "marilee burt true crime",
+      "topic": "New forensic clues emerge in the Marilee Burt cold case",
+      "hook": "Decades later, a box of forgotten evidence just cracked the Marilee Burt mystery wide open.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "illinois football highlights",
+      "topic": "The trick play that stunned the Big Ten",
+      "hook": "Watch the exact moment Illinois ran a trick play so illegal-looking it left the refs completely stunned.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
-      "target_duration": 45
+      "target_duration": 43
     },
     {
-      "category": "Coffee Culture & Cafe Finds",
-      "topic": "The Science of the Perfect Latte",
-      "hook": "There is a scientific reason why your home latte never tastes like a professional cafe's.",
+      "category": "illinois football highlights",
+      "topic": "Defensive MVP breaks the program record for single-season sacks",
+      "hook": "He was unranked out of high school, and now he just shattered a 30-year Illinois football record.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
+      "target_duration": 46
+    },
+    {
+      "category": "pointclickcare outage tech talk",
+      "topic": "How the PointClickCare cloud crash paralyzed nursing homes nationwide",
+      "hook": "When this single healthcare cloud went down, thousands of hospitals were suddenly forced back to pen and paper.",
       "voice_style": "calm",
       "music_mood": "chill",
-      "target_duration": 50
-    },
-    {
-      "category": "Law Enforcement & Local News",
-      "topic": "Breakdown of a Local Investigation",
-      "hook": "The police just released new footage, and it changes everything about this local case.",
-      "voice_style": "dramatic",
-      "music_mood": "mysterious",
-      "target_duration": 50
-    },
-    {
-      "category": "Global News Summaries",
-      "topic": "Climate Summit Key Takeaways",
-      "hook": "Three things you absolutely need to know about the climate summit that happened today.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
       "target_duration": 45
     },
     {
-      "category": "Grocery & Holiday Shopping Hacks",
-      "topic": "Bulk Buying Holiday Feast Savings",
-      "hook": "I saved $200 on my entire holiday feast using only this one grocery store trick.",
+      "category": "pointclickcare outage tech talk",
+      "topic": "Cybersecurity post-mortem of the PointClickCare system failure",
+      "hook": "Was it a ransomware attack or a catastrophic code update? Let's break down the PointClickCare outage.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 49
+    },
+    {
+      "category": "philadelphia phillies off-season",
+      "topic": "The blockbuster trade rumor sending shockwaves through Philly",
+      "hook": "Dave Dombrowski is cooking up a trade that will make the Philadelphia Phillies instant World Series favorites.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "philadelphia phillies off-season",
+      "topic": "Extending the superstar core: Who gets paid next?",
+      "hook": "The Phillies front office just cleared $40 million in cap space, and fans are guessing who is getting the bag.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
       "target_duration": 40
     },
     {
-      "category": "Travel Chaos & Airport Life",
-      "topic": "Surviving a 12-Hour Layover",
-      "hook": "This is the ultimate survival kit you absolutely need for a massive airport layover.",
+      "category": "milwaukee brewers roster moves",
+      "topic": "Milwaukee's bold strategy to rebuild the bullpen from scratch",
+      "hook": "The Brewers just let their veteran closer walk, and their replacement plan is straight-up genius.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 46
+    },
+    {
+      "category": "milwaukee brewers roster moves",
+      "topic": "Top prospect call-up ready to take over American Family Field",
+      "hook": "Milwaukee's #1 overall prospect was just spotted packing his bags for the big leagues.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 41
+    },
+    {
+      "category": "post Christmas shopping hauls",
+      "topic": "Scoring 90% off luxury items on Boxing Day",
+      "hook": "I spent $50 at the after-Christmas sales and walked away with $500 worth of designer goods.",
       "voice_style": "friendly",
-      "music_mood": "chill",
+      "music_mood": "upbeat",
       "target_duration": 45
+    },
+    {
+      "category": "post Christmas shopping hauls",
+      "topic": "Why post-holiday clearance is actually better than Black Friday",
+      "hook": "Stop shopping on Black Friday forever after you see what stores mark down on December 26th.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 43
+    },
+    {
+      "category": "new year fitness prep",
+      "topic": "The 15-minute morning routine to prep your body for January",
+      "hook": "Don't wait until January 1st to change your habits; do these three micro-workouts starting today.",
+      "voice_style": "energetic",
+      "music_mood": "inspirational",
+      "target_duration": 48
+    },
+    {
+      "category": "new year fitness prep",
+      "topic": "Debunking toxic fitness myths before your New Year's resolution",
+      "hook": "Everything you've been told about getting shredded in the new year is a total lie.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 50
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-EricNeural",
+      "voice": "en-US-GuyNeural",
+      "rate": "-3%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
       "rate": "+8%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-JennyNeural",
-      "rate": "+8%",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+0%",
       "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-US-MichelleNeural",
@@ -197,64 +222,39 @@
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+5%",
+      "voice": "en-US-DavisNeural",
+      "rate": "+0%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
     },
     {
       "voice": "en-US-EricNeural",
-      "rate": "-3%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-JennyNeural",
       "rate": "+8%",
-      "music_mood": "upbeat"
+      "music_mood": "chill"
     },
     {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
-      "music_mood": "upbeat"
+      "voice": "en-US-AriaNeural",
+      "rate": "-3%",
+      "music_mood": "chill"
     },
     {
       "voice": "en-US-ChristopherNeural",
       "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-AU-WilliamNeural",
       "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
+      "music_mood": "inspirational"
     }
   ],
   "concepts_used": 0,
