@@ -1,190 +1,190 @@
 {
-  "generated_at": "2026-12-26T11:52:08.274024",
-  "valid_until": "2026-12-26T23:59:08.274035",
+  "generated_at": "2026-12-27T11:58:30.944254",
+  "valid_until": "2026-12-27T23:59:30.944263",
   "categories": [
-    "west virginia state police controversy",
-    "major lawsuit deep dives",
-    "rob manfred mlb updates",
-    "marilee burt true crime",
-    "illinois football highlights",
-    "pointclickcare outage tech talk",
-    "philadelphia phillies off-season",
-    "milwaukee brewers roster moves",
-    "post Christmas shopping hauls",
-    "new year fitness prep",
-    "end of year review trends",
-    "winter aesthetic vlogs",
-    "holiday return hacks",
-    "viral recipe makeovers",
-    "budgeting for the new year"
+    "elizabeth hurley christmas photo",
+    "kylie jenner",
+    "marco rubio",
+    "detroit tigers",
+    "las vegas weather",
+    "sam elliott",
+    "truck",
+    "nate frazier",
+    "holiday recovery vlogs",
+    "end of year wrap-ups",
+    "new year fashion preview",
+    "winter aesthetic",
+    "last minute deals",
+    "cozy home recipes",
+    "viral dance challenges"
   ],
   "concepts": [
     {
-      "category": "west virginia state police controversy",
-      "topic": "The hidden evidence vault scandal that shook Charleston",
-      "hook": "What are the West Virginia State Police hiding inside the Charleston headquarters right now?",
-      "voice_style": "mysterious",
-      "music_mood": "suspenseful",
+      "category": "elizabeth hurley christmas photo",
+      "topic": "Analyzing the internet-breaking red dress holiday post and why she defies aging physics.",
+      "hook": "Can someone please explain to me how Elizabeth Hurley just aged backward in broad daylight?",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "west virginia state police controversy",
-      "topic": "Whistleblower trooper speaks out on internal corruption",
-      "hook": "He wore the badge for 15 years, until he discovered what his commanding officers were really doing.",
-      "voice_style": "dramatic",
-      "music_mood": "dark",
-      "target_duration": 48
-    },
-    {
-      "category": "major lawsuit deep dives",
-      "topic": "The bizarre patent lawsuit that almost destroyed the internet",
-      "hook": "One tiny company tried to patent the 'hyperlink' and sued every major tech giant for billions.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
+      "category": "elizabeth hurley christmas photo",
+      "topic": "Recreating Elizabeth Hurley's iconic winter wonderland aesthetic on a strict budget.",
+      "hook": "I tried to look like Elizabeth Hurley in the snow and I almost hypothermicly regretted it.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
       "target_duration": 42
     },
     {
-      "category": "major lawsuit deep dives",
-      "topic": "Inside the massive fast-food franchise class action you missed",
-      "hook": "If you bought a specific late-night value meal last year, you might be owed a massive payout.",
+      "category": "kylie jenner",
+      "topic": "Breaking down Kylie Jenner's ultra-minimalist holiday decor and private jet flight logs.",
+      "hook": "Kylie Jenner's Christmas tree costs more than my entire family tree's net worth.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 48
+    },
+    {
+      "category": "kylie jenner",
+      "topic": "Testing a viral Kylie Cosmetics holiday makeup routine to see if it actually lasts 12 hours.",
+      "hook": "I wore Kylie's new holiday glam for a full shift at a diner to see if it survives grease and tears.",
       "voice_style": "energetic",
       "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "rob manfred mlb updates",
-      "topic": "Rob Manfred's shocking new pitch clock penalties for next season",
-      "hook": "Rob Manfred just changed baseball forever with a rule change nobody saw coming.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "category": "marco rubio",
+      "topic": "Analyzing Marco Rubio's late-night viral senate committee TikTok scrolling habits.",
+      "hook": "Did Marco Rubio really just get caught liking fan edits on TikTok during a briefing?",
+      "voice_style": "mysterious",
+      "music_mood": "intense",
       "target_duration": 45
     },
     {
-      "category": "rob manfred mlb updates",
-      "topic": "Expansion teams in salt lake city and nashville under Manfred",
-      "hook": "MLB is finally expanding to these two cities, and Manfred just dropped the timeline.",
+      "category": "marco rubio",
+      "topic": "A humorous look back at Marco Rubio's most memorable 2024 interview blunders.",
+      "hook": "Marco Rubio had a glitch in the matrix this year and nobody is talking about it.",
       "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 44
+    },
+    {
+      "category": "detroit tigers",
+      "topic": "Why the Detroit Tigers' off-season trade strategy is about to shock the entire AL Central.",
+      "hook": "The Detroit Tigers are quietly building a superteam and the rest of the league is asleep.",
+      "voice_style": "authoritative",
       "music_mood": "inspirational",
       "target_duration": 50
     },
     {
-      "category": "marilee burt true crime",
-      "topic": "The unsolved 1980 disappearance of Marilee Burt",
-      "hook": "She walked out to mail a letter in 1980 and vanished off the face of the earth without a trace.",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 47
-    },
-    {
-      "category": "marilee burt true crime",
-      "topic": "New forensic clues emerge in the Marilee Burt cold case",
-      "hook": "Decades later, a box of forgotten evidence just cracked the Marilee Burt mystery wide open.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 44
-    },
-    {
-      "category": "illinois football highlights",
-      "topic": "The trick play that stunned the Big Ten",
-      "hook": "Watch the exact moment Illinois ran a trick play so illegal-looking it left the refs completely stunned.",
-      "voice_style": "energetic",
+      "category": "detroit tigers",
+      "topic": "Reliving the most unexpected Detroit Tigers walk-off home run of the past season.",
+      "hook": "This single Detroit Tigers swing made 40,000 fans lose their minds in unison.",
+      "voice_style": "dramatic",
       "music_mood": "upbeat",
-      "target_duration": 43
-    },
-    {
-      "category": "illinois football highlights",
-      "topic": "Defensive MVP breaks the program record for single-season sacks",
-      "hook": "He was unranked out of high school, and now he just shattered a 30-year Illinois football record.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
       "target_duration": 46
     },
     {
-      "category": "pointclickcare outage tech talk",
-      "topic": "How the PointClickCare cloud crash paralyzed nursing homes nationwide",
-      "hook": "When this single healthcare cloud went down, thousands of hospitals were suddenly forced back to pen and paper.",
-      "voice_style": "calm",
+      "category": "las vegas weather",
+      "topic": "Why Las Vegas locals are bundling up in heavy parkas during an unprecedented desert freeze.",
+      "hook": "It is snowing in Las Vegas and the locals are officially having an existential crisis.",
+      "voice_style": "energetic",
+      "music_mood": "dramatic",
+      "target_duration": 43
+    },
+    {
+      "category": "las vegas weather",
+      "topic": "Comparing luxury Las Vegas hotel indoor climate control versus the wild winter desert wind.",
+      "hook": "I survived a walk down the Vegas Strip in a polar vortex and my soul left my body.",
+      "voice_style": "friendly",
       "music_mood": "chill",
+      "target_duration": 41
+    },
+    {
+      "category": "sam elliott",
+      "topic": "AI voice cloning vs Sam Elliott's legendary gravelly commercial voiceovers.",
+      "hook": "Even artificial intelligence is too scared to try and replicate Sam Elliott's vocal cords.",
+      "voice_style": "mysterious",
+      "music_mood": "intense",
+      "target_duration": 47
+    },
+    {
+      "category": "sam elliott",
+      "topic": "Ranking Sam Elliott's top 5 cinematic mustache moments of all time.",
+      "hook": "We need to talk about the exact facial hair pedigree of Sam Elliott in 1993.",
+      "voice_style": "authoritative",
+      "music_mood": "upbeat",
       "target_duration": 45
     },
     {
-      "category": "pointclickcare outage tech talk",
-      "topic": "Cybersecurity post-mortem of the PointClickCare system failure",
-      "hook": "Was it a ransomware attack or a catastrophic code update? Let's break down the PointClickCare outage.",
-      "voice_style": "authoritative",
+      "category": "truck",
+      "topic": "Reviewing the most absurd, custom-lifted 6x6 monster truck currently rotting in a suburban driveway.",
+      "hook": "This guy spent $200,000 on a truck that literally cannot fit through a standard drive-thru.",
+      "voice_style": "dramatic",
       "music_mood": "intense",
       "target_duration": 49
     },
     {
-      "category": "philadelphia phillies off-season",
-      "topic": "The blockbuster trade rumor sending shockwaves through Philly",
-      "hook": "Dave Dombrowski is cooking up a trade that will make the Philadelphia Phillies instant World Series favorites.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
+      "category": "truck",
+      "topic": "Testing fuel efficiency hacks on an aging 1998 Ford Ranger driving cross-country.",
+      "hook": "Can a 25-year-old pickup truck survive a 500-mile road trip without exploding?",
+      "voice_style": "friendly",
+      "music_mood": "chill",
       "target_duration": 42
     },
     {
-      "category": "philadelphia phillies off-season",
-      "topic": "Extending the superstar core: Who gets paid next?",
-      "hook": "The Phillies front office just cleared $40 million in cap space, and fans are guessing who is getting the bag.",
+      "category": "nate frazier",
+      "topic": "Breaking down Nate Frazier's unbelievable game-winning athletic highlights and recruiting hype.",
+      "hook": "Stop scrolling because Nate Frazier just did something illegal on the football field.",
+      "voice_style": "energetic",
+      "music_mood": "inspirational",
+      "target_duration": 46
+    },
+    {
+      "category": "nate frazier",
+      "topic": "Analyzing the rigorous training regimen behind Nate Frazier's explosive speed.",
+      "hook": "This is the exact leg workout that makes Nate Frazier completely impossible to tackle.",
+      "voice_style": "authoritative",
+      "music_mood": "upbeat",
+      "target_duration": 44
+    },
+    {
+      "category": "holiday recovery vlogs",
+      "topic": "The physiological crash of eating your body weight in leftover Christmas ham for five days straight.",
+      "hook": "My body is 90% gravy and sugar cookies right now and I need immediate medical intervention.",
       "voice_style": "friendly",
       "music_mood": "chill",
       "target_duration": 40
     },
     {
-      "category": "milwaukee brewers roster moves",
-      "topic": "Milwaukee's bold strategy to rebuild the bullpen from scratch",
-      "hook": "The Brewers just let their veteran closer walk, and their replacement plan is straight-up genius.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 46
-    },
-    {
-      "category": "milwaukee brewers roster moves",
-      "topic": "Top prospect call-up ready to take over American Family Field",
-      "hook": "Milwaukee's #1 overall prospect was just spotted packing his bags for the big leagues.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 41
-    },
-    {
-      "category": "post Christmas shopping hauls",
-      "topic": "Scoring 90% off luxury items on Boxing Day",
-      "hook": "I spent $50 at the after-Christmas sales and walked away with $500 worth of designer goods.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "post Christmas shopping hauls",
-      "topic": "Why post-holiday clearance is actually better than Black Friday",
-      "hook": "Stop shopping on Black Friday forever after you see what stores mark down on December 26th.",
+      "category": "holiday recovery vlogs",
+      "topic": "Detoxifying from family drama and holiday burnout with a 48-hour digital detox challenge.",
+      "hook": "I threw my phone in a drawer for two days after Christmas and my brain finally rebooted.",
       "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 43
-    },
-    {
-      "category": "new year fitness prep",
-      "topic": "The 15-minute morning routine to prep your body for January",
-      "hook": "Don't wait until January 1st to change your habits; do these three micro-workouts starting today.",
-      "voice_style": "energetic",
       "music_mood": "inspirational",
       "target_duration": 48
     },
     {
-      "category": "new year fitness prep",
-      "topic": "Debunking toxic fitness myths before your New Year's resolution",
-      "hook": "Everything you've been told about getting shredded in the new year is a total lie.",
-      "voice_style": "authoritative",
+      "category": "end of year wrap-ups",
+      "topic": "Uncovering the bizarre algorithm trends that defined our collective internet history this year.",
+      "hook": "Looking back at our 2024 search history proves humanity has completely lost its collective mind.",
+      "voice_style": "mysterious",
       "music_mood": "dramatic",
       "target_duration": 50
+    },
+    {
+      "category": "end of year wrap-ups",
+      "topic": "Compiling the ultimate cinematic montage of the best pop culture moments of the past 12 months.",
+      "hook": "Before we say goodbye to this year, let's relive the 5 moments that actually broke the internet.",
+      "voice_style": "energetic",
+      "music_mood": "inspirational",
+      "target_duration": 47
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-GuyNeural",
-      "rate": "-3%",
-      "music_mood": "intense"
+      "voice": "en-US-MichelleNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
     },
     {
       "voice": "en-GB-RyanNeural",
@@ -193,66 +193,66 @@
     },
     {
       "voice": "en-US-AriaNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
       "rate": "+8%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "-3%",
       "music_mood": "chill"
     },
     {
       "voice": "en-AU-WilliamNeural",
+      "rate": "+0%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+5%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
       "rate": "+0%",
       "music_mood": "dramatic"
     },
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+0%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
+      "voice": "en-US-JennyNeural",
       "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+0%",
       "music_mood": "intense"
     },
     {
-      "voice": "en-US-EricNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
+      "voice": "en-US-MichelleNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
     },
     {
-      "voice": "en-US-AriaNeural",
+      "voice": "en-US-EricNeural",
       "rate": "-3%",
       "music_mood": "chill"
     },
     {
-      "voice": "en-US-ChristopherNeural",
+      "voice": "en-US-DavisNeural",
       "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-AU-WilliamNeural",
+      "voice": "en-US-GuyNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+5%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
       "rate": "+0%",
       "music_mood": "inspirational"
     }
