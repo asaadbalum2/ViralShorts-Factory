@@ -1,250 +1,225 @@
 {
-  "generated_at": "2026-12-29T13:52:09.980759",
-  "valid_until": "2026-12-29T23:59:09.980770",
+  "generated_at": "2026-12-30T13:04:35.776180",
+  "valid_until": "2026-12-30T23:59:35.776188",
   "categories": [
-    "Year-End Credit Card Hacks & Points Redemption Guides",
-    "H-1B Visa Policy Shifts & Tech Career Advice",
-    "Winter Storm Emergencies & DIY Flood Restoration Tips",
-    "NFL Playoff Drama & NFC East Locker Room Breakdowns",
-    "PBS Masterpiece Fandom & British Period Drama Previews",
-    "Supreme Court Reform & Constitutional Law Debates",
-    "Silicon Valley Power Moves & AI Ethics Deep Dives",
-    "Extreme Winter Travel & Mongolian Nomadic Culture",
-    "2026 Year-in-Review & Viral Trend Rewinds",
-    "New Year's Eve 2027 Party Prep & Glam Transitions",
-    "2027 Goal Setting & Habit-Reset Blueprints",
-    "Post-Holiday Personal Finance & Wealth Strategies",
-    "Winter Wellness & January Reset Challenges",
-    "Next-Gen Tech Predictions & CES 2027 Leaks",
-    "Cold-Weather Comfort Food & Cozy Living Aesthetics"
+    "Gaming Lore & Secret Endings",
+    "Celebrity News & Pop Culture Deep Dives",
+    "Year-End Tax Prep & Financial Hacks",
+    "Hair Care & Beauty Aesthetics",
+    "Retro Gaming Nostalgia",
+    "2027 Goal Setting & New Year Resolutions",
+    "Breaking News & Media Commentary",
+    "Celebrity Lifestyle Vlogs",
+    "Gaming Walkthroughs & Strategy",
+    "Personal Finance & Tax Break Tips",
+    "Year-in-Review Recaps",
+    "Self-Care & Wellness Routines",
+    "High-Fashion & Celebrity Style Analysis",
+    "Motivational & Mindset Shifts",
+    "Holiday Wrap-up & Lifestyle Transitions"
   ],
   "concepts": [
     {
-      "category": "Year-End Credit Card Hacks & Points Redemption Guides",
-      "topic": "The Amex Platinum December calendar-year double-dip expiration strategy",
-      "hook": "You have less than 72 hours to legally claim $400 from American Express before midnight resets your account.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
+      "category": "Gaming Lore & Secret Endings",
+      "topic": "The tragic hidden lore of Miquella in Elden Ring",
+      "hook": "You completely missed the most heartbreaking detail in Elden Ring's entire story.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
       "target_duration": 45
     },
     {
-      "category": "Year-End Credit Card Hacks & Points Redemption Guides",
-      "topic": "Avoiding the portal cash-out trap using virgin Atlantic transfer sweet spots",
-      "hook": "Do not cash out your Chase points for statement credit\u2014you are literally burning a $4,000 flight to Tokyo.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 42
-    },
-    {
-      "category": "H-1B Visa Policy Shifts & Tech Career Advice",
-      "topic": "The new weighted wage-level lottery and how startup equity filings bypass it",
-      "hook": "Big tech just found a legal workaround to the newest H-1B lottery cap, and your corporate lawyer didn't tell you.",
+      "category": "Celebrity News & Pop Culture Deep Dives",
+      "topic": "The strategic rebranding of Taylor Swift's eras",
+      "hook": "Is it a coincidence, or is this the most calculated rebranding in music history?",
       "voice_style": "authoritative",
-      "music_mood": "mysterious",
-      "target_duration": 48
-    },
-    {
-      "category": "H-1B Visa Policy Shifts & Tech Career Advice",
-      "topic": "Transitioning from H-1B to O-1A 'Genius' status using open-source AI repo metrics",
-      "hook": "If your open-source model has over 50 GitHub stars, stop sweating the H-1B lottery right now.",
-      "voice_style": "friendly",
-      "music_mood": "inspirational",
-      "target_duration": 44
-    },
-    {
-      "category": "Winter Storm Emergencies & DIY Flood Restoration Tips",
-      "topic": "Emergency interior PEX pipe freeze clamp fabrication using radiator hose kits",
-      "hook": "If you hear a hiss behind your drywall during a deep freeze, do this in the next 90 seconds.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 46
-    },
-    {
-      "category": "Winter Storm Emergencies & DIY Flood Restoration Tips",
-      "topic": "DIY negative-pressure subfloor drying tent to stop toxic black mold spread",
-      "hook": "The single biggest mistake homeowners make after a pipe burst isn't the water\u2014it's how they dry their trim.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 43
-    },
-    {
-      "category": "NFL Playoff Drama & NFC East Locker Room Breakdowns",
-      "topic": "Audible breakdown of Dak Prescott's headset malfunction vs. Eagles Cover 0 blitz",
-      "hook": "Watch Dak's visor right here\u2014this 3-second headset blackout cost Dallas the entire division crown.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 47
-    },
-    {
-      "category": "NFL Playoff Drama & NFC East Locker Room Breakdowns",
-      "topic": "Leaked halftime tunnel confrontation between Eagles coordinators during wildcard race",
-      "hook": "The television cameras cut away, but sideline hot mics picked up the exact moment Philly's staff fractured.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "PBS Masterpiece Fandom & British Period Drama Previews",
-      "topic": "Historical Easter eggs and hidden treason ciphers in Wolf Hall's textile designs",
-      "hook": "Look closely at Thomas Cromwell's velvet doublet in scene two\u2014the costume department just spoiled the ending.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 49
-    },
-    {
-      "category": "PBS Masterpiece Fandom & British Period Drama Previews",
-      "topic": "The real regency inheritance fraud scandal inspiring the new Miss Austen adaptation",
-      "hook": "PBS Masterpiece is adapting Jane Austen's family letters, but they hid an actual 18th-century murder plot inside.",
-      "voice_style": "calm",
-      "music_mood": "chill",
-      "target_duration": 41
-    },
-    {
-      "category": "Supreme Court Reform & Constitutional Law Debates",
-      "topic": "The 'Senior Status' loophole to enforce 18-year term limits without constitutional amendment",
-      "hook": "Can Congress quietly remove a Supreme Court justice from active cases without impeachment? Yes, and it's already coded into law.",
-      "voice_style": "authoritative",
-      "music_mood": "dramatic",
-      "target_duration": 50
-    },
-    {
-      "category": "Supreme Court Reform & Constitutional Law Debates",
-      "topic": "The Shadow Docket explosion and how midnight injunctions bypass appellate precedent",
-      "hook": "The most consequential federal law in America this year was signed at 11:42 PM on a Friday with zero public hearings.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 46
-    },
-    {
-      "category": "Silicon Valley Power Moves & AI Ethics Deep Dives",
-      "topic": "Big Tech buying decommissioned nuclear plants to fuel unmonitored compute clusters",
-      "hook": "Silicon Valley isn't fighting over GPU chips anymore\u2014they're secretly purchasing private nuclear reactors.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 48
-    },
-    {
-      "category": "Silicon Valley Power Moves & AI Ethics Deep Dives",
-      "topic": "Model autophagous disorder and synthetic data collapse in frontier LLMs",
-      "hook": "AI labs just discovered a digital prion disease that makes supercomputers lose their minds within five generations.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 47
-    },
-    {
-      "category": "Extreme Winter Travel & Mongolian Nomadic Culture",
-      "topic": "Thermal survival engineering of a Mongolian ger at minus 45 degrees Celsius",
-      "hook": "I slept at minus 45 in the Altai Mountains, and the only barrier keeping my lungs from freezing was sheep wool.",
-      "voice_style": "calm",
       "music_mood": "chill",
       "target_duration": 45
     },
     {
-      "category": "Extreme Winter Travel & Mongolian Nomadic Culture",
-      "topic": "Training wild golden eagles for horseback ridge hunting in zero-visibility blizzards",
-      "hook": "How do you convince an eagle with a seven-foot wingspan not to blind you while galloping on ice?",
-      "voice_style": "dramatic",
-      "music_mood": "inspirational",
-      "target_duration": 44
-    },
-    {
-      "category": "2026 Year-in-Review & Viral Trend Rewinds",
-      "topic": "The 2026 'Silent Subway Flashmob' phenomenon that halted transit across five continents",
-      "hook": "Can we finally talk about the week in 2026 when three million people froze the world's subways with wireless earbuds?",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 42
-    },
-    {
-      "category": "2026 Year-in-Review & Viral Trend Rewinds",
-      "topic": "The sudden collapse and digital foreclosure of the viral 2026 AI holographic pet craze",
-      "hook": "Remember when people paid $2,000 for digital projection puppies that completely evaporated when one server went down?",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 43
-    },
-    {
-      "category": "New Year's Eve 2027 Party Prep & Glam Transitions",
-      "topic": "Liquid chrome kinetic eyeliner beat-drop transition for 2027 countdown parties",
-      "hook": "If your 2027 midnight makeup look doesn't refract ultraviolet light, wash it off and try this transition.",
-      "voice_style": "energetic",
+      "category": "Year-End Tax Prep & Financial Hacks",
+      "topic": "The home office deduction for remote workers",
+      "hook": "Stop leaving thousands of dollars on the table just because you work from home.",
+      "voice_style": "authoritative",
       "music_mood": "upbeat",
       "target_duration": 40
     },
     {
-      "category": "New Year's Eve 2027 Party Prep & Glam Transitions",
-      "topic": "Levitating magnetic cocktail spheres and edible dry-ice mist decor for NYE 2027",
-      "hook": "Stop serving flat prosecco in plastic cups\u2014here is how to make your 2027 midnight toast float in mid-air.",
+      "category": "Hair Care & Beauty Aesthetics",
+      "topic": "Scalp detoxing for maximum hair growth",
+      "hook": "If your hair isn't growing, the problem isn't your ends\u2014it's your scalp.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Retro Gaming Nostalgia",
+      "topic": "The psychological effect of the PS1 startup sound",
+      "hook": "Why does this one sound trigger a core memory for an entire generation?",
+      "voice_style": "mysterious",
+      "music_mood": "dramatic",
+      "target_duration": 40
+    },
+    {
+      "category": "2027 Goal Setting & New Year Resolutions",
+      "topic": "Skill acquisition for the 2027 AI economy",
+      "hook": "If you don't master these three specific skills by 2027, you're going to be left behind.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 50
+    },
+    {
+      "category": "Breaking News & Media Commentary",
+      "topic": "The rise of AI-generated celebrity deepfakes",
+      "hook": "The person you just saw on your feed might not even actually exist.",
+      "voice_style": "dramatic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Celebrity Lifestyle Vlogs",
+      "topic": "The insane cost of celebrity private jet security",
+      "hook": "You think the jet is expensive? Wait until you see what they spend on security.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Gaming Walkthroughs & Strategy",
+      "topic": "Mastering the parry mechanic in Sekiro",
+      "hook": "Stop button mashing and start doing this one thing to win every fight.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 40
+    },
+    {
+      "category": "Personal Finance & Tax Break Tips",
+      "topic": "Using an HSA as a secret retirement account",
+      "hook": "This is the ultimate legal loophole for building massive wealth in your 50s.",
+      "voice_style": "authoritative",
+      "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "Gaming Lore & Secret Endings",
+      "topic": "The true identity of the Silent Hill protagonist",
+      "hook": "Everything you thought you knew about Silent Hill is a lie.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 45
+    },
+    {
+      "category": "Celebrity News & Pop Culture Deep Dives",
+      "topic": "The 'Quiet Luxury' trend analysis",
+      "hook": "Why is every billionaire suddenly dressing like they have nothing to show?",
+      "voice_style": "authoritative",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Year-End Tax Prep & Financial Hacks",
+      "topic": "Charitable donation tax hacks",
+      "hook": "How to turn your holiday shopping into a massive tax write-off.",
       "voice_style": "friendly",
       "music_mood": "upbeat",
-      "target_duration": 41
+      "target_duration": 40
+    },
+    {
+      "category": "Hair Care & Beauty Aesthetics",
+      "topic": "The 'Glass Hair' tutorial using specific oils",
+      "hook": "Stop using heavy silicones if you want that perfect glass hair look.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Retro Gaming Nostalgia",
+      "topic": "The era of the Sega Genesis vs SNES wars",
+      "hook": "Remember when a console war actually felt like a matter of life and death?",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "2027 Goal Setting & New Year Resolutions",
+      "topic": "The 3-year financial independence roadmap",
+      "hook": "Your 2027 self will either thank you or regret you for not starting this today.",
+      "voice_style": "inspirational",
+      "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "Breaking News & Media Commentary",
+      "topic": "The death of the 'Binge-Watching' model",
+      "hook": "Streaming services are killing the very thing that made them popular.",
+      "voice_style": "dramatic",
+      "music_mood": "dramatic",
+      "target_duration": 45
+    },
+    {
+      "category": "Celebrity Lifestyle Vlogs",
+      "topic": "A day in the life of a Hollywood celebrity stylist",
+      "hook": "I spend five thousand dollars on a single outfit just to keep a celebrity 'on brand'.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 45
+    },
+    {
+      "category": "Gaming Walkthroughs & Strategy",
+      "topic": "Finding the secret 'Master Sword' location in Zelda",
+      "hook": "Most players walk right past this secret, but here is how you find it.",
+      "voice_style": "friendly",
+      "music_mood": "mysterious",
+      "target_duration": 40
+    },
+    {
+      "category": "Personal Finance & Tax Break Tips",
+      "topic": "The danger of high-interest credit card debt",
+      "hook": "This math mistake is keeping you broke, and the banks are counting on it.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 45
     }
   ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-EricNeural",
+      "voice": "en-CA-LiamNeural",
       "rate": "-3%",
-      "music_mood": "intense"
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+0%",
+      "music_mood": "upbeat"
     },
     {
       "voice": "en-US-MichelleNeural",
       "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "-3%",
       "music_mood": "intense"
     },
     {
-      "voice": "en-US-AriaNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-JennyNeural",
-      "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
       "voice": "en-US-GuyNeural",
       "rate": "+8%",
-      "music_mood": "inspirational"
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-US-DavisNeural",
       "rate": "+0%",
-      "music_mood": "mysterious"
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "music_mood": "inspirational"
     },
     {
       "voice": "en-AU-WilliamNeural",
-      "rate": "+8%",
+      "rate": "+5%",
       "music_mood": "chill"
     },
     {
       "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "upbeat"
+      "rate": "+5%",
+      "music_mood": "mysterious"
     },
     {
       "voice": "en-GB-RyanNeural",
@@ -255,6 +230,31 @@
       "voice": "en-US-EricNeural",
       "rate": "-3%",
       "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+8%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
     }
   ],
   "concepts_used": 0,
