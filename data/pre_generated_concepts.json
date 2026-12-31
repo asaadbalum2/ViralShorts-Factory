@@ -1,260 +1,99 @@
 {
-  "generated_at": "2026-12-30T13:04:35.776180",
-  "valid_until": "2026-12-30T23:59:35.776188",
+  "generated_at": "2026-12-31T13:23:33.084034",
+  "valid_until": "2026-12-31T23:59:33.084045",
   "categories": [
-    "Gaming Lore & Secret Endings",
-    "Celebrity News & Pop Culture Deep Dives",
-    "Year-End Tax Prep & Financial Hacks",
-    "Hair Care & Beauty Aesthetics",
-    "Retro Gaming Nostalgia",
-    "2027 Goal Setting & New Year Resolutions",
-    "Breaking News & Media Commentary",
-    "Celebrity Lifestyle Vlogs",
-    "Gaming Walkthroughs & Strategy",
-    "Personal Finance & Tax Break Tips",
-    "Year-in-Review Recaps",
-    "Self-Care & Wellness Routines",
-    "High-Fashion & Celebrity Style Analysis",
-    "Motivational & Mindset Shifts",
-    "Holiday Wrap-up & Lifestyle Transitions"
+    "new years eve images",
+    "1980s shopping mall closing january",
+    "marvel tribute to scarlett johansson",
+    "jeremy pruitt",
+    "bono",
+    "wnba",
+    "television show",
+    "law",
+    "new year resolutions",
+    "winter fashion",
+    "nostalgia and retro trends",
+    "celebrity gossip",
+    "sports highlights",
+    "pop culture recap",
+    "holiday memories"
   ],
-  "concepts": [
-    {
-      "category": "Gaming Lore & Secret Endings",
-      "topic": "The tragic hidden lore of Miquella in Elden Ring",
-      "hook": "You completely missed the most heartbreaking detail in Elden Ring's entire story.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 45
-    },
-    {
-      "category": "Celebrity News & Pop Culture Deep Dives",
-      "topic": "The strategic rebranding of Taylor Swift's eras",
-      "hook": "Is it a coincidence, or is this the most calculated rebranding in music history?",
-      "voice_style": "authoritative",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Year-End Tax Prep & Financial Hacks",
-      "topic": "The home office deduction for remote workers",
-      "hook": "Stop leaving thousands of dollars on the table just because you work from home.",
-      "voice_style": "authoritative",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Hair Care & Beauty Aesthetics",
-      "topic": "Scalp detoxing for maximum hair growth",
-      "hook": "If your hair isn't growing, the problem isn't your ends\u2014it's your scalp.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Retro Gaming Nostalgia",
-      "topic": "The psychological effect of the PS1 startup sound",
-      "hook": "Why does this one sound trigger a core memory for an entire generation?",
-      "voice_style": "mysterious",
-      "music_mood": "dramatic",
-      "target_duration": 40
-    },
-    {
-      "category": "2027 Goal Setting & New Year Resolutions",
-      "topic": "Skill acquisition for the 2027 AI economy",
-      "hook": "If you don't master these three specific skills by 2027, you're going to be left behind.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 50
-    },
-    {
-      "category": "Breaking News & Media Commentary",
-      "topic": "The rise of AI-generated celebrity deepfakes",
-      "hook": "The person you just saw on your feed might not even actually exist.",
-      "voice_style": "dramatic",
-      "music_mood": "intense",
-      "target_duration": 45
-    },
-    {
-      "category": "Celebrity Lifestyle Vlogs",
-      "topic": "The insane cost of celebrity private jet security",
-      "hook": "You think the jet is expensive? Wait until you see what they spend on security.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Gaming Walkthroughs & Strategy",
-      "topic": "Mastering the parry mechanic in Sekiro",
-      "hook": "Stop button mashing and start doing this one thing to win every fight.",
-      "voice_style": "energetic",
-      "music_mood": "intense",
-      "target_duration": 40
-    },
-    {
-      "category": "Personal Finance & Tax Break Tips",
-      "topic": "Using an HSA as a secret retirement account",
-      "hook": "This is the ultimate legal loophole for building massive wealth in your 50s.",
-      "voice_style": "authoritative",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Gaming Lore & Secret Endings",
-      "topic": "The true identity of the Silent Hill protagonist",
-      "hook": "Everything you thought you knew about Silent Hill is a lie.",
-      "voice_style": "mysterious",
-      "music_mood": "mysterious",
-      "target_duration": 45
-    },
-    {
-      "category": "Celebrity News & Pop Culture Deep Dives",
-      "topic": "The 'Quiet Luxury' trend analysis",
-      "hook": "Why is every billionaire suddenly dressing like they have nothing to show?",
-      "voice_style": "authoritative",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Year-End Tax Prep & Financial Hacks",
-      "topic": "Charitable donation tax hacks",
-      "hook": "How to turn your holiday shopping into a massive tax write-off.",
-      "voice_style": "friendly",
-      "music_mood": "upbeat",
-      "target_duration": 40
-    },
-    {
-      "category": "Hair Care & Beauty Aesthetics",
-      "topic": "The 'Glass Hair' tutorial using specific oils",
-      "hook": "Stop using heavy silicones if you want that perfect glass hair look.",
-      "voice_style": "friendly",
-      "music_mood": "chill",
-      "target_duration": 45
-    },
-    {
-      "category": "Retro Gaming Nostalgia",
-      "topic": "The era of the Sega Genesis vs SNES wars",
-      "hook": "Remember when a console war actually felt like a matter of life and death?",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "2027 Goal Setting & New Year Resolutions",
-      "topic": "The 3-year financial independence roadmap",
-      "hook": "Your 2027 self will either thank you or regret you for not starting this today.",
-      "voice_style": "inspirational",
-      "music_mood": "inspirational",
-      "target_duration": 50
-    },
-    {
-      "category": "Breaking News & Media Commentary",
-      "topic": "The death of the 'Binge-Watching' model",
-      "hook": "Streaming services are killing the very thing that made them popular.",
-      "voice_style": "dramatic",
-      "music_mood": "dramatic",
-      "target_duration": 45
-    },
-    {
-      "category": "Celebrity Lifestyle Vlogs",
-      "topic": "A day in the life of a Hollywood celebrity stylist",
-      "hook": "I spend five thousand dollars on a single outfit just to keep a celebrity 'on brand'.",
-      "voice_style": "energetic",
-      "music_mood": "upbeat",
-      "target_duration": 45
-    },
-    {
-      "category": "Gaming Walkthroughs & Strategy",
-      "topic": "Finding the secret 'Master Sword' location in Zelda",
-      "hook": "Most players walk right past this secret, but here is how you find it.",
-      "voice_style": "friendly",
-      "music_mood": "mysterious",
-      "target_duration": 40
-    },
-    {
-      "category": "Personal Finance & Tax Break Tips",
-      "topic": "The danger of high-interest credit card debt",
-      "hook": "This math mistake is keeping you broke, and the banks are counting on it.",
-      "voice_style": "authoritative",
-      "music_mood": "intense",
-      "target_duration": 45
-    }
-  ],
+  "concepts": [],
   "voice_music_pairs": [
     {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-ChristopherNeural",
       "rate": "-3%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
       "music_mood": "upbeat"
     },
     {
-      "voice": "en-US-MichelleNeural",
-      "rate": "-3%",
+      "voice": "en-AU-WilliamNeural",
+      "rate": "+8%",
       "music_mood": "intense"
     },
     {
-      "voice": "en-US-GuyNeural",
-      "rate": "+8%",
-      "music_mood": "mysterious"
+      "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "music_mood": "dramatic"
     },
     {
       "voice": "en-US-DavisNeural",
-      "rate": "+0%",
+      "rate": "-3%",
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
+      "voice": "en-US-GuyNeural",
       "rate": "+5%",
       "music_mood": "mysterious"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
+      "rate": "-3%",
       "music_mood": "upbeat"
     },
     {
       "voice": "en-US-EricNeural",
       "rate": "-3%",
-      "music_mood": "mysterious"
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "+8%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
     },
     {
       "voice": "en-US-AriaNeural",
+      "rate": "+0%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "+0%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "+8%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
       "rate": "+8%",
       "music_mood": "inspirational"
     },
     {
-      "voice": "en-US-JennyNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-MichelleNeural",
-      "rate": "+8%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "+5%",
-      "music_mood": "chill"
+      "voice": "en-US-GuyNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
     }
   ],
   "concepts_used": 0,
