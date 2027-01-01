@@ -1,63 +1,189 @@
 {
-  "generated_at": "2026-12-31T13:23:33.084034",
-  "valid_until": "2026-12-31T23:59:33.084045",
+  "generated_at": "2027-01-01T13:55:13.727603",
+  "valid_until": "2027-01-01T23:59:13.727614",
   "categories": [
-    "new years eve images",
-    "1980s shopping mall closing january",
-    "marvel tribute to scarlett johansson",
-    "jeremy pruitt",
-    "bono",
-    "wnba",
-    "television show",
-    "law",
-    "new year resolutions",
-    "winter fashion",
-    "nostalgia and retro trends",
-    "celebrity gossip",
-    "sports highlights",
-    "pop culture recap",
-    "holiday memories"
+    "Celebrity & Royal Updates",
+    "Sports Highlights & Game Day",
+    "Morning News Commentary",
+    "Financial & Salary News",
+    "New Year's Wellness & Life Resets",
+    "Pop Culture Reaction & Drama",
+    "Grocery Hacks & Holiday Shopping",
+    "Sports Nostalgia & Athlete Legacies",
+    "Future Tech & Global Mega-Projects",
+    "Personal Finance & Career Updates",
+    "Morning Routine Vlogs",
+    "Fan Culture & Sports Lifestyle",
+    "Retail Logistics & Shopping Guides",
+    "High-Society & Event Debriefs",
+    "Daily News Snippets"
   ],
-  "concepts": [],
+  "concepts": [
+    {
+      "category": "Celebrity & Royal Updates",
+      "topic": "The subtle body language shift in Prince William's recent public appearance",
+      "hook": "Everyone is talking about what Prince William *didn't* say at today's event.",
+      "voice_style": "mysterious",
+      "music_mood": "dramatic",
+      "target_duration": 45
+    },
+    {
+      "category": "Sports Highlights & Game Day",
+      "topic": "The unannounced tactical shift that won the Champions League final",
+      "hook": "You missed the exact moment the game was actually won.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 40
+    },
+    {
+      "category": "Morning News Commentary",
+      "topic": "The sudden global surge in cocoa prices affecting breakfast staples",
+      "hook": "Your morning chocolate bar is about to get a lot more expensive, and here\u2019s why.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Financial & Salary News",
+      "topic": "The real take-home pay of top-tier Twitch streamers after taxes and agency fees",
+      "hook": "They make millions, but how much do they actually keep in their pockets?",
+      "voice_style": "authoritative",
+      "music_mood": "upbeat",
+      "target_duration": 50
+    },
+    {
+      "category": "New Year's Wellness & Life Resets",
+      "topic": "The Dopamine Detox method for reclaiming your focus in January",
+      "hook": "Stop waking up tired; your morning routine is actually breaking your brain.",
+      "voice_style": "friendly",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Pop Culture Reaction & Drama",
+      "topic": "The hidden easter eggs in the latest major pop star music video",
+      "hook": "If you missed this one single frame, you missed the entire story.",
+      "voice_style": "dramatic",
+      "music_mood": "mysterious",
+      "target_duration": 40
+    },
+    {
+      "category": "Grocery Hacks & Holiday Shopping",
+      "topic": "The 'Unit Price' trick to avoid holiday shopping scams",
+      "hook": "Stop paying full price for half the product\u2014use this one supermarket secret.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 42
+    },
+    {
+      "category": "Sports Nostalgia & Athlete Legacies",
+      "topic": "Why Michael Jordan's 'Flu Game' was actually a masterclass in mental toughness",
+      "hook": "It wasn't just a game; it was a miracle that defied science.",
+      "voice_style": "dramatic",
+      "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "Future Tech & Global Mega-Projects",
+      "topic": "The reality of living in Saudi Arabia's NEOM 'The Line' city",
+      "hook": "A city with no cars and no streets? This project is terrifyingly ambitious.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 48
+    },
+    {
+      "category": "Personal Finance & Career Updates",
+      "topic": "The rise of 'Quiet Ambition' among Gen Z workers",
+      "hook": "The corporate ladder is broken, and people are finally stopping the climb.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "Celebrity & Royal Updates",
+      "topic": "The secret security protocols used by A-list celebrities in Los Angeles",
+      "hook": "This is what it actually looks like to live behind a celebrity security bubble.",
+      "voice_style": "mysterious",
+      "music_mood": "dramatic",
+      "target_duration": 40
+    },
+    {
+      "category": "Sports Highlights & Game Day",
+      "topic": "The physics of a perfect buzzer-beater shot",
+      "hook": "This isn't luck; it's pure aerodynamic manipulation.",
+      "voice_style": "energetic",
+      "music_mood": "intense",
+      "target_duration": 45
+    },
+    {
+      "category": "Morning News Commentary",
+      "topic": "The impact of new EU AI regulations on your daily smartphone use",
+      "hook": "The way you use your phone is about to change forever because of this new law.",
+      "voice_style": "authoritative",
+      "music_mood": "dramatic",
+      "target_duration": 48
+    },
+    {
+      "category": "Financial & Salary News",
+      "topic": "The hidden costs of owning a luxury Electric Vehicle",
+      "hook": "A six-figure EV sounds like a dream until you see these monthly bills.",
+      "voice_style": "calm",
+      "music_mood": "chill",
+      "target_duration": 45
+    },
+    {
+      "category": "New Year's Wellness & Life Resets",
+      "topic": "Why micro-habits beat massive New Year's resolutions every time",
+      "hook": "Stop setting huge goals; they are the reason you fail every February.",
+      "voice_style": "friendly",
+      "music_mood": "inspirational",
+      "target_duration": 42
+    },
+    {
+      "category": "Pop Culture Reaction & Drama",
+      "topic": "The resurgence of 90s fashion and why it's dominating TikTok",
+      "hook": "Your mom's old closet is officially the biggest trend of the year.",
+      "voice_style": "energetic",
+      "music_mood": "upbeat",
+      "target_duration": 40
+    },
+    {
+      "category": "Grocery Hacks & Holiday Shopping",
+      "topic": "How to spot 'Shrinkflation' in your favorite snack brands",
+      "hook": "They aren't raising the price, they're just making the bag smaller.",
+      "voice_style": "authoritative",
+      "music_mood": "intense",
+      "target_duration": 44
+    },
+    {
+      "category": "Sports Nostalgia & Athlete Legacies",
+      "topic": "The forgotten legend who changed the way soccer is played",
+      "hook": "Before this player arrived, the game was played completely differently.",
+      "voice_style": "dramatic",
+      "music_mood": "inspirational",
+      "target_duration": 50
+    },
+    {
+      "category": "Future Tech & Global Mega-Projects",
+      "topic": "How Quantum Computing will break every password on Earth",
+      "hook": "Your digital life is safe for now, but the quantum era is coming.",
+      "voice_style": "mysterious",
+      "music_mood": "mysterious",
+      "target_duration": 47
+    },
+    {
+      "category": "Personal Finance & Career Updates",
+      "topic": "Why you should negotiate your 'Remote Work' stipend",
+      "hook": "If you work from home, you are leaving thousands of dollars on the table.",
+      "voice_style": "friendly",
+      "music_mood": "upbeat",
+      "target_duration": 43
+    }
+  ],
   "voice_music_pairs": [
     {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-AU-WilliamNeural",
-      "rate": "+8%",
-      "music_mood": "intense"
-    },
-    {
-      "voice": "en-US-AriaNeural",
-      "rate": "+0%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-US-DavisNeural",
-      "rate": "-3%",
-      "music_mood": "inspirational"
-    },
-    {
       "voice": "en-US-GuyNeural",
-      "rate": "+5%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-GB-RyanNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-EricNeural",
-      "rate": "-3%",
-      "music_mood": "upbeat"
-    },
-    {
-      "voice": "en-US-ChristopherNeural",
-      "rate": "+8%",
+      "rate": "+0%",
       "music_mood": "chill"
     },
     {
@@ -66,33 +192,68 @@
       "music_mood": "intense"
     },
     {
+      "voice": "en-US-EricNeural",
+      "rate": "-3%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-GB-RyanNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-ChristopherNeural",
+      "rate": "-3%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-DavisNeural",
+      "rate": "+0%",
+      "music_mood": "upbeat"
+    },
+    {
+      "voice": "en-US-AriaNeural",
+      "rate": "+5%",
+      "music_mood": "chill"
+    },
+    {
+      "voice": "en-US-GuyNeural",
+      "rate": "+0%",
+      "music_mood": "intense"
+    },
+    {
+      "voice": "en-US-EricNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
+    },
+    {
+      "voice": "en-CA-LiamNeural",
+      "rate": "+5%",
+      "music_mood": "dramatic"
+    },
+    {
+      "voice": "en-US-MichelleNeural",
+      "rate": "+8%",
+      "music_mood": "mysterious"
+    },
+    {
+      "voice": "en-US-JennyNeural",
+      "rate": "-3%",
+      "music_mood": "inspirational"
+    },
+    {
       "voice": "en-US-AriaNeural",
       "rate": "+0%",
       "music_mood": "chill"
     },
     {
       "voice": "en-US-DavisNeural",
-      "rate": "-3%",
+      "rate": "+5%",
       "music_mood": "dramatic"
     },
     {
       "voice": "en-GB-RyanNeural",
-      "rate": "+0%",
-      "music_mood": "mysterious"
-    },
-    {
-      "voice": "en-US-JennyNeural",
       "rate": "+8%",
-      "music_mood": "dramatic"
-    },
-    {
-      "voice": "en-CA-LiamNeural",
-      "rate": "+8%",
-      "music_mood": "inspirational"
-    },
-    {
-      "voice": "en-US-GuyNeural",
-      "rate": "-3%",
       "music_mood": "inspirational"
     }
   ],
